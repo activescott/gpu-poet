@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 29697
-updatedAt: 2026-11-27T15:37:32.882Z
+collectedSamples: 29828
+updatedAt: 2026-11-28T12:37:08.165Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -82,7 +82,7 @@ results:
   - gpuNameRaw: AMD Radeon Pro VII (RADV VEGA20)
     value: 131
   - gpuNameRaw: AMD Radeon Pro W5700
-    value: 114
+    value: 111
   - gpuNameRaw: AMD Radeon Pro WX 2100
     value: 12
   - gpuNameRaw: AMD Radeon Pro WX 7100 Graphics (RADV POLARIS10)
@@ -190,7 +190,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 XT (RADV NAVI22)
     value: 174
   - gpuNameRaw: AMD Radeon RX 6800
-    value: 180
+    value: 179
   - gpuNameRaw: AMD Radeon RX 6800 (RADV NAVI21)
     value: 210
   - gpuNameRaw: AMD Radeon RX 6800 XT
@@ -246,7 +246,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XT (RADV NAVI31)
     value: 330
   - gpuNameRaw: AMD Radeon RX 7900 XTX
-    value: 345
+    value: 346
   - gpuNameRaw: AMD Radeon RX 7900 XTX (RADV NAVI31)
     value: 392
   - gpuNameRaw: AMD Radeon RX 9060
@@ -272,7 +272,7 @@ results:
   - gpuNameRaw: AMD Radeon RX Vega (RADV VEGA10)
     value: 105
   - gpuNameRaw: AMD Radeon RX590 GME
-    value: 57
+    value: 58
   - gpuNameRaw: AMD Radeon RX6500 XT
     value: 77
   - gpuNameRaw: AMD Radeon Vega 11 Graphics (RADV RAVEN)
@@ -416,7 +416,7 @@ results:
   - gpuNameRaw: Intel(R) UHD Graphics
     value: 12
   - gpuNameRaw: Intel(R) UHD Graphics 620
-    value: 5
+    value: 4
   - gpuNameRaw: Intel(R) UHD Graphics 620 (KBL GT2)
     value: 4
   - gpuNameRaw: Intel(R) UHD Graphics 630
@@ -450,13 +450,13 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1060
     value: 46
   - gpuNameRaw: NVIDIA GeForce GTX 1060 3GB
-    value: 55
+    value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 1060 5GB
     value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 1060 6GB
     value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 1070
-    value: 83
+    value: 84
   - gpuNameRaw: NVIDIA GeForce GTX 1070 Ti
     value: 84
   - gpuNameRaw: NVIDIA GeForce GTX 1080
@@ -485,6 +485,8 @@ results:
     value: 8
   - gpuNameRaw: NVIDIA GeForce GTX 660
     value: 20
+  - gpuNameRaw: NVIDIA GeForce GTX 660 Ti
+    value: 29
   - gpuNameRaw: NVIDIA GeForce GTX 750
     value: 16
   - gpuNameRaw: NVIDIA GeForce GTX 750 Ti
@@ -558,7 +560,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3060
     value: 111
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Laptop GPU
-    value: 96
+    value: 95
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Ti
     value: 144
   - gpuNameRaw: NVIDIA GeForce RTX 3070
@@ -566,7 +568,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Laptop GPU
     value: 117
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti
-    value: 192
+    value: 193
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti Laptop GPU
     value: 105
   - gpuNameRaw: NVIDIA GeForce RTX 3080
@@ -674,7 +676,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Workstation Edition
     value: 569
   - gpuNameRaw: NVIDIA T1000 8GB
-    value: 35
+    value: 36
   - gpuNameRaw: NVIDIA T1200 Laptop GPU
     value: 37
   - gpuNameRaw: NVIDIA T600 Laptop GPU
@@ -702,13 +704,13 @@ results:
   - gpuNameRaw: Quadro RTX 5000
     value: 119
   - gpuNameRaw: Quadro T1000
-    value: 35
+    value: 38
   - gpuNameRaw: Quadro T2000
     value: 36
   - gpuNameRaw: Quadro T2000 with Max-Q Design
     value: 37
   - gpuNameRaw: Radeon (TM) Pro WX 9100
-    value: 76
+    value: 75
   - gpuNameRaw: Radeon (TM) RX 470 Graphics
     value: 50
   - gpuNameRaw: Radeon (TM) RX 480 Graphics
@@ -732,7 +734,7 @@ results:
   - gpuNameRaw: Radeon RX 560 Series
     value: 26
   - gpuNameRaw: Radeon RX 560 XT
-    value: 53
+    value: 54
   - gpuNameRaw: Radeon RX 560X
     value: 25
   - gpuNameRaw: Radeon RX 560X Series
