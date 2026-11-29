@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 68202
-updatedAt: 2026-11-28T11:45:56.002Z
+collectedSamples: 68452
+updatedAt: 2026-11-29T11:57:56.783Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 87
@@ -245,6 +245,9 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64
       7.3.4-ogc8.1.fc45.x86_64)
     value: 130
+  - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64
+      7.3.5-ogc3.1.fc45.x86_64)
+    value: 138
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.3.6-2-cachyos)
     value: 134
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 LLVM 20.1.8 DRM 3.64
@@ -460,7 +463,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 780/PCIe/SSE2
     value: 17
   - gpuNameRaw: NVIDIA GeForce GTX 950/PCIe/SSE2
-    value: 10
+    value: 9
   - gpuNameRaw: NVIDIA GeForce GTX 960/PCIe/SSE2
     value: 11
   - gpuNameRaw: NVIDIA GeForce GTX 960M/PCIe/SSE2
