@@ -15,9 +15,9 @@ descriptionDollarsPer: Dollars per FPS in 3DMark Wild Life Extreme. Lower values
 category: gaming
 profileVersion: 1.0.x
 publicResultsSince: 2023-05-12
-latestDataAsOf: 2026-11-18
-collectedSamples: 537
-updatedAt: 2026-11-29T10:44:08.150Z
+latestDataAsOf: 2026-11-26
+collectedSamples: 538
+updatedAt: 2026-11-30T14:43:27.745Z
 results:
   - gpuNameRaw: AMD Radeon 8060S
     value: 118

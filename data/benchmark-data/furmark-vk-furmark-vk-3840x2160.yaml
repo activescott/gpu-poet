@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 4179
-updatedAt: 2026-11-29T12:42:33.295Z
+collectedSamples: 4188
+updatedAt: 2026-11-30T17:33:06.256Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 91
@@ -44,7 +44,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600 XT
     value: 40
   - gpuNameRaw: AMD Radeon RX 6600M
-    value: 28
+    value: 29
   - gpuNameRaw: AMD Radeon RX 6700 XT
     value: 56
   - gpuNameRaw: AMD Radeon RX 6750 XT
@@ -184,7 +184,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
     value: 127
   - gpuNameRaw: NVIDIA GeForce RTX 4090
-    value: 195
+    value: 194
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
     value: 92
   - gpuNameRaw: NVIDIA GeForce RTX 5050

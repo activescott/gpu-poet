@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 68452
-updatedAt: 2026-11-29T11:57:56.783Z
+collectedSamples: 68704
+updatedAt: 2026-11-30T16:23:51.708Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 87
@@ -289,7 +289,7 @@ results:
   - gpuNameRaw: AMD Radeon(TM) 880M Graphics
     value: 10
   - gpuNameRaw: AMD Radeon(TM) 890M Graphics
-    value: 8
+    value: 9
   - gpuNameRaw: AMD Radeon(TM) Graphics
     value: 4
   - gpuNameRaw: AMD Radeon(TM) RX 6400
@@ -351,7 +351,7 @@ results:
   - gpuNameRaw: GeForce RTX 3080 Laptop GPU/PCIe/SSE2
     value: 40
   - gpuNameRaw: GeForce RTX 3080/PCIe/SSE2
-    value: 73
+    value: 76
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (16GB)
     value: 10
   - gpuNameRaw: Intel(R) Arc(TM) A380 Graphics

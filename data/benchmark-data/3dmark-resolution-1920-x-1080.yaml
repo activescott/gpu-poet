@@ -15,16 +15,16 @@ descriptionDollarsPer: Dollars per FPS in 3DMark Wild Life Extreme. Lower values
 category: gaming
 profileVersion: 1.0.x
 publicResultsSince: 2023-05-12
-latestDataAsOf: 2026-11-23
-collectedSamples: 640
-updatedAt: 2026-11-29T10:40:43.023Z
+latestDataAsOf: 2026-11-27
+collectedSamples: 642
+updatedAt: 2026-11-30T14:39:11.716Z
 results:
   - gpuNameRaw: AMD Phoenix1
     value: 88
   - gpuNameRaw: AMD Phoenix2
     value: 45
   - gpuNameRaw: AMD Radeon 890M
-    value: 96
+    value: 97
   - gpuNameRaw: AMD Radeon PRO W7500
     value: 162
   - gpuNameRaw: AMD Radeon PRO W7600

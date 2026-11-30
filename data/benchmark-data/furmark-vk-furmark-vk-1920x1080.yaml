@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 29986
-updatedAt: 2026-11-29T12:42:33.294Z
+collectedSamples: 30194
+updatedAt: 2026-11-30T17:33:06.253Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -74,7 +74,7 @@ results:
   - gpuNameRaw: AMD Radeon HD 7900 Series
     value: 28
   - gpuNameRaw: AMD Radeon Pro 5500M
-    value: 39
+    value: 40
   - gpuNameRaw: AMD Radeon Pro v540
     value: 90
   - gpuNameRaw: AMD Radeon Pro VII
@@ -204,7 +204,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6850M XT
     value: 120
   - gpuNameRaw: AMD Radeon RX 6900 XT
-    value: 259
+    value: 258
   - gpuNameRaw: AMD Radeon RX 6900 XT (RADV NAVI21)
     value: 270
   - gpuNameRaw: AMD Radeon RX 6950 XT
@@ -220,7 +220,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600 XT (RADV NAVI33)
     value: 139
   - gpuNameRaw: AMD Radeon RX 7600M XT
-    value: 108
+    value: 107
   - gpuNameRaw: AMD Radeon RX 7600M XT (RADV NAVI33)
     value: 123
   - gpuNameRaw: AMD Radeon RX 7600S
@@ -242,7 +242,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 GRE (RADV NAVI31)
     value: 295
   - gpuNameRaw: AMD Radeon RX 7900 XT
-    value: 284
+    value: 285
   - gpuNameRaw: AMD Radeon RX 7900 XT (RADV NAVI31)
     value: 330
   - gpuNameRaw: AMD Radeon RX 7900 XTX
@@ -258,7 +258,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT (RADV GFX1200)
     value: 192
   - gpuNameRaw: AMD Radeon RX 9070
-    value: 285
+    value: 284
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
     value: 291
   - gpuNameRaw: AMD Radeon RX 9070 GRE
@@ -360,7 +360,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A580 Graphics
     value: 125
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
-    value: 158
+    value: 159
   - gpuNameRaw: Intel(R) Arc(tm) A750 Graphics (DG2)
     value: 131
   - gpuNameRaw: Intel(R) Arc(TM) A770 Graphics
@@ -454,7 +454,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1060 5GB
     value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 1060 6GB
-    value: 62
+    value: 61
   - gpuNameRaw: NVIDIA GeForce GTX 1070
     value: 83
   - gpuNameRaw: NVIDIA GeForce GTX 1070 Ti
@@ -500,7 +500,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 950M
     value: 12
   - gpuNameRaw: NVIDIA GeForce GTX 960
-    value: 34
+    value: 33
   - gpuNameRaw: NVIDIA GeForce GTX 970
     value: 53
   - gpuNameRaw: NVIDIA GeForce GTX 980
@@ -524,7 +524,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2060
     value: 101
   - gpuNameRaw: NVIDIA GeForce RTX 2060 SUPER
-    value: 112
+    value: 113
   - gpuNameRaw: NVIDIA GeForce RTX 2060 with Max-Q Design
     value: 61
   - gpuNameRaw: NVIDIA GeForce RTX 2070
@@ -594,7 +594,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070
     value: 210
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU
-    value: 157
+    value: 158
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER
     value: 236
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti
@@ -602,7 +602,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 287
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 356
+    value: 355
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 229
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
