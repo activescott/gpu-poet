@@ -167,15 +167,15 @@ export default async function December2026Report(): Promise<ReactNode> {
         <p className="mb-4">
           The <Link href="/gpu/shop/nvidia-geforce-rtx-5080">5080</Link>&apos;s
           best resale deal rose every month, from $933 in June, under its $999
-          MSRP, to $1,663 in November (two of June&apos;s three cheapest
-          listings were up for a single snapshot each). It is not a few odd
-          listings: October&apos;s ten cheapest ran $1,300 to $1,500, and
-          November&apos;s $1,590 to $1,799. The{" "}
+          MSRP, to $1,663 in November (two of June&apos;s three cheapest were
+          single-snapshot listings). It is not a few odd listings:
+          October&apos;s ten cheapest ran $1,300 to $1,500, and November&apos;s
+          $1,590 to $1,799. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5070-ti">5070 Ti</Link> and{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-4080-super">4080 Super</Link>{" "}
-          rose with it from September to October, and both slipped about 5% in
+          rose too from August to October, and both slipped about 5% in
           November. If you need a 16GB NVIDIA card now, the 5070 Ti is $665 less
-          and getting cheaper, and that is where I would look first.
+          and getting cheaper, and I would look there first.
         </p>
         <PriceHistoryChart
           dateRange={dateRange}
