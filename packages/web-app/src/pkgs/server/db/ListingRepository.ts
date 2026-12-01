@@ -94,6 +94,8 @@ async function findNonArchivedByItemId(
   priceValue: string
   title: string
   condition?: string | null
+  exclude: boolean
+  excludeReason: string | null
 } | null> {
   return await prisma.listing.findFirst({
     where: {
@@ -108,6 +110,8 @@ async function findNonArchivedByItemId(
       priceValue: true,
       title: true,
       condition: true,
+      exclude: true,
+      excludeReason: true,
     },
   })
 }
@@ -121,7 +125,12 @@ interface DataChangeCheckResult {
   /**
    * The current active listing, if it exists.
    */
-  existingListing?: { id: string; version: number }
+  existingListing?: {
+    id: string
+    version: number
+    exclude: boolean
+    excludeReason: string | null
+  }
 }
 
 /**
@@ -147,7 +156,12 @@ async function didListingDataChange(
 
   return {
     didChange: currentHash !== incomingHash,
-    existingListing: { id: current.id, version: current.version },
+    existingListing: {
+      id: current.id,
+      version: current.version,
+      exclude: current.exclude,
+      excludeReason: current.excludeReason,
+    },
   }
 }
 
@@ -341,6 +355,8 @@ export async function addOrRefreshListingsForGpu(
         data: {
           ...listingData,
           version: changeCheck.existingListing.version + 1,
+          exclude: changeCheck.existingListing.exclude,
+          excludeReason: changeCheck.existingListing.excludeReason,
         },
       })
       createdCount++

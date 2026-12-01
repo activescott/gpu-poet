@@ -1,4 +1,5 @@
 import {
+  addOrRefreshListingsForGpu,
   excludeListingForDataQuality,
   getLatestListingDate,
   getPriceStats,
@@ -41,6 +42,94 @@ describe("excludeListingForDataQuality", () => {
     )
 
     expect(count).toBe(0)
+  })
+})
+
+type Row = Record<string, unknown> & { id: string; archived: boolean }
+
+function fakePrisma(initial: Row[]) {
+  const rows = [...initial]
+  const prisma = {
+    listing: {
+      findFirst: jest.fn(
+        async ({ where }: { where: Record<string, unknown> }) =>
+          rows.find((r) =>
+            Object.entries(where).every(([k, v]) => r[k] === v),
+          ) ?? null,
+      ),
+      update: jest.fn(
+        async ({
+          where,
+          data,
+        }: {
+          where: { id: string }
+          data: Record<string, unknown>
+        }) => {
+          const row = rows.find((r) => r.id === where.id)!
+          Object.assign(row, data)
+          return row
+        },
+      ),
+      create: jest.fn(async ({ data }: { data: Record<string, unknown> }) => {
+        const row = { id: `row-${rows.length + 1}`, archived: false, ...data }
+        rows.push(row as Row)
+        return row
+      }),
+    },
+  } as unknown as PrismaClientWithinTransaction
+  return { prisma, rows }
+}
+
+function existingRow(overrides: Record<string, unknown> = {}): Row {
+  return {
+    id: "row-1",
+    itemId: "item-1",
+    source: "ebay",
+    archived: false,
+    version: 1,
+    priceValue: "100.00",
+    title: "RTX 4090",
+    condition: "Used",
+    exclude: false,
+    excludeReason: null,
+    ...overrides,
+  }
+}
+
+function freshListing(priceValue: string) {
+  return {
+    itemId: "item-1",
+    priceValue,
+    title: "RTX 4090",
+    condition: "Used",
+  } as unknown as Parameters<typeof addOrRefreshListingsForGpu>[0][number]
+}
+
+describe("addOrRefreshListingsForGpu exclusion carry-over", () => {
+  it("copies exclude and excludeReason onto a new version after a price change", async () => {
+    const { prisma, rows } = fakePrisma([
+      existingRow({ exclude: true, excludeReason: "backplate" }),
+    ])
+
+    await addOrRefreshListingsForGpu([freshListing("90.00")], "gpu", prisma)
+
+    const archived = rows.find((r) => r.id === "row-1")!
+    const created = rows.find((r) => r.id !== "row-1")!
+    expect(archived.archived).toBe(true)
+    expect(created.version).toBe(2)
+    expect(created.exclude).toBe(true)
+    expect(created.excludeReason).toBe("backplate")
+  })
+
+  it("leaves an unexcluded listing unexcluded on a new version", async () => {
+    const { prisma, rows } = fakePrisma([existingRow()])
+
+    await addOrRefreshListingsForGpu([freshListing("90.00")], "gpu", prisma)
+
+    const created = rows.find((r) => r.id !== "row-1")!
+    expect(created.version).toBe(2)
+    expect(created.exclude ?? false).toBe(false)
+    expect(created.excludeReason ?? null).toBeNull()
   })
 })
 
