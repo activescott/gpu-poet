@@ -122,8 +122,8 @@ export default async function December2026Report(): Promise<ReactNode> {
           top spot back after the B580 rose 8%. The Intel catch has not changed:
           far less of the open source AI stack supports OneAPI than CUDA. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-3080">RTX 3080</Link> is
-          still the cheapest CUDA card at $1.48, with 10GB. The cheapest 12GB
-          CUDA card, the{" "}
+          still the cheapest CUDA card at $1.48, with 10GB. The 12GB CUDA card
+          with the lowest cost per TOPS, the{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-3080-ti">RTX 3080 Ti</Link>,
           rose 14% and now costs 45% more per TOPS, up from 30% a month ago. If
           your models fit in 10GB, I would buy the 3080.
@@ -163,18 +163,19 @@ export default async function December2026Report(): Promise<ReactNode> {
         </div>
       </ChartSection>
 
-      <ChartSection title="The RTX 5080 Went From Under MSRP to 66% Over Since June">
+      <ChartSection title="The RTX 5080 Resale Price Went From Under MSRP to 66% Over Since June">
         <p className="mb-4">
           The <Link href="/gpu/shop/nvidia-geforce-rtx-5080">5080</Link>&apos;s
           best resale deal rose every month, from $933 in June, under its $999
-          MSRP, to $1,663 in November. It is not a few odd listings:
-          October&apos;s ten cheapest ran $1,300 to $1,500, and November&apos;s
-          $1,590 to $1,799. The{" "}
+          MSRP, to $1,663 in November (two of June&apos;s three cheapest
+          listings were up for a single snapshot each). It is not a few odd
+          listings: October&apos;s ten cheapest ran $1,300 to $1,500, and
+          November&apos;s $1,590 to $1,799. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5070-ti">5070 Ti</Link> and{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-4080-super">4080 Super</Link>{" "}
-          rose with it until November, when both slipped about 5%. If you need a
-          16GB NVIDIA card now, the 5070 Ti is $665 less and getting cheaper,
-          and that is where I would look first.
+          rose with it from September to October, and both slipped about 5% in
+          November. If you need a 16GB NVIDIA card now, the 5070 Ti is $665 less
+          and getting cheaper, and that is where I would look first.
         </p>
         <PriceHistoryChart
           dateRange={dateRange}
