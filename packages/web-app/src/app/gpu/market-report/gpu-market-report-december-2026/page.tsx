@@ -57,8 +57,8 @@ export default async function December2026Report(): Promise<ReactNode> {
       <div className="lead mb-5">
         <p>
           Prices rose again in November. Of the 82 GPUs with listings in both
-          October and November, 57 got more expensive and 24 got cheaper, and
-          among gaming cards it was 40 of 49. The{" "}
+          October and November, 57 got more expensive, and 40 of the 49 gaming
+          cards we track got more expensive. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5080">RTX 5080</Link> stood
           out: its best resale deal rose 25% to $1,663, 66% over MSRP, after
           selling below MSRP in June. The{" "}
