@@ -57,7 +57,7 @@ export default async function December2026Report(): Promise<ReactNode> {
       <div className="lead mb-5">
         <p>
           Prices rose again in November. Of the 82 GPUs with listings in both
-          October and November, 58 got more expensive, and 40 of the 49 gaming
+          October and November, 58 got more expensive, and 41 of the 49 gaming
           cards we track got more expensive. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5080">RTX 5080</Link> stood
           out: its best resale deal rose 25% to $1,663, 66% over MSRP, after
@@ -146,10 +146,10 @@ export default async function December2026Report(): Promise<ReactNode> {
           at $10.9/TFLOP, up from $8.4, and it is a 2016 card with no tensor
           cores that CUDA 13 dropped. Behind it, the{" "}
           <Link href="/gpu/shop/amd-radeon-rx-7900-gre">RX 7900 GRE</Link> moved
-          up to second as the 7900 XT rose 20%. That cut the gap to the 24GB{" "}
-          <Link href="/gpu/shop/amd-radeon-rx-7900-xtx">RX 7900 XTX</Link> to
-          $166, from about $230 last month. If you can work on ROCm, the XTX is
-          still where I would go for fine-tuning.
+          up to second as the 7900 XT rose 20%. The gap to the 24GB{" "}
+          <Link href="/gpu/shop/amd-radeon-rx-7900-xtx">RX 7900 XTX</Link>{" "}
+          widened to $251, from about $230 last month. If you can work on ROCm,
+          the XTX is still where I would go for fine-tuning.
         </p>
         <DollarsPerTflopChart dateRange={dateRange} />
         <div className="alert alert-info mt-3">
@@ -191,9 +191,9 @@ export default async function December2026Report(): Promise<ReactNode> {
       <ChartSection title="RTX 50 Premiums Over MSRP">
         <p className="mb-4">
           The <Link href="/gpu/shop/nvidia-geforce-rtx-5090">RTX 5090</Link>
-          &apos;s premium fell from 199% to 168%, but that rests on two cards at
-          $5,100 and $5,199. November&apos;s next eight sat at $5,800 to $6,000,
-          close to October&apos;s cheapest. The{" "}
+          &apos;s premium fell from 199% to 180%, but that rests on one card at
+          $5,199 and two at $5,800. November&apos;s next seven sat at $5,995 to
+          $6,000, close to October&apos;s cheapest. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5060">RTX 5060</Link> (26%)
           is just off the chart, double its 13% a month ago. New on Amazon still
           costs more than resale on every RTX 50 card with enough Amazon
@@ -213,7 +213,7 @@ export default async function December2026Report(): Promise<ReactNode> {
           </li>
           <li className="mb-2">
             <strong>It was not only high-VRAM cards.</strong> Gaming cards with
-            8GB or less rose 7.3% on average in November, the same as
+            8GB or less rose 7.3% on average in November, against 8.4% for
             16GB-and-up cards.
           </li>
           <li className="mb-2">
@@ -232,7 +232,7 @@ export default async function December2026Report(): Promise<ReactNode> {
             <strong>Former flagship discounts kept shrinking.</strong> Against
             original MSRP the{" "}
             <Link href="/gpu/shop/amd-radeon-rx-6950-xt">RX 6950 XT</Link> is
-            57% below at $475, the{" "}
+            53% below at $522, the{" "}
             <Link href="/gpu/shop/amd-radeon-rx-6900-xt">RX 6900 XT</Link> 53%
             below at $466, and the{" "}
             <Link href="/gpu/shop/nvidia-geforce-rtx-3080-ti">RTX 3080 Ti</Link>{" "}
