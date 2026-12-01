@@ -79,7 +79,7 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "dotenv": "^18.0.0",
-    "eslint": "^8",
+    "eslint": "^10.0.0",
     "eslint-config-next": "15.5.29",
     "eslint-plugin-unicorn": "^49.0.0",
     "husky": "^8.0.3",
