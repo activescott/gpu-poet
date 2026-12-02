@@ -36,7 +36,7 @@ async function fetchData(dateRange: DateRange): Promise<DollarsPerFps4kRow[]> {
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" <= (${endDate} AT TIME ZONE 'UTC')
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= (${startDate} AT TIME ZONE 'UTC'))
-      ORDER BY l."itemId", l."priceValue"::float ASC
+      ORDER BY l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     ),
     ranked AS (
       SELECT "gpuName", price, ROW_NUMBER() OVER (PARTITION BY "gpuName" ORDER BY price ASC) AS rn

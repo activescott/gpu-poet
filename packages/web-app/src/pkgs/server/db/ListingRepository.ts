@@ -925,7 +925,7 @@ export async function getHistoricalPriceData(
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" < d.day + INTERVAL '1 day'
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= d.day)
-      ORDER BY d.day, l."itemId", COALESCE(l."archivedAt", 'infinity'::timestamp) ASC
+      ORDER BY d.day, l."itemId", COALESCE(l."archivedAt", 'infinity'::timestamp) ASC, l."gpuName", l."id"
     ),
     daily_stats AS (
       SELECT
@@ -986,7 +986,7 @@ export async function getMonthlyAverages(
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" < ${endDate}::timestamp + INTERVAL '1 day'
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= ${startDate})
-      ORDER BY l."itemId", l."priceValue"::float ASC
+      ORDER BY l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     )
     SELECT
       "gpuName",
@@ -1010,7 +1010,7 @@ export async function getMonthlyAverages(
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" < ${endDate}::timestamp + INTERVAL '1 day'
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= ${startDate})
-      ORDER BY l."itemId", l."priceValue"::float ASC
+      ORDER BY l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     )
     SELECT
       "gpuName",
@@ -1066,7 +1066,7 @@ export async function getAvailabilityTrends(
         AND l."createdAt" < d.day + INTERVAL '1 day'
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= d.day)
         AND l."itemCreationDate" IS NOT NULL
-      ORDER BY d.day, l."itemId", COALESCE(l."archivedAt", 'infinity'::timestamp) ASC
+      ORDER BY d.day, l."itemId", COALESCE(l."archivedAt", 'infinity'::timestamp) ASC, l."gpuName", l."id"
     )
     SELECT
       day AS "date",
@@ -1105,7 +1105,7 @@ export async function getPriceVolatility(
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" < NOW()
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= ${startDate})
-      ORDER BY l."itemId", COALESCE(l."archivedAt", 'infinity'::timestamp) ASC
+      ORDER BY l."itemId", COALESCE(l."archivedAt", 'infinity'::timestamp) ASC, l."gpuName", l."id"
     )
     SELECT
       ${gpuName} as "gpuName",

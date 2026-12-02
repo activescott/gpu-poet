@@ -45,7 +45,7 @@ async function fetchScalperPremiumData(
         AND l."createdAt" <= (${endDate} AT TIME ZONE 'UTC')
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= (${startDate} AT TIME ZONE 'UTC'))
         AND l."gpuName" LIKE 'nvidia-geforce-rtx-50%'
-      ORDER BY l."itemId", l."priceValue"::float ASC
+      ORDER BY l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     ),
     ranked AS (
       SELECT "gpuName", price, ROW_NUMBER() OVER (PARTITION BY "gpuName" ORDER BY price ASC) AS rn
