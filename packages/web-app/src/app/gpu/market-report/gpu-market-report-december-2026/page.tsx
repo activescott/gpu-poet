@@ -56,9 +56,10 @@ export default async function December2026Report(): Promise<ReactNode> {
     <ReportLayout metadata={reportMetadata}>
       <div className="lead mb-5">
         <p>
-          Prices rose again in November. Of the 82 GPUs with listings in both
-          October and November, 58 got more expensive, and 40 of the 49 gaming
-          cards we track got more expensive. The{" "}
+          Prices rose again in November. Of the 82 GPUs with at least 3 listings
+          in both October and November and an October best deal over $100, 58
+          got more expensive, and 40 of the 49 gaming cards we track got more
+          expensive. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5080">RTX 5080</Link> stood
           out: its best resale deal rose 25% to $1,663, 66% over MSRP, after
           selling below MSRP in June. The{" "}
@@ -146,10 +147,11 @@ export default async function December2026Report(): Promise<ReactNode> {
           at $10.9/TFLOP, up from $8.4, and it is a 2016 card with no tensor
           cores that CUDA 13 dropped. Behind it, the{" "}
           <Link href="/gpu/shop/amd-radeon-rx-7900-gre">RX 7900 GRE</Link> moved
-          up to second as the 7900 XT rose 20%. The gap to the 24GB{" "}
+          up to second as the 7900 XT rose 20%. The gap from the 7900 XT ($717)
+          to the 24GB{" "}
           <Link href="/gpu/shop/amd-radeon-rx-7900-xtx">RX 7900 XTX</Link>{" "}
-          widened to $251, from about $230 last month. If you can work on ROCm,
-          the XTX is still where I would go for fine-tuning.
+          ($968) widened to $251, from about $230 last month. If you can work on
+          ROCm, the XTX is still where I would go for fine-tuning.
         </p>
         <DollarsPerTflopChart dateRange={dateRange} />
         <div className="alert alert-info mt-3">
