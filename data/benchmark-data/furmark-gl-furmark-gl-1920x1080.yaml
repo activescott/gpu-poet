@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 601597
-updatedAt: 2026-11-30T16:23:51.629Z
+collectedSamples: 604726
+updatedAt: 2026-12-01T23:12:21.703Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -192,6 +192,10 @@ results:
     value: 88
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-2-cachyos)
     value: 83
+  - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
+    value: 67
+  - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-3.453-cachyos-bc250)
+    value: 79
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.46-valve1-1-neptune-618-g2e13b4367b17)
     value: 130
@@ -246,7 +250,7 @@ results:
   - gpuNameRaw: AMD FirePro D500 (FireGL V)
     value: 32
   - gpuNameRaw: AMD FirePro D700 (FireGL V)
-    value: 69
+    value: 68
   - gpuNameRaw: AMD FirePro M5100
     value: 11
   - gpuNameRaw: AMD FirePro M5100 FireGL V
@@ -755,6 +759,8 @@ results:
     value: 64
   - gpuNameRaw: AMD Radeon RX 580 Series (radeonsi polaris10 ACO DRM 3.64 7.0.0-43-generic)
     value: 64
+  - gpuNameRaw: AMD Radeon RX 580 Series (radeonsi polaris10 ACO DRM 3.64 7.0.0-44-generic)
+    value: 64
   - gpuNameRaw: AMD Radeon RX 580 Series (radeonsi polaris10 ACO DRM 3.64 7.0.1-1-cachyos)
     value: 65
   - gpuNameRaw: AMD Radeon RX 580 Series (radeonsi polaris10 ACO DRM 3.64
@@ -787,7 +793,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6500M
     value: 50
   - gpuNameRaw: AMD Radeon RX 6500XT
-    value: 70
+    value: 71
   - gpuNameRaw: AMD Radeon RX 6550M
     value: 69
   - gpuNameRaw: AMD Radeon RX 6600
@@ -1234,7 +1240,7 @@ results:
   - gpuNameRaw: AMD Radeon(TM) RX 6850M XT
     value: 160
   - gpuNameRaw: AMD Radeon(TM) RX 7700S
-    value: 120
+    value: 121
   - gpuNameRaw: AMD Radeon(TM) RX Vega 10 Graphics
     value: 9
   - gpuNameRaw: AMD Radeon(TM) RX Vega 11 Graphics
@@ -1280,7 +1286,7 @@ results:
   - gpuNameRaw: ASUS Radeon RX 470 Series
     value: 42
   - gpuNameRaw: ATI FirePro V (FireGL V) Graphics Adapter
-    value: 8
+    value: 7
   - gpuNameRaw: ATI FirePro V4800 (FireGL) Graphics Adapter
     value: 7
   - gpuNameRaw: ATI Mobility Radeon HD 4670
@@ -1446,7 +1452,7 @@ results:
   - gpuNameRaw: GeForce GTX 1660 SUPER/PCIe/SSE2
     value: 79
   - gpuNameRaw: GeForce GTX 1660 Ti with Max-Q Design/PCIe/SSE2
-    value: 53
+    value: 52
   - gpuNameRaw: GeForce GTX 1660 Ti/PCIe/SSE2
     value: 68
   - gpuNameRaw: GeForce GTX 1660/PCIe/SSE2
@@ -1576,7 +1582,7 @@ results:
   - gpuNameRaw: GeForce MX250/PCIe/SSE2
     value: 15
   - gpuNameRaw: GeForce MX330/PCIe/SSE2
-    value: 17
+    value: 16
   - gpuNameRaw: GeForce MX350/PCIe/SSE2
     value: 14
   - gpuNameRaw: GeForce MX450/PCIe/SSE2
@@ -1670,7 +1676,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A580 Graphics
     value: 123
   - gpuNameRaw: Intel(R) Arc(TM) A730M Graphics
-    value: 80
+    value: 79
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
     value: 157
   - gpuNameRaw: Intel(R) Arc(TM) A770 Graphics
@@ -2074,7 +2080,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2070/PCIe/SSE2
     value: 111
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Super with Max-Q Design/PCIe/SSE2
-    value: 76
+    value: 75
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Super/PCIe/SSE2
     value: 131
   - gpuNameRaw: NVIDIA GeForce RTX 2080 SUPER/PCIe/SSE2
@@ -2082,7 +2088,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Ti/PCIe/SSE2
     value: 168
   - gpuNameRaw: NVIDIA GeForce RTX 2080 with Max-Q Design/PCIe/SSE2
-    value: 73
+    value: 72
   - gpuNameRaw: NVIDIA GeForce RTX 2080/PCIe/SSE2
     value: 150
   - gpuNameRaw: NVIDIA GeForce RTX 3050 4GB Laptop GPU/PCIe/SSE2
@@ -2138,17 +2144,17 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060/PCIe/SSE2
     value: 121
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU/PCIe/SSE2
-    value: 148
+    value: 149
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
     value: 245
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER/PCIe/SSE2
     value: 280
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2
-    value: 279
+    value: 280
   - gpuNameRaw: NVIDIA GeForce RTX 4070/PCIe/SSE2
     value: 204
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU/PCIe/SSE2
-    value: 214
+    value: 213
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER/PCIe/SSE2
     value: 345
   - gpuNameRaw: NVIDIA GeForce RTX 4080/PCIe/SSE2
@@ -2170,7 +2176,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060/PCIe/SSE2
     value: 151
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Laptop GPU/PCIe/SSE2
-    value: 152
+    value: 153
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Ti Laptop GPU/PCIe/SSE2
     value: 180
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Ti/PCIe/SSE2
@@ -2194,7 +2200,7 @@ results:
   - gpuNameRaw: NVIDIA P102-100/PCIe/SSE2
     value: 98
   - gpuNameRaw: NVIDIA P104-100/PCIe/SSE2
-    value: 80
+    value: 81
   - gpuNameRaw: NVIDIA P106-090/PCIe/SSE2
     value: 26
   - gpuNameRaw: NVIDIA P106-100/PCIe/SSE2
@@ -2240,7 +2246,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A2000 Laptop GPU/PCIe/SSE2
     value: 46
   - gpuNameRaw: NVIDIA RTX A2000/PCIe/SSE2
-    value: 59
+    value: 58
   - gpuNameRaw: NVIDIA RTX A3000 12GB Laptop GPU/PCIe/SSE2
     value: 92
   - gpuNameRaw: NVIDIA RTX A3000 Laptop GPU/PCIe/SSE2
@@ -2278,13 +2284,13 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 3000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 177
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 207
+    value: 209
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell SFF Edition/PCIe/SSE2
     value: 142
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell/PCIe/SSE2
     value: 211
   - gpuNameRaw: NVIDIA RTX PRO 4500 Blackwell/PCIe/SSE2
-    value: 297
+    value: 298
   - gpuNameRaw: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 76
   - gpuNameRaw: NVIDIA RTX PRO 5000 72GB Blackwell/PCIe/SSE2
@@ -2454,7 +2460,7 @@ results:
   - gpuNameRaw: Quadro RTX 5000 with Max-Q Design/PCIe/SSE2
     value: 64
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2
-    value: 79
+    value: 80
   - gpuNameRaw: Quadro RTX 6000/PCIe/SSE2
     value: 176
   - gpuNameRaw: Quadro RTX 8000/PCIe/SSE2
@@ -2594,7 +2600,7 @@ results:
   - gpuNameRaw: Radeon RX550/550 Series
     value: 19
   - gpuNameRaw: Radeon RX560XT Series
-    value: 38
+    value: 39
   - gpuNameRaw: Radeon Vega Frontier Edition
     value: 102
   - gpuNameRaw: Radeon(TM) 520

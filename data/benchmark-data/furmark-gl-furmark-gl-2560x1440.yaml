@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 272198
-updatedAt: 2026-11-30T16:23:51.703Z
+collectedSamples: 273661
+updatedAt: 2026-12-01T23:12:21.784Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 167
@@ -84,6 +84,8 @@ results:
     value: 76
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.9-ogc3.1.fc44.x86_64)
     value: 85
+  - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
+    value: 84
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.50-valve2-1-neptune-618-gc7289a96b14d)
     value: 70
@@ -322,7 +324,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600S
     value: 73
   - gpuNameRaw: AMD Radeon RX 7650 GRE
-    value: 104
+    value: 105
   - gpuNameRaw: AMD Radeon RX 7700
     value: 56
   - gpuNameRaw: AMD Radeon RX 7700 XT
@@ -479,6 +481,8 @@ results:
     value: 232
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-42-generic)
     value: 234
+  - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-44-generic)
+    value: 233
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.10-2-cachyos)
     value: 278
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64
@@ -567,9 +571,9 @@ results:
   - gpuNameRaw: AMD Radeon RX6500 XT
     value: 52
   - gpuNameRaw: AMD Radeon VII
-    value: 101
+    value: 102
   - gpuNameRaw: AMD Radeon(TM) 780M
-    value: 18
+    value: 17
   - gpuNameRaw: AMD Radeon(TM) 8060S Graphics
     value: 111
   - gpuNameRaw: AMD Radeon(TM) 860M Graphics
@@ -922,7 +926,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080/PCIe/SSE2
     value: 100
   - gpuNameRaw: NVIDIA GeForce RTX 3050 4GB Laptop GPU/PCIe/SSE2
-    value: 24
+    value: 25
   - gpuNameRaw: NVIDIA GeForce RTX 3050 6GB Laptop GPU/PCIe/SSE2
     value: 36
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Laptop GPU/PCIe/SSE2
@@ -1048,7 +1052,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 500 Ada Generation Laptop GPU/PCIe/SSE2
     value: 33
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 155
+    value: 149
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation/PCIe/SSE2
     value: 237
   - gpuNameRaw: NVIDIA RTX 6000 Ada Generation/PCIe/SSE2
@@ -1104,7 +1108,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell/PCIe/SSE2
     value: 153
   - gpuNameRaw: NVIDIA RTX PRO 4500 Blackwell/PCIe/SSE2
-    value: 222
+    value: 223
   - gpuNameRaw: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 46
   - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell Generation Laptop GPU/PCIe/SSE2
@@ -1118,7 +1122,7 @@ results:
   - gpuNameRaw: NVIDIA RTX Spark N1X (5120-core Blackwell RTX GPU)/PCIe
     value: 62
   - gpuNameRaw: NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)/PCIe
-    value: 75
+    value: 80
   - gpuNameRaw: NVIDIA T1000 8GB/PCIe/SSE2
     value: 26
   - gpuNameRaw: NVIDIA T1000/PCIe/SSE2
@@ -1164,7 +1168,7 @@ results:
   - gpuNameRaw: Quadro P400/PCIe/SSE2
     value: 6
   - gpuNameRaw: Quadro P4000/PCIe/SSE2
-    value: 44
+    value: 45
   - gpuNameRaw: Quadro P5000/PCIe/SSE2
     value: 65
   - gpuNameRaw: Quadro P6000/PCIe/SSE2
@@ -1190,13 +1194,13 @@ results:
   - gpuNameRaw: Radeon (TM) RX 470 Graphics
     value: 36
   - gpuNameRaw: Radeon (TM) RX 480 Graphics
-    value: 41
+    value: 40
   - gpuNameRaw: Radeon 5
     value: 14
   - gpuNameRaw: Radeon 7
     value: 17
   - gpuNameRaw: Radeon Instinct MI60
-    value: 97
+    value: 96
   - gpuNameRaw: Radeon Pro 555
     value: 12
   - gpuNameRaw: Radeon Pro 560X
