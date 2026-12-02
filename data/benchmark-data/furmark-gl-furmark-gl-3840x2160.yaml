@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 68704
-updatedAt: 2026-11-30T16:23:51.708Z
+collectedSamples: 68964
+updatedAt: 2026-12-01T23:12:21.790Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 87
@@ -142,7 +142,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7700 XT
     value: 77
   - gpuNameRaw: AMD Radeon RX 7800 XT
-    value: 83
+    value: 84
   - gpuNameRaw: AMD Radeon RX 7800 XT (radeonsi navi32 ACO DRM 3.64
       6.18.42-valve2-1-neptune-618-gaf6356cf2488)
     value: 85
@@ -601,11 +601,11 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5080/PCIe/SSE2
     value: 165
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2/PCIe/SSE2
-    value: 234
+    value: 235
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D V2/PCIe/SSE2
     value: 234
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D/PCIe/SSE2
-    value: 237
+    value: 238
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU/PCIe/SSE2
     value: 113
   - gpuNameRaw: NVIDIA GeForce RTX 5090/PCIe/SSE2
@@ -625,7 +625,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 3500 Ada Generation Laptop GPU/PCIe/SSE2
     value: 67
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 67
+    value: 68
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation/PCIe/SSE2
     value: 57
   - gpuNameRaw: NVIDIA RTX 4500 Ada Generation/PCIe/SSE2
