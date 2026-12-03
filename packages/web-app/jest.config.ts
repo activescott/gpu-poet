@@ -15,6 +15,8 @@ const customJestConfig = {
   clearMocks: true,
   // https://jestjs.io/docs/configuration#restoremocks-boolean
   restoreMocks: true,
+  // Resolve the "@/" import alias from tsconfig.json paths.
+  moduleNameMapper: { "^@/(.*)$": "<rootDir>/src/$1" },
 }
 
 // createJestConfig is exported in this way to ensure that next/jest can load the Next.js configuration, which is async
