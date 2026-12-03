@@ -5,7 +5,7 @@ import { unstable_cache } from "next/cache"
  * A report covers a closed month, so its numbers only change when listings
  * are excluded or fixed afterwards; those changes show up within a day.
  */
-export const REPORT_CHART_REVALIDATE_SECONDS = 86_400
+const REPORT_CHART_REVALIDATE_SECONDS = 86_400
 
 /**
  * Caches a chart's data query in Next's data cache for 24 h. The cache key is
