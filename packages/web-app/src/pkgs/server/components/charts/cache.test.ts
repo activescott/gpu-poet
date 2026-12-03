@@ -13,22 +13,31 @@ jest.mock("@/pkgs/server/db/db", () => ({
 
 // A stand-in for Next's data cache: memoizes on the key parts plus the
 // arguments, as unstable_cache does, and records the options it was given.
-const cacheOptions: { revalidate?: number | false }[] = []
-jest.mock("next/cache", () => ({
-  unstable_cache: (
-    fn: (...args: unknown[]) => Promise<unknown>,
-    keyParts: string[] = [],
-    options: { revalidate?: number | false } = {},
-  ) => {
-    cacheOptions.push(options)
-    const store = new Map<string, Promise<unknown>>()
-    return (...args: unknown[]) => {
-      const key = JSON.stringify([keyParts, args])
-      if (!store.has(key)) store.set(key, fn(...args))
-      return store.get(key)
-    }
-  },
-}))
+// The chart modules call it at import time, before this file's own top-level
+// code runs, so the recorded options live inside the mock module.
+jest.mock("next/cache", () => {
+  const cacheOptions: { revalidate?: number | false }[] = []
+  return {
+    cacheOptions,
+    unstable_cache: (
+      fn: (...args: unknown[]) => Promise<unknown>,
+      keyParts: string[] = [],
+      options: { revalidate?: number | false } = {},
+    ) => {
+      cacheOptions.push(options)
+      const store = new Map<string, Promise<unknown>>()
+      return (...args: unknown[]) => {
+        const key = JSON.stringify([keyParts, args])
+        if (!store.has(key)) store.set(key, fn(...args))
+        return store.get(key)
+      }
+    },
+  }
+})
+
+const { cacheOptions } = jest.requireMock<{
+  cacheOptions: { revalidate?: number | false }[]
+}>("next/cache")
 
 const queryRaw = prismaSingleton.$queryRaw as unknown as jest.Mock
 
