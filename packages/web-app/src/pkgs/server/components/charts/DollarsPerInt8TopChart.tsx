@@ -3,6 +3,7 @@
  * Displays as a vertical bar chart sorted by best value (lowest $/TOP).
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"
 import { ChartJS, ChartContainer } from "@/pkgs/client/components/charts"
 import {
@@ -25,7 +26,9 @@ const LIMIT_RESULTS = 15
 const GOOD_VALUE_THRESHOLD = 1.2
 const FAIR_VALUE_THRESHOLD = 1.8
 
-async function fetchData(
+const fetchData = cacheChartQuery("DollarsPerInt8TopChart", fetchDataUncached)
+
+async function fetchDataUncached(
   dateRange: DateRange,
 ): Promise<DollarsPerInt8TopRow[]> {
   const { startDate, endDate } = parseDateRange(dateRange.to)

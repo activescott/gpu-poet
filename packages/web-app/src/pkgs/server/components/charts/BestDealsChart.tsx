@@ -3,6 +3,7 @@
  * Displays as a diverging bar chart with success colors for good deals.
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type { DivergingBarChartConfig } from "@/pkgs/isomorphic/model/news"
 import { ChartJS, ChartContainer } from "@/pkgs/client/components/charts"
 import {
@@ -22,12 +23,17 @@ interface BestDealRow {
 
 const LIMIT_RESULTS = 5
 
+const fetchBestDealsData = cacheChartQuery(
+  "BestDealsChart",
+  fetchBestDealsDataUncached,
+)
+
 /**
  * Fetches best deal data for gaming GPUs below MSRP.
  * Uses "lowest average price" (avg of 3 lowest listings) for stable pricing.
  * Filters by gpu.category = 'gaming' and excludes RTX 50 series (covered by scalper premium chart).
  */
-async function fetchBestDealsData(
+async function fetchBestDealsDataUncached(
   dateRange: DateRange,
 ): Promise<BestDealRow[]> {
   const { startDate, endDate } = parseDateRange(dateRange.to)
