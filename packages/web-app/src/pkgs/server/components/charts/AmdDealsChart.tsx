@@ -3,6 +3,7 @@
  * Displays as a diverging bar chart with success colors for good deals.
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type { DivergingBarChartConfig } from "@/pkgs/isomorphic/model/news"
 import { ChartJS, ChartContainer } from "@/pkgs/client/components/charts"
 import {
@@ -22,11 +23,18 @@ interface AmdDealRow {
 
 const LIMIT_RESULTS = 4
 
+const fetchAmdDealsData = cacheChartQuery(
+  "AmdDealsChart",
+  fetchAmdDealsDataUncached,
+)
+
 /**
  * Fetches AMD GPU deals below MSRP.
  * Uses "lowest average price" (avg of 3 lowest listings) for stable pricing.
  */
-async function fetchAmdDealsData(dateRange: DateRange): Promise<AmdDealRow[]> {
+async function fetchAmdDealsDataUncached(
+  dateRange: DateRange,
+): Promise<AmdDealRow[]> {
   const { startDate, endDate } = parseDateRange(dateRange.to)
 
   const result = await prismaSingleton.$queryRaw<AmdDealRow[]>`

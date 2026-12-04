@@ -3,6 +3,7 @@
  * Displays as a horizontal bar chart with danger colors for high premiums.
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"
 import { ChartJS, ChartContainer } from "@/pkgs/client/components/charts"
 import {
@@ -24,11 +25,16 @@ interface ScalperPremiumRow {
 const LIMIT_RESULTS = 6
 const HIGH_PREMIUM_THRESHOLD = 75
 
+const fetchScalperPremiumData = cacheChartQuery(
+  "ScalperPremiumChart",
+  fetchScalperPremiumDataUncached,
+)
+
 /**
  * Fetches scalper premium data for RTX 50 series GPUs.
  * Uses "lowest average price" (avg of 3 lowest listings) for stable pricing.
  */
-async function fetchScalperPremiumData(
+async function fetchScalperPremiumDataUncached(
   dateRange: DateRange,
 ): Promise<ScalperPremiumRow[]> {
   const { startDate, endDate } = parseDateRange(dateRange.to)
@@ -45,7 +51,7 @@ async function fetchScalperPremiumData(
         AND l."createdAt" <= (${endDate} AT TIME ZONE 'UTC')
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= (${startDate} AT TIME ZONE 'UTC'))
         AND l."gpuName" LIKE 'nvidia-geforce-rtx-50%'
-      ORDER BY l."itemId", l."priceValue"::float ASC
+      ORDER BY l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     ),
     ranked AS (
       SELECT "gpuName", price, ROW_NUMBER() OVER (PARTITION BY "gpuName" ORDER BY price ASC) AS rn
