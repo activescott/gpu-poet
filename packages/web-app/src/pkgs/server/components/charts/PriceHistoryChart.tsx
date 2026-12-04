@@ -3,6 +3,7 @@
  * Displays as a line chart with multiple series.
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type {
   LineChartConfig,
   LineChartSeries,
@@ -40,11 +41,16 @@ const COLOR_PALETTE: ("primary" | "success" | "warning" | "danger")[] = [
   "danger",
 ]
 
+const fetchPriceHistoryData = cacheChartQuery(
+  "PriceHistoryChart",
+  fetchPriceHistoryDataUncached,
+)
+
 /**
  * Fetches monthly price history for tracked GPUs.
  * Returns data for the 6 months ending at the specified date.
  */
-async function fetchPriceHistoryData(
+async function fetchPriceHistoryDataUncached(
   dateRange: DateRange,
   gpus: string[] = DEFAULT_GPUS,
 ): Promise<MonthlyPriceRow[]> {
@@ -73,7 +79,7 @@ async function fetchPriceHistoryData(
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" < m.month_date + INTERVAL '1 month'
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= m.month_date)
-      ORDER BY m.month_date, l."itemId", l."priceValue"::float ASC
+      ORDER BY m.month_date, l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     ),
     ranked AS (
       SELECT "gpuName", month_date, price,

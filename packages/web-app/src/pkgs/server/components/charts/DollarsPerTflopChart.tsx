@@ -3,6 +3,7 @@
  * Displays as a vertical bar chart sorted by best value (lowest $/TFLOP).
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"
 import { ChartJS, ChartContainer } from "@/pkgs/client/components/charts"
 import {
@@ -24,7 +25,12 @@ const LIMIT_RESULTS = 15
 const GOOD_VALUE_THRESHOLD = 8
 const FAIR_VALUE_THRESHOLD = 10
 
-async function fetchDollarsPerTflopData(
+const fetchDollarsPerTflopData = cacheChartQuery(
+  "DollarsPerTflopChart",
+  fetchDollarsPerTflopDataUncached,
+)
+
+async function fetchDollarsPerTflopDataUncached(
   dateRange: DateRange,
 ): Promise<DollarsPerTflopRow[]> {
   const { startDate, endDate } = parseDateRange(dateRange.to)
@@ -38,7 +44,7 @@ async function fetchDollarsPerTflopData(
         AND l."source" IN ('ebay', 'amazon')
         AND l."createdAt" <= (${endDate} AT TIME ZONE 'UTC')
         AND (l."archivedAt" IS NULL OR l."archivedAt" >= (${startDate} AT TIME ZONE 'UTC'))
-      ORDER BY l."itemId", l."priceValue"::float ASC
+      ORDER BY l."itemId", l."priceValue"::float ASC, l."gpuName", l."id"
     ),
     ranked AS (
       SELECT "gpuName", price, ROW_NUMBER() OVER (PARTITION BY "gpuName" ORDER BY price ASC) AS rn
