@@ -8,7 +8,7 @@
     "predev": "npm run prep",
     "dev": "next dev --turbopack | pino-pretty",
     "//preinstall": "cd ../../packages/ebay-client && npm i && npm run build",
-    "gen-sitemap": "npx ts-node src/scripts/gen-sitemap.ts",
+    "gen-sitemap": "tsx src/scripts/gen-sitemap.ts",
     "prebuild": "npm run prep",
     "build": "next build",
     "clean": "rm -rf node_modules; rm -rf .next; rm -rf .turbo",
