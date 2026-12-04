@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 607391
-updatedAt: 2026-12-03T05:12:48.769Z
+collectedSamples: 609679
+updatedAt: 2026-12-04T05:36:52.788Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -193,7 +193,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-2-cachyos)
     value: 83
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
-    value: 68
+    value: 76
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-3-cachyos)
     value: 133
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-3.453-cachyos-bc250)
@@ -1103,7 +1103,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.3.5-arch1-1)
     value: 337
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.3.6-arch1-2)
-    value: 327
+    value: 335
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.65
       7.2.7-valve2-2-neptune-72-g31504582a073)
     value: 324
@@ -1127,7 +1127,7 @@ results:
     value: 362
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 LLVM 20.1.2 DRM 3.64
       7.0.0-44-generic)
-    value: 359
+    value: 363
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 LLVM 20.1.8 DRM 3.64
       6.17.0-35-generic)
     value: 349
@@ -1193,7 +1193,7 @@ results:
   - gpuNameRaw: AMD Radeon(TM) 8060S Graphics
     value: 124
   - gpuNameRaw: AMD Radeon(TM) 8065S Graphics
-    value: 147
+    value: 155
   - gpuNameRaw: AMD Radeon(TM) 820M Graphics
     value: 12
   - gpuNameRaw: AMD Radeon(TM) 840M Graphics
@@ -1285,7 +1285,7 @@ results:
     value: 29
   - gpuNameRaw: AMD Steam Machine (radeonsi navi33 ACO DRM 3.65
       7.2.7-valve2-2-neptune-72-g31504582a073)
-    value: 116
+    value: 117
   - gpuNameRaw: ASUS R7 250X Series
     value: 13
   - gpuNameRaw: ASUS R7 265 Series
@@ -1555,7 +1555,7 @@ results:
   - gpuNameRaw: GeForce GTX 880M/PCIe/SSE2
     value: 30
   - gpuNameRaw: GeForce GTX 950/PCIe/SSE2
-    value: 30
+    value: 29
   - gpuNameRaw: GeForce GTX 950M/PCIe/SSE2
     value: 14
   - gpuNameRaw: GeForce GTX 960/PCIe/SSE2
@@ -2173,7 +2173,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4090 D/PCIe/SSE2
     value: 394
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU/PCIe/SSE2
-    value: 246
+    value: 247
   - gpuNameRaw: NVIDIA GeForce RTX 4090/PCIe/SSE2
     value: 420
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU/PCIe/SSE2
@@ -2195,7 +2195,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5070/PCIe/SSE2
     value: 282
   - gpuNameRaw: NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
-    value: 231
+    value: 232
   - gpuNameRaw: NVIDIA GeForce RTX 5080/PCIe/SSE2
     value: 362
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2/PCIe/SSE2
@@ -2267,7 +2267,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A400/PCIe/SSE2
     value: 28
   - gpuNameRaw: NVIDIA RTX A4000 Laptop GPU/PCIe/SSE2
-    value: 104
+    value: 103
   - gpuNameRaw: NVIDIA RTX A4000/PCIe/SSE2
     value: 96
   - gpuNameRaw: NVIDIA RTX A4000H/PCIe/SSE2
@@ -2341,7 +2341,7 @@ results:
   - gpuNameRaw: NVIDIA Tegra JMJWOA-Generic-GPU/PCIe
     value: 53
   - gpuNameRaw: NVIDIA TITAN RTX/PCIe/SSE2
-    value: 192
+    value: 193
   - gpuNameRaw: NVIDIA TITAN V/PCIe/SSE2
     value: 163
   - gpuNameRaw: NVIDIA TITAN X (Pascal)/PCIe/SSE2
@@ -2473,7 +2473,7 @@ results:
   - gpuNameRaw: Quadro RTX 5000 with Max-Q Design/PCIe/SSE2
     value: 64
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2
-    value: 80
+    value: 81
   - gpuNameRaw: Quadro RTX 6000/PCIe/SSE2
     value: 176
   - gpuNameRaw: Quadro RTX 8000/PCIe/SSE2
@@ -2558,6 +2558,8 @@ results:
     value: 56
   - gpuNameRaw: Radeon Pro 580X
     value: 52
+  - gpuNameRaw: Radeon Pro Vega 56
+    value: 88
   - gpuNameRaw: Radeon Pro WX 3100
     value: 7
   - gpuNameRaw: Radeon RX 460
@@ -2575,7 +2577,7 @@ results:
   - gpuNameRaw: Radeon RX 5500 XT
     value: 70
   - gpuNameRaw: Radeon RX 5500M
-    value: 56
+    value: 57
   - gpuNameRaw: Radeon RX 550X
     value: 19
   - gpuNameRaw: Radeon RX 560
@@ -2682,6 +2684,8 @@ results:
     value: 30
   - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce GTX 1660 (NVK TU116) (MESA_NVK))
     value: 53
+  - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce RTX 2060 SUPER (NVK TU106) (MESA_NVK))
+    value: 94
   - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce RTX 3060 (NVK GA106) (MESA_NVK))
     value: 4
   - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce RTX 3090 (NVK GA102) (MESA_NVK))
