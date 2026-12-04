@@ -3,6 +3,7 @@
  * Displays as a diverging bar chart with colors based on direction.
  */
 import { prismaSingleton } from "@/pkgs/server/db/db"
+import { cacheChartQuery } from "./cache"
 import type { DivergingBarChartConfig } from "@/pkgs/isomorphic/model/news"
 import { ChartJS, ChartContainer } from "@/pkgs/client/components/charts"
 import {
@@ -25,11 +26,16 @@ interface PriceChangeRow {
 const LIMIT_RESULTS_DEFAULT = 5
 const MIN_PRICE_THRESHOLD = 100
 
+const fetchPriceChangesData = cacheChartQuery(
+  "PriceChangesChart",
+  fetchPriceChangesDataUncached,
+)
+
 /**
  * Fetches month-over-month price change data.
  * Compares the target month to the previous month.
  */
-async function fetchPriceChangesData(
+async function fetchPriceChangesDataUncached(
   dateRange: DateRange,
   resultCount: number = LIMIT_RESULTS_DEFAULT,
 ): Promise<PriceChangeRow[]> {

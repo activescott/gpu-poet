@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 30430
-updatedAt: 2026-12-01T23:40:33.697Z
+collectedSamples: 30617
+updatedAt: 2026-12-03T05:21:24.352Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -134,7 +134,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5700 XT (RADV NAVI10)
     value: 122
   - gpuNameRaw: AMD Radeon RX 5700 XT 50th Anniversary
-    value: 128
+    value: 129
   - gpuNameRaw: AMD Radeon RX 580 2048SP
     value: 51
   - gpuNameRaw: AMD Radeon RX 580 2048SP (RADV POLARIS10)
@@ -216,7 +216,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600
     value: 140
   - gpuNameRaw: AMD Radeon RX 7600 (RADV NAVI33)
-    value: 134
+    value: 135
   - gpuNameRaw: AMD Radeon RX 7600 XT
     value: 139
   - gpuNameRaw: AMD Radeon RX 7600 XT (RADV NAVI33)
@@ -258,7 +258,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT
     value: 189
   - gpuNameRaw: AMD Radeon RX 9060 XT (RADV GFX1200)
-    value: 192
+    value: 191
   - gpuNameRaw: AMD Radeon RX 9070
     value: 284
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
@@ -340,7 +340,7 @@ results:
   - gpuNameRaw: GeForce GTX 1660 SUPER
     value: 76
   - gpuNameRaw: GeForce GTX 1660 Ti
-    value: 54
+    value: 58
   - gpuNameRaw: Intel(R) Arc(TM) 130T GPU (16GB)
     value: 44
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU (8GB)
@@ -472,7 +472,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1650
     value: 41
   - gpuNameRaw: NVIDIA GeForce GTX 1650 SUPER
-    value: 49
+    value: 50
   - gpuNameRaw: NVIDIA GeForce GTX 1650 Ti
     value: 41
   - gpuNameRaw: NVIDIA GeForce GTX 1650 with Max-Q Design
@@ -497,6 +497,8 @@ results:
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 760
     value: 26
+  - gpuNameRaw: NVIDIA GeForce GTX 770
+    value: 38
   - gpuNameRaw: NVIDIA GeForce GTX 860M
     value: 16
   - gpuNameRaw: NVIDIA GeForce GTX 950
@@ -506,7 +508,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 960
     value: 33
   - gpuNameRaw: NVIDIA GeForce GTX 970
-    value: 53
+    value: 52
   - gpuNameRaw: NVIDIA GeForce GTX 980
     value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti
@@ -574,7 +576,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti
     value: 193
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti Laptop GPU
-    value: 105
+    value: 107
   - gpuNameRaw: NVIDIA GeForce RTX 3080
     value: 140
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Laptop GPU
@@ -598,7 +600,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070
     value: 210
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU
-    value: 157
+    value: 156
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER
     value: 237
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti
@@ -606,7 +608,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 287
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 355
+    value: 356
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 229
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
@@ -622,7 +624,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060
     value: 155
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU
-    value: 141
+    value: 142
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti
     value: 197
   - gpuNameRaw: NVIDIA GeForce RTX 5070
@@ -653,6 +655,8 @@ results:
     value: 67
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation Laptop GPU
     value: 93
+  - gpuNameRaw: NVIDIA RTX 4000 Ada Generation Laptop GPU
+    value: 148
   - gpuNameRaw: NVIDIA RTX 500 Ada Generation Laptop GPU
     value: 66
   - gpuNameRaw: NVIDIA RTX A1000 Laptop GPU
