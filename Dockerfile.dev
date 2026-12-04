@@ -1,4 +1,4 @@
-FROM node:20-slim
+FROM node:26-slim
 
 # Install dependencies and tools needed for development
 # Canvas native dependencies required for chartjs-node-canvas server-side chart rendering

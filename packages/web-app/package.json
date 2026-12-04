@@ -75,7 +75,7 @@
     "@activescott/eslint-config": "^2.3.6",
     "@types/common-tags": "^1.8.4",
     "@types/jest": "^29.5.10",
-    "@types/node": "^20",
+    "@types/node": "^26.0.0",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "dotenv": "^18.0.0",
