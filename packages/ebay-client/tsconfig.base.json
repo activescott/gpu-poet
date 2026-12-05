@@ -9,6 +9,8 @@
   ],
   "compilerOptions": {
     "declaration": true,
-    "esModuleInterop": true
+    "esModuleInterop": true,
+    "types": ["node", "jest"],
+    "rootDir": "./src"
   }
 }

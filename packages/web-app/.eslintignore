@@ -4,7 +4,7 @@ node_modules/
 .nyc_output/
 coverage/
 /public/
-jest.config.ts
+jest.config.js
 next.config.js
 next-env.d.ts
 /src/mdx-components.tsx
