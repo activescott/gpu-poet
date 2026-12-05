@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 4245
-updatedAt: 2026-12-04T05:47:29.001Z
+collectedSamples: 4320
+updatedAt: 2026-12-05T14:14:26.970Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 86
@@ -46,7 +46,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600M
     value: 29
   - gpuNameRaw: AMD Radeon RX 6700 XT
-    value: 56
+    value: 55
   - gpuNameRaw: AMD Radeon RX 6700 XT (RADV NAVI22)
     value: 53
   - gpuNameRaw: AMD Radeon RX 6750 XT
@@ -96,9 +96,9 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 GRE
     value: 100
   - gpuNameRaw: AMD Radeon RX 9070 XT
-    value: 132
+    value: 133
   - gpuNameRaw: AMD Radeon RX 9070 XT (RADV GFX1201)
-    value: 125
+    value: 129
   - gpuNameRaw: AMD Radeon(TM) 8060S Graphics
     value: 49
   - gpuNameRaw: AMD Radeon(TM) Graphics
