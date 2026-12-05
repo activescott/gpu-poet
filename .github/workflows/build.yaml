@@ -95,7 +95,7 @@ jobs:
         # network traffic until cancelled (up to the 6h job limit); fail fast
         # instead. See #74.
         timeout-minutes: 20
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: Dockerfile
