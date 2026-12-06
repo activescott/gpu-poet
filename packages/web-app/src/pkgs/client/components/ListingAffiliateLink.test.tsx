@@ -26,7 +26,7 @@ function customIdFor(pathname: string): string | null {
       Buy
     </ListingAffiliateLink>,
   )
-  const href = /href="([^"]+)"/.exec(html)![1].replace(/&amp;/g, "&")
+  const href = /href="([^"]+)"/.exec(html)![1].replaceAll("&amp;", "&")
   const to = new URL(href, "https://x.test").searchParams.get("to")!
   return new URL(to).searchParams.get("customid")
 }

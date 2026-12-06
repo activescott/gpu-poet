@@ -1,6 +1,11 @@
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { AnalyticsActions, useAnalytics } from "../analytics/reporter"
 import { Listing } from "@/pkgs/isomorphic/model"
+import {
+  customIdForPath,
+  withCustomId,
+} from "@/pkgs/isomorphic/affiliateCustomId"
 
 interface AffiliateLinkProps {
   to: string
@@ -25,9 +30,11 @@ export function ListingAffiliateLink({
   listing,
 }: AffiliateLinkProps) {
   const analytics = useAnalytics()
+  const pathname = usePathname()
+  const target = withCustomId(to, customIdForPath(pathname ?? "/"))
   return (
     <Link
-      href={`/bye?to=${encodeURIComponent(to)}`}
+      href={`/bye?to=${encodeURIComponent(target)}`}
       prefetch={true}
       onClick={() => {
         analytics.trackAction(AnalyticsActions.BuyNow, {

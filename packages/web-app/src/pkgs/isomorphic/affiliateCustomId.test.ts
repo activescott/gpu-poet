@@ -27,7 +27,7 @@ describe("customIdForPath", () => {
   it("keeps the id within 100 characters and URL-safe", () => {
     const id = customIdForPath(`/gpu/shop/${"A_b".repeat(100)}`)
     expect(id.length).toBeLessThanOrEqual(100)
-    expect(id).toMatch(/^[a-z0-9-]+$/)
+    expect(id).toMatch(/^[\da-z-]+$/)
   })
 })
 
