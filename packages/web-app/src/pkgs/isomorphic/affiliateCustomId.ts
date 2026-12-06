@@ -27,8 +27,8 @@ export function customIdForPath(pathname: string): string {
     id = `shop-${third}`
   } else if (first === "gpu" && second === "learn" && third === "card") {
     id = fourth ? `card-${fourth}` : "card"
-  } else if (first === "gpu" && second === "price-compare" && fourth) {
-    id = `price-compare-${fourth}`
+  } else if (first === "gpu" && second === "price-compare") {
+    id = fourth ? `price-compare-${fourth}` : "price-compare"
   } else if (first === "gpu" && second === "learn" && third === "price") {
     id = fifth ? `price-${fifth}` : "price"
   } else if (first === "gpu" && second === "market-report" && third) {
@@ -41,7 +41,7 @@ export function customIdForPath(pathname: string): string {
   } else if (first === "news") {
     id = second ? `news-${second}` : "news"
   }
-  return id.slice(0, MAX_LENGTH)
+  return id.slice(0, MAX_LENGTH).replace(/-+$/, "")
 }
 
 /** Sets (replacing any existing value) the customid query param of a URL. */

@@ -31,7 +31,10 @@ export function ListingAffiliateLink({
 }: AffiliateLinkProps) {
   const analytics = useAnalytics()
   const pathname = usePathname()
-  const target = withCustomId(to, customIdForPath(pathname ?? "/"))
+  const isEbay = (listing.source ?? "ebay") === "ebay"
+  const target = isEbay
+    ? withCustomId(to, customIdForPath(pathname ?? "/"))
+    : to
   return (
     <Link
       href={`/bye?to=${encodeURIComponent(target)}`}
