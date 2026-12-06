@@ -18,7 +18,7 @@
   "workspaces": [
     "packages/*"
   ],
-  "packageManager": "npm@10.9.11",
+  "packageManager": "npm@12.2.3",
   "devDependencies": {
     "canvas": "^3.2.0",
     "turbo": "^2.9.14",
