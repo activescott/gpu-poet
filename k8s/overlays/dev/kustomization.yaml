@@ -30,6 +30,18 @@ patches:
     target:
       kind: StatefulSet
       name: db
+  # postgres 18+ images keep data in /var/lib/postgresql/<major>/docker and exit
+  # at startup when a volume is mounted at the old /var/lib/postgresql/data path.
+  # Mount the volume one level up. An existing dev volume holds a major-15 data
+  # directory, so it must be recreated once: npm run dev:reset, ./scripts/dev,
+  # then ./scripts/restore-prod-db.
+  - patch: |-
+      - op: replace
+        path: /spec/template/spec/containers/0/volumeMounts/0/mountPath
+        value: /var/lib/postgresql
+    target:
+      kind: StatefulSet
+      name: db
   # Suspend eBay revalidation CronJob in dev.
   # The local dev DB is typically a snapshot from ./scripts/restore-prod-db which
   # already contains fresh listings. If the cron runs against stale snapshot data,
