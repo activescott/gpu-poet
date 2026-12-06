@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 277221
-updatedAt: 2026-12-05T13:11:01.317Z
+collectedSamples: 278305
+updatedAt: 2026-12-06T11:10:26.487Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 167
@@ -85,7 +85,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.9-ogc3.1.fc44.x86_64)
     value: 85
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
-    value: 84
+    value: 82
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.50-valve2-1-neptune-618-gc7289a96b14d)
     value: 70
@@ -168,7 +168,7 @@ results:
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series
     value: 34
   - gpuNameRaw: AMD Radeon R9 200 Series
-    value: 36
+    value: 34
   - gpuNameRaw: AMD Radeon R9 270 1024SP
     value: 16
   - gpuNameRaw: AMD RADEON R9 M395
@@ -348,7 +348,7 @@ results:
       6.19.10-1-cachyos)
     value: 159
   - gpuNameRaw: AMD Radeon RX 7800M
-    value: 107
+    value: 105
   - gpuNameRaw: AMD Radeon RX 7900 GRE
     value: 200
   - gpuNameRaw: AMD Radeon RX 7900 GRE (radeonsi navi31 ACO DRM 3.64 7.2.4-3-cachyos)
@@ -402,6 +402,8 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 LLVM 21.1.8 DRM 3.64
       6.19.5-200.nobara.fc43.x86_64)
     value: 284
+  - gpuNameRaw: AMD Radeon RX 9050
+    value: 78
   - gpuNameRaw: AMD Radeon RX 9060
     value: 116
   - gpuNameRaw: AMD Radeon RX 9060 XT
@@ -423,6 +425,9 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64
       7.3.5-ogc3.1.fc45.x86_64)
     value: 129
+  - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64
+      7.3.6-ogc4.1.fc45.x86_64)
+    value: 131
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 LLVM 21.1.8 DRM 3.64
       6.17.0-14-generic)
     value: 130
@@ -459,7 +464,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 GRE
     value: 185
   - gpuNameRaw: AMD Radeon RX 9070 XT
-    value: 244
+    value: 245
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 6.17.0-35-generic)
     value: 235
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 6.18.38-2-lts)
@@ -488,7 +493,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-42-generic)
     value: 234
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-44-generic)
-    value: 233
+    value: 236
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.10-2-cachyos)
     value: 278
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64
@@ -892,7 +897,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 780/PCIe/SSE2
     value: 37
   - gpuNameRaw: NVIDIA GeForce GTX 950/PCIe/SSE2
-    value: 18
+    value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 960/PCIe/SSE2
     value: 23
   - gpuNameRaw: NVIDIA GeForce GTX 970/PCIe/SSE2
@@ -982,7 +987,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2
     value: 122
   - gpuNameRaw: NVIDIA GeForce RTX 4060/PCIe/SSE2
-    value: 81
+    value: 82
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU/PCIe/SSE2
     value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
@@ -1002,7 +1007,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4090 D/PCIe/SSE2
     value: 306
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU/PCIe/SSE2
-    value: 184
+    value: 185
   - gpuNameRaw: NVIDIA GeForce RTX 4090/PCIe/SSE2
     value: 326
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU/PCIe/SSE2
@@ -1044,7 +1049,7 @@ results:
   - gpuNameRaw: NVIDIA P106-100/PCIe/SSE2
     value: 40
   - gpuNameRaw: NVIDIA RTX 1000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 50
+    value: 43
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 69
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation/PCIe/SSE2
@@ -1082,7 +1087,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A2000 Laptop GPU/PCIe/SSE2
     value: 35
   - gpuNameRaw: NVIDIA RTX A2000/PCIe/SSE2
-    value: 38
+    value: 39
   - gpuNameRaw: NVIDIA RTX A3000 12GB Laptop GPU/PCIe/SSE2
     value: 38
   - gpuNameRaw: NVIDIA RTX A3000 Laptop GPU/PCIe/SSE2
@@ -1168,7 +1173,7 @@ results:
   - gpuNameRaw: Quadro M4000/PCIe/SSE2
     value: 21
   - gpuNameRaw: Quadro M6000/PCIe/SSE2
-    value: 48
+    value: 47
   - gpuNameRaw: Quadro P1000/PCIe/SSE2
     value: 16
   - gpuNameRaw: Quadro P2000/PCIe/SSE2
