@@ -6,7 +6,8 @@ describe("customIdForPath", () => {
     ["/gpu/ranking/ai/fp16-tflops", "ranking-fp16-tflops"],
     ["/gpu/shop/nvidia-rtx-4090", "shop-nvidia-rtx-4090"],
     ["/gpu/learn/card/nvidia-rtx-4090", "card-nvidia-rtx-4090"],
-    ["/gpu/price-compare/ai/nvidia-rtx-4090", "price-compare-nvidia-rtx-4090"],
+    ["/gpu/price-compare", "price-compare"],
+    ["/gpu/price-compare/ai/fp16-tflops", "price-compare-fp16-tflops"],
     ["/gpu/learn/price/2026-11/nvidia-rtx-4090", "price-nvidia-rtx-4090"],
     [
       "/gpu/market-report/gpu-market-report-november-2026",
@@ -28,6 +29,12 @@ describe("customIdForPath", () => {
     const id = customIdForPath(`/gpu/shop/${"A_b".repeat(100)}`)
     expect(id.length).toBeLessThanOrEqual(100)
     expect(id).toMatch(/^[\da-z-]+$/)
+  })
+
+  it("does not end with a dash after truncation", () => {
+    const id = customIdForPath(`/gpu/shop/${"a".repeat(94)}-b`)
+    expect(id).toHaveLength(99)
+    expect(id).not.toMatch(/-$/)
   })
 })
 
