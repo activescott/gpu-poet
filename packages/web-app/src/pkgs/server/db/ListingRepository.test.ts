@@ -179,6 +179,6 @@ describe("getAvailabilityTrends", () => {
 
     const sql = (queryRaw.mock.calls[0][0] as readonly string[]).join("?")
     expect(sql).toContain("days_listed")
-    expect(sql).not.toMatch(/EXTRACT\s*\(\s*EPOCH/i)
+    expect(sql).not.toMatch(/extract\s*\(\s*epoch/i)
   })
 })
