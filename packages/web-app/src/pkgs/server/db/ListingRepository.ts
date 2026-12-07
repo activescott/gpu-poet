@@ -1073,7 +1073,7 @@ export async function getAvailabilityTrends(
         d.day,
         l."itemId",
         l."sellerUsername",
-        EXTRACT(EPOCH FROM (d.day - l."itemCreationDate"::date)) / 86400 AS days_listed
+        (d.day - l."itemCreationDate"::date) AS days_listed
       FROM days d
       CROSS JOIN "Listing" l
       WHERE l."gpuName" = ${gpuName}
