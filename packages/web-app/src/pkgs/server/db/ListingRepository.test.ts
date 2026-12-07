@@ -1,6 +1,7 @@
 import {
   addOrRefreshListingsForGpu,
   excludeListingForDataQuality,
+  getAvailabilityTrends,
   getLatestListingDate,
   getPriceStats,
   topNListingsByCostPerformance,
@@ -161,5 +162,23 @@ describe("getLatestListingDate", () => {
     const result = await getLatestListingDate()
     console.log("latest listing date:", result)
     expect(result).toBeInstanceOf(Date)
+  })
+})
+
+describe("getAvailabilityTrends", () => {
+  // CI has no database, so this pins the query text. `date - date` is an
+  // integer number of days, and Postgres rejects EXTRACT(EPOCH FROM <integer>)
+  // with "function pg_catalog.extract(unknown, integer) does not exist".
+  it("does not call EXTRACT on the integer day difference", async () => {
+    const queryRaw = jest.fn().mockResolvedValue([])
+    const prisma = {
+      $queryRaw: queryRaw,
+    } as unknown as PrismaClientWithinTransaction
+
+    await getAvailabilityTrends("nvidia-rtx-4090", 3, prisma)
+
+    const sql = (queryRaw.mock.calls[0][0] as readonly string[]).join("?")
+    expect(sql).toContain("days_listed")
+    expect(sql).not.toMatch(/EXTRACT\s*\(\s*EPOCH/i)
   })
 })
