@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 15235
-updatedAt: 2026-12-06T11:49:46.070Z
+collectedSamples: 15317
+updatedAt: 2026-12-07T15:28:05.178Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 164
@@ -48,7 +48,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5700
     value: 69
   - gpuNameRaw: AMD Radeon RX 5700 XT
-    value: 83
+    value: 84
   - gpuNameRaw: AMD Radeon RX 5700 XT (RADV NAVI10)
     value: 79
   - gpuNameRaw: AMD Radeon RX 5700 XT 50th Anniversary
@@ -128,7 +128,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7800 XT (RADV NAVI32)
     value: 165
   - gpuNameRaw: AMD Radeon RX 7900 GRE
-    value: 198
+    value: 197
   - gpuNameRaw: AMD Radeon RX 7900 GRE (RADV NAVI31)
     value: 183
   - gpuNameRaw: AMD Radeon RX 7900 XT
@@ -142,7 +142,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT
     value: 137
   - gpuNameRaw: AMD Radeon RX 9060 XT (RADV GFX1200)
-    value: 132
+    value: 131
   - gpuNameRaw: AMD Radeon RX 9070
     value: 200
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
@@ -154,7 +154,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT
     value: 243
   - gpuNameRaw: AMD Radeon RX 9070 XT (RADV GFX1201)
-    value: 244
+    value: 243
   - gpuNameRaw: AMD Radeon RX Vega (RADV VEGA10)
     value: 60
   - gpuNameRaw: AMD Radeon RX590 GME
@@ -266,7 +266,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3070
     value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Laptop GPU
-    value: 76
+    value: 77
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti
     value: 130
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti Laptop GPU
@@ -334,19 +334,23 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5080 Laptop GPU
     value: 172
   - gpuNameRaw: NVIDIA GeForce RTX 5090
-    value: 436
+    value: 435
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
     value: 426
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
     value: 205
   - gpuNameRaw: NVIDIA RTX A2000 Laptop GPU
     value: 35
+  - gpuNameRaw: NVIDIA RTX A3000 Laptop GPU
+    value: 60
   - gpuNameRaw: NVIDIA RTX A5000
     value: 113
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Workstation Edition
     value: 490
   - gpuNameRaw: NVIDIA T1200 Laptop GPU
     value: 26
+  - gpuNameRaw: Quadro RTX 4000
+    value: 61
   - gpuNameRaw: Radeon (TM) RX 470 Graphics
     value: 40
   - gpuNameRaw: Radeon (TM) RX 480 Graphics
