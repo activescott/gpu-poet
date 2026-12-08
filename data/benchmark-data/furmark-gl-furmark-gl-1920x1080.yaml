@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 617982
-updatedAt: 2026-12-07T14:27:48.002Z
+collectedSamples: 620332
+updatedAt: 2026-12-08T14:56:39.681Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -365,7 +365,7 @@ results:
   - gpuNameRaw: AMD Radeon 6600M and 6700M Series
     value: 5
   - gpuNameRaw: AMD Radeon 6700
-    value: 133
+    value: 132
   - gpuNameRaw: AMD Radeon 740M Graphics
     value: 12
   - gpuNameRaw: AMD Radeon 760M Graphics
@@ -394,7 +394,7 @@ results:
   - gpuNameRaw: AMD Radeon AI PRO R9700
     value: 331
   - gpuNameRaw: AMD Radeon Embedded E9390
-    value: 38
+    value: 39
   - gpuNameRaw: AMD Radeon Graphics
     value: 26
   - gpuNameRaw: AMD Radeon Graphics (radeonsi gfx1013 ACO DRM 3.61 6.14.6-200.fc41.x86_64)
@@ -476,7 +476,7 @@ results:
   - gpuNameRaw: AMD Radeon HD 6770
     value: 14
   - gpuNameRaw: AMD Radeon HD 6800 Series
-    value: 19
+    value: 18
   - gpuNameRaw: AMD Radeon HD 6900 Series
     value: 22
   - gpuNameRaw: AMD Radeon HD 6900M Series
@@ -901,7 +901,7 @@ results:
       6.18.9-1-cachyos-bore)
     value: 292
   - gpuNameRaw: AMD Radeon RX 6800M
-    value: 120
+    value: 119
   - gpuNameRaw: AMD Radeon RX 6800S
     value: 111
   - gpuNameRaw: AMD Radeon RX 6850M XT
@@ -1050,6 +1050,8 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64
       7.2.3-ogc3.1.fc44.x86_64)
     value: 174
+  - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.3.8-1-cachyos)
+    value: 197
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 LLVM 21.1.8 DRM 3.64
       6.17.0-14-generic)
     value: 190
@@ -1202,7 +1204,7 @@ results:
   - gpuNameRaw: AMD Radeon(TM) 780M Graphics
     value: 25
   - gpuNameRaw: AMD Radeon(TM) 8050S Graphics
-    value: 91
+    value: 97
   - gpuNameRaw: AMD Radeon(TM) 8060S Graphics
     value: 124
   - gpuNameRaw: AMD Radeon(TM) 8065S Graphics
@@ -1474,7 +1476,7 @@ results:
   - gpuNameRaw: GeForce GTX 1650 with Max-Q Design/PCIe/SSE2
     value: 33
   - gpuNameRaw: GeForce GTX 1650/PCIe/SSE2
-    value: 40
+    value: 41
   - gpuNameRaw: GeForce GTX 1660 SUPER/PCIe/SSE2
     value: 79
   - gpuNameRaw: GeForce GTX 1660 Ti with Max-Q Design/PCIe/SSE2
@@ -1566,7 +1568,7 @@ results:
   - gpuNameRaw: GeForce GTX 850M/PCIe/SSE2
     value: 13
   - gpuNameRaw: GeForce GTX 860M/PCIe/SSE2
-    value: 16
+    value: 18
   - gpuNameRaw: GeForce GTX 870M/PCIe/SSE2
     value: 25
   - gpuNameRaw: GeForce GTX 880M/PCIe/SSE2
@@ -1620,7 +1622,7 @@ results:
   - gpuNameRaw: GeForce RTX 2060/PCIe/SSE2
     value: 85
   - gpuNameRaw: GeForce RTX 2070 Super with Max-Q Design/PCIe/SSE2
-    value: 80
+    value: 82
   - gpuNameRaw: GeForce RTX 2070 Super/PCIe/SSE2
     value: 99
   - gpuNameRaw: GeForce RTX 2070 SUPER/PCIe/SSE2
@@ -1726,7 +1728,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) Pro B60 Graphics
     value: 123
   - gpuNameRaw: Intel(R) Arc(TM) Pro B70 Graphics
-    value: 197
+    value: 196
   - gpuNameRaw: Intel(R) Arc(TM) Pro Graphics
     value: 30
   - gpuNameRaw: Intel(R) Graphics
@@ -2174,7 +2176,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060/PCIe/SSE2
     value: 121
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU/PCIe/SSE2
-    value: 149
+    value: 148
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
     value: 245
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER/PCIe/SSE2
@@ -2190,9 +2192,9 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080/PCIe/SSE2
     value: 353
   - gpuNameRaw: NVIDIA GeForce RTX 4090 D/PCIe/SSE2
-    value: 395
+    value: 396
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU/PCIe/SSE2
-    value: 246
+    value: 247
   - gpuNameRaw: NVIDIA GeForce RTX 4090/PCIe/SSE2
     value: 420
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU/PCIe/SSE2
@@ -2248,7 +2250,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 3000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 108
   - gpuNameRaw: NVIDIA RTX 3500 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 169
+    value: 167
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 186
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation/PCIe/SSE2
@@ -2300,7 +2302,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A5000 Laptop GPU/PCIe/SSE2
     value: 97
   - gpuNameRaw: NVIDIA RTX A5000/PCIe/SSE2
-    value: 156
+    value: 157
   - gpuNameRaw: NVIDIA RTX A5500 Laptop GPU/PCIe/SSE2
     value: 65
   - gpuNameRaw: NVIDIA RTX A5500/PCIe/SSE2
@@ -2350,7 +2352,7 @@ results:
   - gpuNameRaw: NVIDIA T400/PCIe/SSE2
     value: 20
   - gpuNameRaw: NVIDIA T500/PCIe/SSE2
-    value: 19
+    value: 20
   - gpuNameRaw: NVIDIA T550 Laptop GPU/PCIe/SSE2
     value: 20
   - gpuNameRaw: NVIDIA T600 Laptop GPU/PCIe/SSE2
@@ -2504,7 +2506,7 @@ results:
   - gpuNameRaw: Quadro T2000 with Max-Q Design/PCIe/SSE2
     value: 35
   - gpuNameRaw: Quadro T2000/PCIe/SSE2
-    value: 37
+    value: 38
   - gpuNameRaw: Radeon (TM) 520
     value: 7
   - gpuNameRaw: Radeon (TM) Pro WX 4100
@@ -2550,7 +2552,7 @@ results:
   - gpuNameRaw: Radeon 540X Series
     value: 9
   - gpuNameRaw: Radeon 550
-    value: 13
+    value: 12
   - gpuNameRaw: Radeon 550X Series
     value: 9
   - gpuNameRaw: Radeon 7
@@ -2608,7 +2610,7 @@ results:
   - gpuNameRaw: Radeon RX 560 XT
     value: 54
   - gpuNameRaw: Radeon RX 560/570 Series
-    value: 59
+    value: 58
   - gpuNameRaw: Radeon RX 560X
     value: 25
   - gpuNameRaw: Radeon RX 560X Series
@@ -2704,7 +2706,7 @@ results:
   - gpuNameRaw: zink Vulkan 1.4(AMD BC-250 Graphics (MESA_RADV))
     value: 49
   - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce GTX 1650 (NVK TU117) (MESA_NVK))
-    value: 30
+    value: 34
   - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce GTX 1660 (NVK TU116) (MESA_NVK))
     value: 53
   - gpuNameRaw: zink Vulkan 1.4(NVIDIA GeForce GTX 1660 Ti (NVK TU116) (MESA_NVK))
