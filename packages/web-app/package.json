@@ -54,7 +54,7 @@
     "glob": "^15.0.0",
     "irritable-iterable": "^1.4.0",
     "lodash": "^4.17.21",
-    "next": "^15.5.28",
+    "next": "^16.0.0",
     "next-mdx-remote": "^6.0.0",
     "pino": "^9.6.0",
     "posthog-js": "^1.298.1",
