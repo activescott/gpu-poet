@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 31738
-updatedAt: 2026-12-09T17:05:07.288Z
+collectedSamples: 31939
+updatedAt: 2026-12-10T19:55:15.494Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -96,7 +96,7 @@ results:
   - gpuNameRaw: AMD Radeon R7 350 Series
     value: 11
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series
-    value: 41
+    value: 40
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series (RADV TAHITI)
     value: 48
   - gpuNameRaw: AMD Radeon R9 200 Series
@@ -188,7 +188,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 GRE 10GB
     value: 139
   - gpuNameRaw: AMD Radeon RX 6750 GRE 12GB
-    value: 147
+    value: 148
   - gpuNameRaw: AMD Radeon RX 6750 XT
     value: 161
   - gpuNameRaw: AMD Radeon RX 6750 XT (RADV NAVI22)
@@ -230,7 +230,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600S
     value: 100
   - gpuNameRaw: AMD Radeon RX 7650 GRE
-    value: 141
+    value: 140
   - gpuNameRaw: AMD Radeon RX 7700 XT
     value: 191
   - gpuNameRaw: AMD Radeon RX 7700 XT (RADV NAVI32)
@@ -278,7 +278,7 @@ results:
   - gpuNameRaw: AMD Radeon RX590 GME
     value: 57
   - gpuNameRaw: AMD Radeon RX6500 XT
-    value: 78
+    value: 77
   - gpuNameRaw: AMD Radeon Vega 11 Graphics (RADV RAVEN)
     value: 13
   - gpuNameRaw: AMD Radeon Vega 8 Graphics (RADV RAVEN)
@@ -343,6 +343,8 @@ results:
     value: 76
   - gpuNameRaw: GeForce GTX 1660 Ti
     value: 58
+  - gpuNameRaw: GeForce RTX 2060
+    value: 75
   - gpuNameRaw: Intel(R) Arc(TM) 130T GPU (16GB)
     value: 44
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU (8GB)
@@ -366,7 +368,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
     value: 158
   - gpuNameRaw: Intel(R) Arc(tm) A750 Graphics (DG2)
-    value: 131
+    value: 132
   - gpuNameRaw: Intel(R) Arc(TM) A770 Graphics
     value: 186
   - gpuNameRaw: Intel(R) Arc(tm) A770 Graphics (DG2)
@@ -421,6 +423,8 @@ results:
     value: 6
   - gpuNameRaw: Intel(R) UHD Graphics
     value: 12
+  - gpuNameRaw: Intel(R) UHD Graphics 610
+    value: 2
   - gpuNameRaw: Intel(R) UHD Graphics 620
     value: 4
   - gpuNameRaw: Intel(R) UHD Graphics 620 (KBL GT2)
@@ -456,7 +460,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1050 Ti
     value: 30
   - gpuNameRaw: NVIDIA GeForce GTX 1060
-    value: 47
+    value: 46
   - gpuNameRaw: NVIDIA GeForce GTX 1060 3GB
     value: 55
   - gpuNameRaw: NVIDIA GeForce GTX 1060 5GB
@@ -500,7 +504,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 750
     value: 16
   - gpuNameRaw: NVIDIA GeForce GTX 750 Ti
-    value: 20
+    value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 760
     value: 26
   - gpuNameRaw: NVIDIA GeForce GTX 770
@@ -630,7 +634,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060
     value: 155
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU
-    value: 141
+    value: 140
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti
     value: 197
   - gpuNameRaw: NVIDIA GeForce RTX 5070
