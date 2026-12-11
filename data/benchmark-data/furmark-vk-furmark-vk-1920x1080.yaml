@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 31939
-updatedAt: 2026-12-10T19:55:15.494Z
+collectedSamples: 32117
+updatedAt: 2026-12-11T19:20:41.604Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -136,7 +136,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5700 XT 50th Anniversary
     value: 129
   - gpuNameRaw: AMD Radeon RX 580 2048SP
-    value: 51
+    value: 50
   - gpuNameRaw: AMD Radeon RX 580 2048SP (RADV POLARIS10)
     value: 45
   - gpuNameRaw: AMD Radeon RX 580 Series (RADV POLARIS10)
@@ -253,6 +253,8 @@ results:
     value: 347
   - gpuNameRaw: AMD Radeon RX 7900 XTX (RADV NAVI31)
     value: 392
+  - gpuNameRaw: AMD Radeon RX 9050
+    value: 119
   - gpuNameRaw: AMD Radeon RX 9060
     value: 169
   - gpuNameRaw: AMD Radeon RX 9060 (RADV GFX1200)
@@ -344,7 +346,7 @@ results:
   - gpuNameRaw: GeForce GTX 1660 Ti
     value: 58
   - gpuNameRaw: GeForce RTX 2060
-    value: 75
+    value: 73
   - gpuNameRaw: Intel(R) Arc(TM) 130T GPU (16GB)
     value: 44
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU (8GB)
@@ -460,13 +462,13 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1050 Ti
     value: 30
   - gpuNameRaw: NVIDIA GeForce GTX 1060
-    value: 46
+    value: 47
   - gpuNameRaw: NVIDIA GeForce GTX 1060 3GB
     value: 55
   - gpuNameRaw: NVIDIA GeForce GTX 1060 5GB
     value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 1060 6GB
-    value: 62
+    value: 61
   - gpuNameRaw: NVIDIA GeForce GTX 1070
     value: 83
   - gpuNameRaw: NVIDIA GeForce GTX 1070 Ti
@@ -506,7 +508,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 750 Ti
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 760
-    value: 26
+    value: 27
   - gpuNameRaw: NVIDIA GeForce GTX 770
     value: 38
   - gpuNameRaw: NVIDIA GeForce GTX 860M
@@ -517,6 +519,8 @@ results:
     value: 12
   - gpuNameRaw: NVIDIA GeForce GTX 960
     value: 33
+  - gpuNameRaw: NVIDIA GeForce GTX 960M
+    value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 970
     value: 52
   - gpuNameRaw: NVIDIA GeForce GTX 980
@@ -604,7 +608,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060
     value: 115
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Laptop GPU
-    value: 137
+    value: 138
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Ti
     value: 177
   - gpuNameRaw: NVIDIA GeForce RTX 4070
@@ -618,7 +622,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 287
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 356
+    value: 357
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 228
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
@@ -626,7 +630,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4090
     value: 448
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
-    value: 243
+    value: 236
   - gpuNameRaw: NVIDIA GeForce RTX 5050
     value: 130
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU
@@ -634,7 +638,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060
     value: 155
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU
-    value: 140
+    value: 141
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti
     value: 197
   - gpuNameRaw: NVIDIA GeForce RTX 5070
@@ -650,7 +654,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5080 Laptop GPU
     value: 233
   - gpuNameRaw: NVIDIA GeForce RTX 5090
-    value: 572
+    value: 571
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
     value: 559
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
@@ -731,6 +735,8 @@ results:
     value: 119
   - gpuNameRaw: Quadro T1000
     value: 38
+  - gpuNameRaw: Quadro T1000 with Max-Q Design
+    value: 32
   - gpuNameRaw: Quadro T2000
     value: 36
   - gpuNameRaw: Quadro T2000 with Max-Q Design

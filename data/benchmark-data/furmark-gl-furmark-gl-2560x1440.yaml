@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 282722
-updatedAt: 2026-12-10T18:48:25.510Z
+collectedSamples: 283603
+updatedAt: 2026-12-11T17:55:25.214Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -170,7 +170,7 @@ results:
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series
     value: 34
   - gpuNameRaw: AMD Radeon R9 200 Series
-    value: 34
+    value: 35
   - gpuNameRaw: AMD Radeon R9 270 1024SP
     value: 16
   - gpuNameRaw: AMD RADEON R9 M395
@@ -269,7 +269,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6700S
     value: 66
   - gpuNameRaw: AMD Radeon RX 6750 GRE 10GB
-    value: 95
+    value: 96
   - gpuNameRaw: AMD Radeon RX 6750 GRE 12GB
     value: 113
   - gpuNameRaw: AMD Radeon RX 6750 XT
@@ -329,7 +329,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600S
     value: 72
   - gpuNameRaw: AMD Radeon RX 7650 GRE
-    value: 105
+    value: 104
   - gpuNameRaw: AMD Radeon RX 7700
     value: 56
   - gpuNameRaw: AMD Radeon RX 7700 XT
@@ -979,7 +979,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2
     value: 80
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Ti Laptop GPU/PCIe/SSE2
-    value: 83
+    value: 82
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Ti/PCIe/SSE2
     value: 128
   - gpuNameRaw: NVIDIA GeForce RTX 3080/PCIe/SSE2
@@ -1005,7 +1005,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2
     value: 213
   - gpuNameRaw: NVIDIA GeForce RTX 4070/PCIe/SSE2
-    value: 152
+    value: 151
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU/PCIe/SSE2
     value: 159
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER/PCIe/SSE2
@@ -1075,7 +1075,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 4500 Ada Generation/PCIe/SSE2
     value: 164
   - gpuNameRaw: NVIDIA RTX 500 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 34
+    value: 33
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 149
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation/PCIe/SSE2
@@ -1093,7 +1093,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A2000 8GB Laptop GPU/PCIe/SSE2
     value: 28
   - gpuNameRaw: NVIDIA RTX A2000 Laptop GPU/PCIe/SSE2
-    value: 35
+    value: 34
   - gpuNameRaw: NVIDIA RTX A2000/PCIe/SSE2
     value: 40
   - gpuNameRaw: NVIDIA RTX A3000 12GB Laptop GPU/PCIe/SSE2
@@ -1137,7 +1137,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 47
   - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 164
+    value: 166
   - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell/PCIe/SSE2
     value: 305
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition/PCIe/SSE2
