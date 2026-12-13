@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 284767
-updatedAt: 2026-12-12T17:19:34.393Z
+collectedSamples: 285884
+updatedAt: 2026-12-13T17:17:16.760Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -87,7 +87,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.9-ogc3.1.fc44.x86_64)
     value: 85
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
-    value: 82
+    value: 80
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.50-valve2-1-neptune-618-gc7289a96b14d)
     value: 70
@@ -100,7 +100,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 LLVM 21.1.8 DRM 3.64 6.17.7-ba25.fc43.x86_64)
     value: 55
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 LLVM 21.1.8 DRM 3.64 6.17.7-ba28.fc43.x86_64)
-    value: 53
+    value: 54
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 LLVM 21.1.8 DRM 3.64 6.17.7-ba29.fc43.x86_64)
     value: 41
   - gpuNameRaw: AMD FirePro D700 (FireGL V)
@@ -222,7 +222,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6500
     value: 25
   - gpuNameRaw: AMD Radeon RX 6500 XT
-    value: 52
+    value: 53
   - gpuNameRaw: AMD Radeon RX 6500M
     value: 26
   - gpuNameRaw: AMD Radeon RX 6500XT
@@ -269,7 +269,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6700S
     value: 66
   - gpuNameRaw: AMD Radeon RX 6750 GRE 10GB
-    value: 96
+    value: 95
   - gpuNameRaw: AMD Radeon RX 6750 GRE 12GB
     value: 113
   - gpuNameRaw: AMD Radeon RX 6750 XT
@@ -329,7 +329,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600S
     value: 72
   - gpuNameRaw: AMD Radeon RX 7650 GRE
-    value: 104
+    value: 105
   - gpuNameRaw: AMD Radeon RX 7700
     value: 56
   - gpuNameRaw: AMD Radeon RX 7700 XT
@@ -715,7 +715,7 @@ results:
   - gpuNameRaw: GeForce RTX 3050 Ti Laptop GPU/PCIe/SSE2
     value: 40
   - gpuNameRaw: GeForce RTX 3060 Laptop GPU/PCIe/SSE2
-    value: 47
+    value: 49
   - gpuNameRaw: GeForce RTX 3060 Ti/PCIe/SSE2
     value: 102
   - gpuNameRaw: GeForce RTX 3070 Laptop GPU/PCIe/SSE2
@@ -751,7 +751,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A380 Graphics
     value: 30
   - gpuNameRaw: Intel(R) Arc(TM) A580 Graphics
-    value: 77
+    value: 75
   - gpuNameRaw: Intel(R) Arc(TM) A730M Graphics
     value: 55
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
@@ -955,7 +955,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3050 6GB Laptop GPU/PCIe/SSE2
     value: 36
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Laptop GPU/PCIe/SSE2
-    value: 42
+    value: 41
   - gpuNameRaw: NVIDIA GeForce RTX 3050 OEM/PCIe/SSE2
     value: 51
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Ti Laptop GPU/PCIe/SSE2
@@ -1051,7 +1051,7 @@ results:
   - gpuNameRaw: NVIDIA Graphics Device/PCIe/SSE2
     value: 135
   - gpuNameRaw: NVIDIA P104-100/PCIe/SSE2
-    value: 54
+    value: 55
   - gpuNameRaw: NVIDIA P106-090/PCIe/SSE2
     value: 19
   - gpuNameRaw: NVIDIA P106-100/PCIe/SSE2
@@ -1075,7 +1075,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 4500 Ada Generation/PCIe/SSE2
     value: 164
   - gpuNameRaw: NVIDIA RTX 500 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 33
+    value: 34
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 149
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation/PCIe/SSE2
@@ -1247,7 +1247,7 @@ results:
   - gpuNameRaw: Radeon RX 560 XT
     value: 30
   - gpuNameRaw: Radeon RX 560/570 Series
-    value: 42
+    value: 41
   - gpuNameRaw: Radeon RX 570 Series
     value: 39
   - gpuNameRaw: Radeon RX 5700
