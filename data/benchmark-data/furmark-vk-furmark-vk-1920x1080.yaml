@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 32530
-updatedAt: 2026-12-13T18:35:28.489Z
+collectedSamples: 32730
+updatedAt: 2026-12-14T23:07:04.762Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -48,7 +48,7 @@ results:
   - gpuNameRaw: AMD Radeon 740M Graphics
     value: 13
   - gpuNameRaw: AMD Radeon 760M Graphics
-    value: 20
+    value: 21
   - gpuNameRaw: AMD Radeon 780M Graphics
     value: 27
   - gpuNameRaw: AMD Radeon 780M Graphics (RADV PHOENIX)
@@ -96,7 +96,7 @@ results:
   - gpuNameRaw: AMD Radeon R7 350 Series
     value: 11
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series
-    value: 40
+    value: 38
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series (RADV TAHITI)
     value: 48
   - gpuNameRaw: AMD Radeon R9 200 Series
@@ -288,7 +288,7 @@ results:
   - gpuNameRaw: AMD Radeon VII
     value: 129
   - gpuNameRaw: AMD Radeon VII (RADV VEGA20)
-    value: 144
+    value: 142
   - gpuNameRaw: AMD Radeon(TM) 610M
     value: 8
   - gpuNameRaw: AMD Radeon(TM) 780M
@@ -470,7 +470,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1060 6GB
     value: 61
   - gpuNameRaw: NVIDIA GeForce GTX 1070
-    value: 84
+    value: 83
   - gpuNameRaw: NVIDIA GeForce GTX 1070 Ti
     value: 84
   - gpuNameRaw: NVIDIA GeForce GTX 1080
@@ -522,7 +522,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 960M
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 970
-    value: 52
+    value: 51
   - gpuNameRaw: NVIDIA GeForce GTX 980
     value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti
@@ -590,7 +590,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti
     value: 192
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti Laptop GPU
-    value: 107
+    value: 105
   - gpuNameRaw: NVIDIA GeForce RTX 3080
     value: 140
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Laptop GPU
@@ -622,7 +622,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 287
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 357
+    value: 366
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 228
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
@@ -638,7 +638,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060
     value: 155
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU
-    value: 140
+    value: 141
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti
     value: 197
   - gpuNameRaw: NVIDIA GeForce RTX 5070
@@ -720,7 +720,7 @@ results:
   - gpuNameRaw: Quadro P1000
     value: 22
   - gpuNameRaw: Quadro P2000
-    value: 32
+    value: 31
   - gpuNameRaw: Quadro P2200
     value: 40
   - gpuNameRaw: Quadro P620
