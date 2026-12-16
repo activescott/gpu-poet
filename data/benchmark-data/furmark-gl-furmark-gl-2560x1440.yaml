@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 287174
-updatedAt: 2026-12-14T22:46:24.669Z
+collectedSamples: 288220
+updatedAt: 2026-12-16T00:16:36.623Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -87,7 +87,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.9-ogc3.1.fc44.x86_64)
     value: 85
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
-    value: 80
+    value: 63
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.50-valve2-1-neptune-618-gc7289a96b14d)
     value: 70
@@ -409,7 +409,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9050
     value: 76
   - gpuNameRaw: AMD Radeon RX 9060
-    value: 116
+    value: 117
   - gpuNameRaw: AMD Radeon RX 9060 XT
     value: 134
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64
@@ -1019,7 +1019,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4090 D/PCIe/SSE2
     value: 306
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU/PCIe/SSE2
-    value: 184
+    value: 185
   - gpuNameRaw: NVIDIA GeForce RTX 4090/PCIe/SSE2
     value: 326
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU/PCIe/SSE2
@@ -1123,7 +1123,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A6000/PCIe/SSE2
     value: 129
   - gpuNameRaw: NVIDIA RTX PRO 1000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 83
+    value: 95
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 77
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell/PCIe/SSE2
