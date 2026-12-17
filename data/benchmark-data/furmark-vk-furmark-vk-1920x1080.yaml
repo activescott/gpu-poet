@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 33005
-updatedAt: 2026-12-16T15:18:18.024Z
+collectedSamples: 33117
+updatedAt: 2026-12-17T10:57:59.279Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -100,7 +100,7 @@ results:
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series (RADV TAHITI)
     value: 48
   - gpuNameRaw: AMD Radeon R9 200 Series
-    value: 51
+    value: 53
   - gpuNameRaw: AMD Radeon R9 200 Series (RADV HAWAII)
     value: 56
   - gpuNameRaw: AMD Radeon RX 460 Graphics (RADV POLARIS11)
@@ -136,7 +136,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5700 XT 50th Anniversary
     value: 129
   - gpuNameRaw: AMD Radeon RX 580 2048SP
-    value: 50
+    value: 51
   - gpuNameRaw: AMD Radeon RX 580 2048SP (RADV POLARIS10)
     value: 45
   - gpuNameRaw: AMD Radeon RX 580 Series (RADV POLARIS10)
@@ -190,7 +190,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 GRE 12GB
     value: 148
   - gpuNameRaw: AMD Radeon RX 6750 XT
-    value: 160
+    value: 161
   - gpuNameRaw: AMD Radeon RX 6750 XT (RADV NAVI22)
     value: 171
   - gpuNameRaw: AMD Radeon RX 6800
@@ -610,7 +610,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060
     value: 115
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Laptop GPU
-    value: 138
+    value: 137
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Ti
     value: 177
   - gpuNameRaw: NVIDIA GeForce RTX 4070
@@ -624,7 +624,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 286
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 366
+    value: 365
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 228
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
@@ -632,7 +632,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4090
     value: 448
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
-    value: 236
+    value: 243
   - gpuNameRaw: NVIDIA GeForce RTX 5050
     value: 130
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU
@@ -646,7 +646,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5070
     value: 292
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Laptop GPU
-    value: 158
+    value: 157
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Ti
     value: 302
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Ti Laptop GPU

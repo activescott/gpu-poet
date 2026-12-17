@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 288709
-updatedAt: 2026-12-16T14:37:38.124Z
+collectedSamples: 289502
+updatedAt: 2026-12-17T10:35:32.322Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -129,6 +129,8 @@ results:
     value: 17
   - gpuNameRaw: AMD Radeon AI PRO R9700
     value: 238
+  - gpuNameRaw: AMD Radeon AI PRO R9700 (radeonsi gfx1201 ACO DRM 3.64 7.3.8-1-cachyos)
+    value: 232
   - gpuNameRaw: AMD Radeon Graphics
     value: 17
   - gpuNameRaw: AMD Radeon Graphics (radeonsi gfx1200 LLVM 20.1.2 DRM 3.64
@@ -1009,7 +1011,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2
     value: 213
   - gpuNameRaw: NVIDIA GeForce RTX 4070/PCIe/SSE2
-    value: 151
+    value: 152
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU/PCIe/SSE2
     value: 159
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER/PCIe/SSE2
@@ -1019,7 +1021,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4090 D/PCIe/SSE2
     value: 306
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU/PCIe/SSE2
-    value: 184
+    value: 185
   - gpuNameRaw: NVIDIA GeForce RTX 4090/PCIe/SSE2
     value: 326
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU/PCIe/SSE2
@@ -1067,7 +1069,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation/PCIe/SSE2
     value: 69
   - gpuNameRaw: NVIDIA RTX 3000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 93
+    value: 92
   - gpuNameRaw: NVIDIA RTX 3500 Ada Generation Laptop GPU/PCIe/SSE2
     value: 119
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation Laptop GPU/PCIe/SSE2
@@ -1167,7 +1169,7 @@ results:
   - gpuNameRaw: NVIDIA TITAN RTX/PCIe/SSE2
     value: 137
   - gpuNameRaw: NVIDIA TITAN V/PCIe/SSE2
-    value: 116
+    value: 115
   - gpuNameRaw: NVIDIA TITAN X (Pascal)/PCIe/SSE2
     value: 99
   - gpuNameRaw: NVIDIA TITAN Xp/PCIe/SSE2

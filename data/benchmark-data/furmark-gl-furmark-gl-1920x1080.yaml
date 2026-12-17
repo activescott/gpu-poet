@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 638843
-updatedAt: 2026-12-16T14:37:38.035Z
+collectedSamples: 640695
+updatedAt: 2026-12-17T10:35:32.247Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -199,7 +199,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-3.453-cachyos-bc250)
     value: 79
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-ogc4.1.fc45.x86_64)
-    value: 103
+    value: 108
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.7-2-cachyos)
     value: 79
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.8-1-cachyos)
@@ -517,6 +517,8 @@ results:
   - gpuNameRaw: AMD Radeon HD 7800 Series (radeonsi pitcairn ACO DRM 3.64
       7.0.8-200.fc44.x86_64)
     value: 30
+  - gpuNameRaw: AMD Radeon HD 7800M Series
+    value: 10
   - gpuNameRaw: AMD Radeon HD 7900 Series
     value: 37
   - gpuNameRaw: AMD Radeon HD 7970M
@@ -720,7 +722,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5700 XT (radeonsi navi10 ACO DRM 3.64 7.2.6-pikaos)
     value: 127
   - gpuNameRaw: AMD Radeon RX 5700 XT (radeonsi navi10 ACO DRM 3.64 7.3.4-3-MANJARO)
-    value: 117
+    value: 123
   - gpuNameRaw: AMD Radeon RX 5700 XT (radeonsi navi10 ACO DRM 3.64 7.3.7-2-cachyos)
     value: 114
   - gpuNameRaw: AMD Radeon RX 5700 XT (radeonsi navi10 ACO DRM 3.64 7.3.8-300.fc45.x86_64)
@@ -911,7 +913,7 @@ results:
       6.18.5-200.nobara.fc43.x86_64)
     value: 177
   - gpuNameRaw: AMD Radeon RX 6800
-    value: 202
+    value: 201
   - gpuNameRaw: AMD Radeon RX 6800 (radeonsi navi21 ACO DRM 3.64 7.1.3-ogc3.4.fc44.x86_64)
     value: 126
   - gpuNameRaw: AMD Radeon RX 6800 (radeonsi navi21 ACO DRM 3.64 7.2.9-2-cachyos)
@@ -964,7 +966,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600M
     value: 72
   - gpuNameRaw: AMD Radeon RX 7600M XT
-    value: 104
+    value: 105
   - gpuNameRaw: AMD Radeon RX 7600M XT (radeonsi navi33 ACO DRM 3.64 7.2.4-1-cachyos)
     value: 127
   - gpuNameRaw: AMD Radeon RX 7600M XT (radeonsi navi33 LLVM 20.1.2 DRM 3.64
@@ -1354,6 +1356,8 @@ results:
     value: 20
   - gpuNameRaw: Barco MXRT 8700 (WDDM)
     value: 20
+  - gpuNameRaw: D3D12 (AMD Radeon RX 9060 XT)
+    value: 175
   - gpuNameRaw: D3D12 (Qualcomm(R) Adreno(TM) X1-45 GPU)
     value: 6
   - gpuNameRaw: D3D12 (Qualcomm(R) Adreno(TM) X1-85 GPU)
@@ -1651,7 +1655,7 @@ results:
   - gpuNameRaw: GeForce RTX 2070 with Max-Q Design/PCIe/SSE2
     value: 71
   - gpuNameRaw: GeForce RTX 2070/PCIe/SSE2
-    value: 111
+    value: 110
   - gpuNameRaw: GeForce RTX 2080 Super with Max-Q Design/PCIe/SSE2
     value: 77
   - gpuNameRaw: GeForce RTX 2080 SUPER/PCIe/SSE2
@@ -1699,7 +1703,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU RI (8GB)
     value: 36
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (16GB)
-    value: 39
+    value: 38
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (32GB)
     value: 34
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (8GB)
@@ -1773,7 +1777,7 @@ results:
   - gpuNameRaw: Intel(R) HD Graphics 530
     value: 5
   - gpuNameRaw: Intel(R) HD Graphics 610
-    value: 3
+    value: 2
   - gpuNameRaw: Intel(R) HD Graphics 615
     value: 3
   - gpuNameRaw: Intel(R) HD Graphics 620
@@ -2253,7 +2257,7 @@ results:
   - gpuNameRaw: NVIDIA P102-100/PCIe/SSE2
     value: 98
   - gpuNameRaw: NVIDIA P104-100/PCIe/SSE2
-    value: 81
+    value: 82
   - gpuNameRaw: NVIDIA P106-090/PCIe/SSE2
     value: 26
   - gpuNameRaw: NVIDIA P106-100/PCIe/SSE2
@@ -2359,7 +2363,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Server Edition/PCIe/SSE2
     value: 308
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Workstation Edition/PCIe/SSE2
-    value: 608
+    value: 607
   - gpuNameRaw: NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)/PCIe
     value: 111
   - gpuNameRaw: NVIDIA T1000 8GB/PCIe/SSE2
@@ -2535,7 +2539,7 @@ results:
   - gpuNameRaw: Radeon (TM) Pro WX 4130 Graphics
     value: 18
   - gpuNameRaw: Radeon (TM) Pro WX 4150 Graphics
-    value: 13
+    value: 20
   - gpuNameRaw: Radeon (TM) Pro WX 5100 Graphics
     value: 22
   - gpuNameRaw: Radeon (TM) Pro WX 7100 Graphics
@@ -2679,7 +2683,7 @@ results:
   - gpuNameRaw: Radeon(TM) RX 550
     value: 14
   - gpuNameRaw: Radeon(TM) RX 580
-    value: 52
+    value: 51
   - gpuNameRaw: Radeon(TM) RX 580X
     value: 60
   - gpuNameRaw: Radeon(TM) RX Vega 64
