@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 15456
-updatedAt: 2026-12-09T17:05:07.289Z
+collectedSamples: 16037
+updatedAt: 2026-12-17T10:57:59.281Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 164
@@ -48,7 +48,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5700
     value: 69
   - gpuNameRaw: AMD Radeon RX 5700 XT
-    value: 83
+    value: 84
   - gpuNameRaw: AMD Radeon RX 5700 XT (RADV NAVI10)
     value: 79
   - gpuNameRaw: AMD Radeon RX 5700 XT 50th Anniversary
@@ -66,13 +66,13 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600 XT
     value: 85
   - gpuNameRaw: AMD Radeon RX 6600 XT (RADV NAVI23)
-    value: 88
+    value: 87
   - gpuNameRaw: AMD Radeon RX 6600M
     value: 56
   - gpuNameRaw: AMD Radeon RX 6650 XT
     value: 87
   - gpuNameRaw: AMD Radeon RX 6650 XT (RADV NAVI23)
-    value: 86
+    value: 88
   - gpuNameRaw: AMD Radeon RX 6700
     value: 76
   - gpuNameRaw: AMD Radeon RX 6700 XT
@@ -86,7 +86,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 XT (RADV NAVI22)
     value: 113
   - gpuNameRaw: AMD Radeon RX 6800
-    value: 126
+    value: 125
   - gpuNameRaw: AMD Radeon RX 6800 (RADV NAVI21)
     value: 143
   - gpuNameRaw: AMD Radeon RX 6800 XT
@@ -104,11 +104,11 @@ results:
   - gpuNameRaw: AMD Radeon RX 6950 XT
     value: 192
   - gpuNameRaw: AMD Radeon RX 6950 XT (RADV NAVI21)
-    value: 205
+    value: 196
   - gpuNameRaw: AMD Radeon RX 7600
-    value: 93
+    value: 94
   - gpuNameRaw: AMD Radeon RX 7600 (RADV NAVI33)
-    value: 96
+    value: 95
   - gpuNameRaw: AMD Radeon RX 7600 XT
     value: 101
   - gpuNameRaw: AMD Radeon RX 7600M XT
@@ -136,9 +136,9 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XT (RADV NAVI31)
     value: 199
   - gpuNameRaw: AMD Radeon RX 7900 XTX
-    value: 256
+    value: 255
   - gpuNameRaw: AMD Radeon RX 7900 XTX (RADV NAVI31)
-    value: 256
+    value: 257
   - gpuNameRaw: AMD Radeon RX 9060 XT
     value: 137
   - gpuNameRaw: AMD Radeon RX 9060 XT (RADV GFX1200)
@@ -150,7 +150,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 GRE
     value: 184
   - gpuNameRaw: AMD Radeon RX 9070 GRE (RADV GFX1201)
-    value: 179
+    value: 182
   - gpuNameRaw: AMD Radeon RX 9070 XT
     value: 243
   - gpuNameRaw: AMD Radeon RX 9070 XT (RADV GFX1201)
@@ -179,6 +179,8 @@ results:
     value: 50
   - gpuNameRaw: Intel(R) Arc(TM) B570 Graphics
     value: 87
+  - gpuNameRaw: Intel(R) Arc(tm) B570 Graphics (BMG G21)
+    value: 84
   - gpuNameRaw: Intel(R) Arc(TM) B580 Graphics
     value: 108
   - gpuNameRaw: Intel(R) Arc(tm) B580 Graphics (BMG G21)
@@ -208,9 +210,9 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1060 3GB
     value: 36
   - gpuNameRaw: NVIDIA GeForce GTX 1060 6GB
-    value: 37
+    value: 39
   - gpuNameRaw: NVIDIA GeForce GTX 1070
-    value: 54
+    value: 55
   - gpuNameRaw: NVIDIA GeForce GTX 1070 Ti
     value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 1080
@@ -258,15 +260,15 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3060
     value: 75
   - gpuNameRaw: NVIDIA GeForce RTX 3060 (NVK GA106)
-    value: 48
+    value: 49
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Laptop GPU
     value: 66
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Ti
-    value: 98
+    value: 99
   - gpuNameRaw: NVIDIA GeForce RTX 3070
     value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Laptop GPU
-    value: 76
+    value: 79
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti
     value: 130
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti Laptop GPU
@@ -298,19 +300,19 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER
     value: 162
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti
-    value: 214
+    value: 215
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 208
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 247
+    value: 248
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
-    value: 166
+    value: 167
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
-    value: 251
+    value: 250
   - gpuNameRaw: NVIDIA GeForce RTX 4090
     value: 338
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
-    value: 191
+    value: 192
   - gpuNameRaw: NVIDIA GeForce RTX 5050
     value: 84
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU
@@ -318,7 +320,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060
     value: 108
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU
-    value: 98
+    value: 99
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti
     value: 144
   - gpuNameRaw: NVIDIA GeForce RTX 5070
@@ -349,6 +351,10 @@ results:
     value: 490
   - gpuNameRaw: NVIDIA T1200 Laptop GPU
     value: 26
+  - gpuNameRaw: NVIDIA TITAN X (Pascal)
+    value: 85
+  - gpuNameRaw: NVIDIA TITAN Xp
+    value: 90
   - gpuNameRaw: Quadro RTX 4000
     value: 61
   - gpuNameRaw: Radeon (TM) RX 470 Graphics
@@ -360,10 +366,10 @@ results:
   - gpuNameRaw: Radeon RX 560 Series
     value: 18
   - gpuNameRaw: Radeon RX 570 Series
-    value: 37
+    value: 36
   - gpuNameRaw: Radeon RX 580 Series
     value: 42
   - gpuNameRaw: Radeon RX 590 Series
     value: 42
   - gpuNameRaw: Radeon RX Vega
-    value: 67
+    value: 66
