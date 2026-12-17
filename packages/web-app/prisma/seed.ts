@@ -1,5 +1,6 @@
 /* eslint-disable no-console, import/no-unused-modules */
 import { Prisma, PrismaClient } from "@prisma/client"
+import { PrismaPg } from "@prisma/adapter-pg"
 import yaml from "yaml"
 import _ from "lodash"
 import path from "path"
@@ -81,7 +82,11 @@ function benchmarkFreshnessFields(benchmarkData: BenchmarkData): {
 }
 
 async function main() {
-  const prisma = new PrismaClient()
+  const prisma = new PrismaClient({
+    adapter: new PrismaPg({
+      connectionString: process.env.POSTGRES_PRISMA_URL,
+    }),
+  })
 
   try {
     await seedNews(prisma)

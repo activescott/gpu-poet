@@ -1,5 +1,5 @@
 import { createLogger } from "@/lib/logger"
-import { PrismaClientKnownRequestError } from "@prisma/client/runtime/library"
+import { PrismaClientKnownRequestError } from "@prisma/client/runtime/client"
 
 const log = createLogger("isomorphic:retry")
 
