@@ -98,6 +98,7 @@ COPY --from=builder /app/package.json ./package.json
 
 # Copy prisma schema and migrations
 COPY --from=builder /app/packages/web-app/prisma ./packages/web-app/prisma
+COPY --from=builder /app/packages/web-app/prisma.config.ts ./packages/web-app/prisma.config.ts
 
 # Copy source files needed for seeding (TypeScript imports)
 COPY --from=builder /app/packages/web-app/src ./packages/web-app/src

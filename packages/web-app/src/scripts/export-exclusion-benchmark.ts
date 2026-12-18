@@ -1,5 +1,6 @@
 import { writeFile } from "node:fs/promises"
 import { PrismaClient } from "@prisma/client"
+import { PrismaPg } from "@prisma/adapter-pg"
 import {
   BenchmarkDataset,
   BenchmarkGpu,
@@ -19,7 +20,11 @@ type Row = Omit<BenchmarkListing, "label" | "hasAffiliateUrl"> & {
 const JSON_INDENT = 2
 
 async function main() {
-  const prisma = new PrismaClient()
+  const prisma = new PrismaClient({
+    adapter: new PrismaPg({
+      connectionString: process.env.POSTGRES_PRISMA_URL,
+    }),
+  })
 
   // Positives: every listing ever excluded, one row per itemId (the latest).
   // Exclusions apply to all rows of an itemId, so archived rows count.

@@ -1,5 +1,6 @@
 import { PrismaClient } from "@prisma/client"
-import { ITXClientDenyList } from "@prisma/client/runtime/library"
+import { PrismaPg } from "@prisma/adapter-pg"
+import { ITXClientDenyList } from "@prisma/client/runtime/client"
 
 const globalForPrisma = globalThis as unknown as {
   prisma: PrismaClient | undefined
@@ -8,6 +9,9 @@ const globalForPrisma = globalThis as unknown as {
 export const prismaSingleton =
   globalForPrisma.prisma ??
   new PrismaClient({
+    adapter: new PrismaPg({
+      connectionString: process.env.POSTGRES_PRISMA_URL,
+    }),
     log: process.env.NODE_ENV === "development" ? ["error", "warn"] : ["error"],
   })
 
