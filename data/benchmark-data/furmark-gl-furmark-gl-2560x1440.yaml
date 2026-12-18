@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 289502
-updatedAt: 2026-12-17T10:35:32.322Z
+collectedSamples: 290391
+updatedAt: 2026-12-18T11:01:26.399Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -327,7 +327,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600M
     value: 60
   - gpuNameRaw: AMD Radeon RX 7600M XT
-    value: 73
+    value: 72
   - gpuNameRaw: AMD Radeon RX 7600S
     value: 72
   - gpuNameRaw: AMD Radeon RX 7650 GRE
@@ -1053,7 +1053,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU/PCIe/SSE2
     value: 199
   - gpuNameRaw: NVIDIA GeForce RTX 5090/PCIe/SSE2
-    value: 395
+    value: 396
   - gpuNameRaw: NVIDIA Graphics Device/PCIe/SSE2
     value: 135
   - gpuNameRaw: NVIDIA P104-100/PCIe/SSE2
@@ -1209,7 +1209,7 @@ results:
   - gpuNameRaw: Quadro RTX 3000 with Max-Q Design/PCIe/SSE2
     value: 25
   - gpuNameRaw: Quadro RTX 3000/PCIe/SSE2
-    value: 44
+    value: 45
   - gpuNameRaw: Quadro RTX 4000/PCIe/SSE2
     value: 66
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2

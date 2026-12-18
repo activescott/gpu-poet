@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 33117
-updatedAt: 2026-12-17T10:57:59.279Z
+collectedSamples: 33290
+updatedAt: 2026-12-18T11:19:16.097Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -38,7 +38,7 @@ results:
   - gpuNameRaw: AMD Radeon (TM) R9 380 Series
     value: 47
   - gpuNameRaw: AMD Radeon (TM) R9 390 Series
-    value: 67
+    value: 66
   - gpuNameRaw: AMD Radeon (TM) R9 Fury Series
     value: 84
   - gpuNameRaw: AMD Radeon (TM) RX 480
@@ -124,7 +124,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5600 XT (RADV NAVI10)
     value: 99
   - gpuNameRaw: AMD Radeon RX 570 Series (RADV POLARIS10)
-    value: 54
+    value: 55
   - gpuNameRaw: AMD Radeon RX 5700
     value: 112
   - gpuNameRaw: AMD Radeon RX 5700 (RADV NAVI10)
@@ -170,7 +170,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6650 XT
     value: 131
   - gpuNameRaw: AMD Radeon RX 6650 XT (RADV NAVI23)
-    value: 129
+    value: 132
   - gpuNameRaw: AMD Radeon RX 6650M (RADV NAVI23)
     value: 24
   - gpuNameRaw: AMD Radeon RX 6700
@@ -266,9 +266,9 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070
     value: 283
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
-    value: 289
+    value: 291
   - gpuNameRaw: AMD Radeon RX 9070 GRE
-    value: 245
+    value: 246
   - gpuNameRaw: AMD Radeon RX 9070 GRE (RADV GFX1201)
     value: 260
   - gpuNameRaw: AMD Radeon RX 9070 XT
@@ -370,7 +370,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A580 Graphics
     value: 126
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
-    value: 158
+    value: 159
   - gpuNameRaw: Intel(R) Arc(tm) A750 Graphics (DG2)
     value: 132
   - gpuNameRaw: Intel(R) Arc(TM) A770 Graphics
@@ -417,6 +417,8 @@ results:
     value: 2
   - gpuNameRaw: Intel(R) Iris(R) Graphics 540
     value: 16
+  - gpuNameRaw: Intel(R) Iris(R) Plus Graphics 655
+    value: 9
   - gpuNameRaw: Intel(R) Iris(R) Xe Graphics
     value: 16
   - gpuNameRaw: Intel(R) Iris(R) Xe Graphics (ADL GT2)
@@ -475,10 +477,14 @@ results:
     value: 84
   - gpuNameRaw: NVIDIA GeForce GTX 1070 Ti
     value: 84
+  - gpuNameRaw: NVIDIA GeForce GTX 1070 with Max-Q Design
+    value: 57
   - gpuNameRaw: NVIDIA GeForce GTX 1080
     value: 106
   - gpuNameRaw: NVIDIA GeForce GTX 1080 Ti
     value: 136
+  - gpuNameRaw: NVIDIA GeForce GTX 1080 with Max-Q Design
+    value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 1630
     value: 31
   - gpuNameRaw: NVIDIA GeForce GTX 1650
@@ -544,7 +550,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2050
     value: 42
   - gpuNameRaw: NVIDIA GeForce RTX 2060
-    value: 101
+    value: 102
   - gpuNameRaw: NVIDIA GeForce RTX 2060 SUPER
     value: 113
   - gpuNameRaw: NVIDIA GeForce RTX 2060 with Max-Q Design
@@ -564,13 +570,13 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Super with Max-Q Design
     value: 87
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Ti
-    value: 168
+    value: 169
   - gpuNameRaw: NVIDIA GeForce RTX 2080 with Max-Q Design
     value: 68
   - gpuNameRaw: NVIDIA GeForce RTX 3050
     value: 75
   - gpuNameRaw: NVIDIA GeForce RTX 3050 4GB Laptop GPU
-    value: 31
+    value: 29
   - gpuNameRaw: NVIDIA GeForce RTX 3050 6GB Laptop GPU
     value: 55
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Laptop GPU
@@ -630,7 +636,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
     value: 360
   - gpuNameRaw: NVIDIA GeForce RTX 4090
-    value: 448
+    value: 449
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
     value: 243
   - gpuNameRaw: NVIDIA GeForce RTX 5050
@@ -696,11 +702,13 @@ results:
   - gpuNameRaw: NVIDIA RTX A5000
     value: 162
   - gpuNameRaw: NVIDIA RTX A5000 Laptop GPU
-    value: 64
+    value: 75
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell
     value: 122
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU
     value: 105
+  - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell
+    value: 421
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition
     value: 503
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Workstation Edition

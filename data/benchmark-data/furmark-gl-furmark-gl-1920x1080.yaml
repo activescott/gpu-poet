@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 640695
-updatedAt: 2026-12-17T10:35:32.247Z
+collectedSamples: 642997
+updatedAt: 2026-12-18T11:01:26.325Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -926,7 +926,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6800M
     value: 122
   - gpuNameRaw: AMD Radeon RX 6800S
-    value: 112
+    value: 111
   - gpuNameRaw: AMD Radeon RX 6850M XT
     value: 134
   - gpuNameRaw: AMD Radeon RX 6900 XT
@@ -1008,7 +1008,7 @@ results:
       6.17.7-ba25.fc43.x86_64)
     value: 211
   - gpuNameRaw: AMD Radeon RX 7800M
-    value: 126
+    value: 125
   - gpuNameRaw: AMD Radeon RX 7900 GRE
     value: 269
   - gpuNameRaw: AMD Radeon RX 7900 GRE (radeonsi navi31 ACO DRM 3.64
@@ -1365,7 +1365,7 @@ results:
   - gpuNameRaw: D3D12 (Qualcomm(R) Adreno(TM) X2-45 GPU)
     value: 21
   - gpuNameRaw: D3D12 (Qualcomm(R) Adreno(TM) X2-85 GPU)
-    value: 46
+    value: 45
   - gpuNameRaw: D3D12 (Qualcomm(R) Adreno(TM) X2-90 GPU)
     value: 53
   - gpuNameRaw: GeForce  GTX 555/PCIe/SSE2
@@ -1501,7 +1501,7 @@ results:
   - gpuNameRaw: GeForce GTX 1650 with Max-Q Design/PCIe/SSE2
     value: 33
   - gpuNameRaw: GeForce GTX 1650/PCIe/SSE2
-    value: 40
+    value: 41
   - gpuNameRaw: GeForce GTX 1660 SUPER/PCIe/SSE2
     value: 79
   - gpuNameRaw: GeForce GTX 1660 Ti with Max-Q Design/PCIe/SSE2
@@ -1607,7 +1607,7 @@ results:
   - gpuNameRaw: GeForce GTX 960M/PCIe/SSE2
     value: 21
   - gpuNameRaw: GeForce GTX 965M/PCIe/SSE2
-    value: 20
+    value: 23
   - gpuNameRaw: GeForce GTX 970/PCIe/SSE2
     value: 60
   - gpuNameRaw: GeForce GTX 970M/PCIe/SSE2
@@ -1677,7 +1677,7 @@ results:
   - gpuNameRaw: GeForce RTX 3060/PCIe/SSE2
     value: 103
   - gpuNameRaw: GeForce RTX 3070 Laptop GPU/PCIe/SSE2
-    value: 95
+    value: 97
   - gpuNameRaw: GeForce RTX 3070/PCIe/SSE2
     value: 155
   - gpuNameRaw: GeForce RTX 3080/PCIe/SSE2
@@ -1699,7 +1699,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU (16GB)
     value: 33
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU (8GB)
-    value: 37
+    value: 36
   - gpuNameRaw: Intel(R) Arc(TM) 130V GPU RI (8GB)
     value: 36
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (16GB)
@@ -2045,7 +2045,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 670/PCIe/SSE2
     value: 35
   - gpuNameRaw: NVIDIA GeForce GTX 680/PCIe/SSE2
-    value: 41
+    value: 40
   - gpuNameRaw: NVIDIA GeForce GTX 690/PCIe/SSE2
     value: 36
   - gpuNameRaw: NVIDIA GeForce GTX 745/PCIe/SSE2
@@ -2127,7 +2127,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2060/PCIe/SSE2
     value: 104
   - gpuNameRaw: NVIDIA GeForce RTX 2070 Super with Max-Q Design/PCIe/SSE2
-    value: 75
+    value: 76
   - gpuNameRaw: NVIDIA GeForce RTX 2070 Super/PCIe/SSE2
     value: 98
   - gpuNameRaw: NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2
@@ -2147,7 +2147,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080 with Max-Q Design/PCIe/SSE2
     value: 72
   - gpuNameRaw: NVIDIA GeForce RTX 2080/PCIe/SSE2
-    value: 149
+    value: 150
   - gpuNameRaw: NVIDIA GeForce RTX 3050 4GB Laptop GPU/PCIe/SSE2
     value: 35
   - gpuNameRaw: NVIDIA GeForce RTX 3050 6GB Laptop GPU/PCIe/SSE2
@@ -2275,7 +2275,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 3000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 111
   - gpuNameRaw: NVIDIA RTX 3500 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 168
+    value: 167
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 186
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation/PCIe/SSE2
@@ -2327,7 +2327,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A5000 Laptop GPU/PCIe/SSE2
     value: 97
   - gpuNameRaw: NVIDIA RTX A5000/PCIe/SSE2
-    value: 156
+    value: 157
   - gpuNameRaw: NVIDIA RTX A5500 Laptop GPU/PCIe/SSE2
     value: 65
   - gpuNameRaw: NVIDIA RTX A5500/PCIe/SSE2
@@ -2335,7 +2335,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A6000/PCIe/SSE2
     value: 206
   - gpuNameRaw: NVIDIA RTX PRO 1000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 95
+    value: 96
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 110
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell/PCIe/SSE2
@@ -2391,7 +2391,7 @@ results:
   - gpuNameRaw: NVIDIA TITAN V/PCIe/SSE2
     value: 163
   - gpuNameRaw: NVIDIA TITAN X (Pascal)/PCIe/SSE2
-    value: 143
+    value: 144
   - gpuNameRaw: NVIDIA TITAN Xp COLLECTORS EDITION/PCIe/SSE2
     value: 153
   - gpuNameRaw: NVIDIA TITAN Xp/PCIe/SSE2
@@ -2517,9 +2517,9 @@ results:
   - gpuNameRaw: Quadro RTX 4000/PCIe/SSE2
     value: 90
   - gpuNameRaw: Quadro RTX 5000 with Max-Q Design/PCIe/SSE2
-    value: 64
+    value: 63
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2
-    value: 81
+    value: 82
   - gpuNameRaw: Quadro RTX 6000/PCIe/SSE2
     value: 176
   - gpuNameRaw: Quadro RTX 8000/PCIe/SSE2
