@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>activescott/.github"]
+  "extends": ["github>activescott/.github"],
+  "packageRules": [
+    {
+      "description": "eslint-plugin-unicorn v81 peers eslint >=10.4; packages/web-app pins eslint ^8. Remove this rule once ESLint is upgraded past 10.4.",
+      "matchPackageNames": ["eslint-plugin-unicorn"],
+      "allowedVersions": "<81"
+    }
+  ]
 }
