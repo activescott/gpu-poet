@@ -2,6 +2,7 @@
  * DollarsPerTflopChart - Shows price-per-TFLOP rankings for gaming GPUs.
  * Displays as a vertical bar chart sorted by best value (lowest $/TFLOP).
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"

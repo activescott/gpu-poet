@@ -1,6 +1,6 @@
 "use client"
 
-import { Suspense, lazy, useEffect, useRef, useState } from "react"
+import { Suspense, lazy, useEffect, useRef, useState, type JSX } from "react"
 import type { ChartConfig } from "@/pkgs/isomorphic/model/news"
 import "./charts.scss"
 

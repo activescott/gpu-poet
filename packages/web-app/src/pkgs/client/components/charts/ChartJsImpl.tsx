@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useMemo, useState } from "react"
+import { useEffect, useMemo, useState, type JSX } from "react"
 import type { ChartData, ChartOptions } from "chart.js"
 import {
   Chart as ChartJSLib,

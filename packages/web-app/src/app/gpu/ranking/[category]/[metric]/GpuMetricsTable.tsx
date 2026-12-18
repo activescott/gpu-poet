@@ -251,7 +251,7 @@ export function GpuMetricsTable({
   }, [])
 
   const analytics = useAnalytics()
-  const mountTimeRef = useRef<number | undefined>()
+  const mountTimeRef = useRef<number | null>(null)
   const prevSortRef = useRef<SortState>(sort)
   const prevTopRowIdsRef = useRef<string[]>(getTopRowIds(sortedGpus))
 
@@ -289,9 +289,7 @@ export function GpuMetricsTable({
       row_count: gpuList.length,
       zero_listing_row_count: zeroListingRowCount,
       ms_since_mount:
-        mountTimeRef.current === undefined
-          ? -1
-          : Date.now() - mountTimeRef.current,
+        mountTimeRef.current === null ? -1 : Date.now() - mountTimeRef.current,
       top_rows_changed: topRowsChanged,
     })
 

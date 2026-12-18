@@ -2,6 +2,7 @@
  * PriceChangesChart - Shows month-over-month price changes.
  * Displays as a diverging bar chart with colors based on direction.
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type { DivergingBarChartConfig } from "@/pkgs/isomorphic/model/news"

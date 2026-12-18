@@ -2,6 +2,7 @@
  * ScalperPremiumChart - Shows RTX 50 series premiums above MSRP.
  * Displays as a horizontal bar chart with danger colors for high premiums.
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"

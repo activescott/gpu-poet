@@ -2,6 +2,7 @@
  * GpuPriceHistoryChart - Shows price history for a single GPU.
  * Displays lowest average prices over time as a line chart.
  */
+import type { JSX } from "react"
 import type {
   LineChartConfig,
   ChartAnnotation,

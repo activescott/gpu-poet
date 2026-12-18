@@ -1,6 +1,7 @@
 /* eslint-disable unicorn/filename-case, import/no-unused-modules -- Next.js requires lowercase `not-found.tsx` filename and a default export for route-segment 404 handling */
 "use client"
 
+import type { JSX } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import {
