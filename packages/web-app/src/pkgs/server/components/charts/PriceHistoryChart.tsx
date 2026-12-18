@@ -2,6 +2,7 @@
  * PriceHistoryChart - Shows 6-month price trends for popular GPUs.
  * Displays as a line chart with multiple series.
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type {

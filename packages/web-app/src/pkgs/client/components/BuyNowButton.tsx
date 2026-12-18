@@ -1,3 +1,4 @@
+import type { JSX } from "react"
 import { Listing } from "@/pkgs/isomorphic/model"
 import { ListingAffiliateLink } from "./ListingAffiliateLink"
 import { formatPrice } from "./format"

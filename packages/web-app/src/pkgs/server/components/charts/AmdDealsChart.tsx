@@ -2,6 +2,7 @@
  * AmdDealsChart - Shows AMD GPUs with discounts below MSRP.
  * Displays as a diverging bar chart with success colors for good deals.
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type { DivergingBarChartConfig } from "@/pkgs/isomorphic/model/news"

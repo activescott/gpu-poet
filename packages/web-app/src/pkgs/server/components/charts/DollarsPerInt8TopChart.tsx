@@ -2,6 +2,7 @@
  * DollarsPerInt8TopChart - Shows price-per-INT8-TOP rankings for AI inference.
  * Displays as a vertical bar chart sorted by best value (lowest $/TOP).
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"

@@ -2,6 +2,7 @@
  * DollarsPerFps4kChart - Shows price-per-FPS rankings using CS2 4K benchmarks.
  * Displays as a vertical bar chart sorted by best value (lowest $/FPS).
  */
+import type { JSX } from "react"
 import { prismaSingleton } from "@/pkgs/server/db/db"
 import { cacheChartQuery } from "./cache"
 import type { BarChartConfig } from "@/pkgs/isomorphic/model/news"
