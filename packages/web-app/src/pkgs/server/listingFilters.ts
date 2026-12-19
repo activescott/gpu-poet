@@ -124,7 +124,7 @@ function createRequiredLabelFilter(gpu: Gpu, logFn: LogFn) {
 }
 
 function escapeRegExp(str: string): string {
-  return str.replaceAll(/[$()*+.?[\\\]^{|}]/g, "\\$&")
+  return str.replaceAll(/[$()*+.?[\\\]^{|}]/g, String.raw`\$&`)
 }
 
 const accessoryKeywords = [
