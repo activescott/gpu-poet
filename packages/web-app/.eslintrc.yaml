@@ -36,6 +36,10 @@ rules:
   unicorn/no-null: off
   # disagree, new Array(...) with one argument is legit:
   unicorn/no-new-array: off
+  # `typeof window === "undefined"` is the SSR guard; `typeof globalThis` is never undefined, so the autofix breaks server rendering:
+  unicorn/prefer-global-this: off
+  # Math.min/max return a number: the autofix breaks Date and string comparisons (new in eslint-plugin-unicorn 56):
+  unicorn/prefer-math-min-max: off
   # -1 is the default "not found" result in JS array methods:
   no-magic-numbers:
     - "error"
