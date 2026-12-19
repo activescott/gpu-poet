@@ -24,7 +24,8 @@ const PERCENT = 100
 const PRICE_GATE_TOP_N = 5
 const PRICE_GATE_MEDIAN_FRACTION = 0.5
 const pct = (n: number) => `${(n * PERCENT).toFixed(1)}%`
-const cell = (s: string | null | undefined) => (s ?? "").replaceAll("|", "\\|")
+const cell = (s: string | null | undefined) =>
+  (s ?? "").replaceAll("|", String.raw`\|`)
 
 function table(rows: ScoredListing[], withReview = false): string {
   if (rows.length === 0) return "None.\n"

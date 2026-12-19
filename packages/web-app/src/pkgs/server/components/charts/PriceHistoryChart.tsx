@@ -121,7 +121,7 @@ function buildSeries(
   for (const [gpuName, rows] of byGpu) {
     const gpuIndex = gpus.indexOf(gpuName)
     const color =
-      COLOR_PALETTE[gpuIndex >= 0 ? gpuIndex % COLOR_PALETTE.length : 0]
+      COLOR_PALETTE[gpuIndex === -1 ? 0 : gpuIndex % COLOR_PALETTE.length]
     series.push({
       label: formatGpuName(gpuName),
       color,
