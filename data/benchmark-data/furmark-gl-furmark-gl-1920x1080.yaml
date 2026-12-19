@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 642997
-updatedAt: 2026-12-18T11:01:26.325Z
+collectedSamples: 645164
+updatedAt: 2026-12-19T09:35:46.629Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -193,7 +193,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-2-cachyos)
     value: 83
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.5-ogc3.1.fc45.x86_64)
-    value: 68
+    value: 76
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-3-cachyos)
     value: 133
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.6-3.453-cachyos-bc250)
@@ -335,7 +335,7 @@ results:
   - gpuNameRaw: AMD Radeon (TM) R9 360
     value: 15
   - gpuNameRaw: AMD Radeon (TM) R9 370 Series
-    value: 30
+    value: 29
   - gpuNameRaw: AMD Radeon (TM) R9 380 Series
     value: 47
   - gpuNameRaw: AMD Radeon (TM) R9 390 Series
@@ -856,6 +856,9 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600 XT (radeonsi navi23 ACO DRM 3.64
       7.2.8-ogc5.1.fc44.x86_64)
     value: 141
+  - gpuNameRaw: AMD Radeon RX 6600 XT (radeonsi navi23 ACO DRM 3.64
+      7.3.5-ogc3.1.fc45.x86_64)
+    value: 136
   - gpuNameRaw: AMD Radeon RX 6600 XT (radeonsi navi23 LLVM 20.1.2 DRM 3.64
       6.17.0-35-generic)
     value: 129
@@ -926,7 +929,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6800M
     value: 122
   - gpuNameRaw: AMD Radeon RX 6800S
-    value: 111
+    value: 112
   - gpuNameRaw: AMD Radeon RX 6850M XT
     value: 134
   - gpuNameRaw: AMD Radeon RX 6900 XT
@@ -1031,7 +1034,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 ACO DRM 3.64 6.19.10-arch1-1)
     value: 391
   - gpuNameRaw: AMD Radeon RX 9050
-    value: 112
+    value: 111
   - gpuNameRaw: AMD Radeon RX 9060
     value: 168
   - gpuNameRaw: AMD Radeon RX 9060 XT
@@ -1645,7 +1648,7 @@ results:
   - gpuNameRaw: GeForce RTX 2060 with Max-Q Design/PCIe/SSE2
     value: 66
   - gpuNameRaw: GeForce RTX 2060/PCIe/SSE2
-    value: 85
+    value: 87
   - gpuNameRaw: GeForce RTX 2070 Super with Max-Q Design/PCIe/SSE2
     value: 82
   - gpuNameRaw: GeForce RTX 2070 Super/PCIe/SSE2
@@ -2145,7 +2148,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Ti/PCIe/SSE2
     value: 168
   - gpuNameRaw: NVIDIA GeForce RTX 2080 with Max-Q Design/PCIe/SSE2
-    value: 72
+    value: 73
   - gpuNameRaw: NVIDIA GeForce RTX 2080/PCIe/SSE2
     value: 150
   - gpuNameRaw: NVIDIA GeForce RTX 3050 4GB Laptop GPU/PCIe/SSE2
@@ -2341,7 +2344,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell/PCIe/SSE2
     value: 125
   - gpuNameRaw: NVIDIA RTX PRO 3000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 177
+    value: 179
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 209
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell SFF Edition/PCIe/SSE2
@@ -2395,7 +2398,7 @@ results:
   - gpuNameRaw: NVIDIA TITAN Xp COLLECTORS EDITION/PCIe/SSE2
     value: 153
   - gpuNameRaw: NVIDIA TITAN Xp/PCIe/SSE2
-    value: 152
+    value: 153
   - gpuNameRaw: NVS 310/PCIe/SSE2
     value: 1
   - gpuNameRaw: P106-090/PCIe/SSE2
@@ -2519,7 +2522,7 @@ results:
   - gpuNameRaw: Quadro RTX 5000 with Max-Q Design/PCIe/SSE2
     value: 63
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2
-    value: 82
+    value: 81
   - gpuNameRaw: Quadro RTX 6000/PCIe/SSE2
     value: 176
   - gpuNameRaw: Quadro RTX 8000/PCIe/SSE2

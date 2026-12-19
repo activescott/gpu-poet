@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 33290
-updatedAt: 2026-12-18T11:19:16.097Z
+collectedSamples: 33450
+updatedAt: 2026-12-19T10:11:11.677Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -208,7 +208,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6850M XT
     value: 120
   - gpuNameRaw: AMD Radeon RX 6900 XT
-    value: 257
+    value: 256
   - gpuNameRaw: AMD Radeon RX 6900 XT (RADV NAVI21)
     value: 280
   - gpuNameRaw: AMD Radeon RX 6950 XT
@@ -242,7 +242,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7800 XT (RADV NAVI32)
     value: 230
   - gpuNameRaw: AMD Radeon RX 7900 GRE
-    value: 263
+    value: 261
   - gpuNameRaw: AMD Radeon RX 7900 GRE (RADV NAVI31)
     value: 295
   - gpuNameRaw: AMD Radeon RX 7900 XT
@@ -250,7 +250,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XT (RADV NAVI31)
     value: 328
   - gpuNameRaw: AMD Radeon RX 7900 XTX
-    value: 346
+    value: 347
   - gpuNameRaw: AMD Radeon RX 7900 XTX (RADV NAVI31)
     value: 375
   - gpuNameRaw: AMD Radeon RX 9050
@@ -550,7 +550,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2050
     value: 42
   - gpuNameRaw: NVIDIA GeForce RTX 2060
-    value: 102
+    value: 101
   - gpuNameRaw: NVIDIA GeForce RTX 2060 SUPER
     value: 113
   - gpuNameRaw: NVIDIA GeForce RTX 2060 with Max-Q Design
@@ -636,7 +636,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
     value: 360
   - gpuNameRaw: NVIDIA GeForce RTX 4090
-    value: 449
+    value: 448
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
     value: 243
   - gpuNameRaw: NVIDIA GeForce RTX 5050
@@ -664,7 +664,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5090
     value: 571
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
-    value: 559
+    value: 557
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
     value: 328
   - gpuNameRaw: NVIDIA P104-100
@@ -728,9 +728,9 @@ results:
   - gpuNameRaw: Quadro M4000
     value: 28
   - gpuNameRaw: Quadro P1000
-    value: 24
+    value: 25
   - gpuNameRaw: Quadro P2000
-    value: 31
+    value: 29
   - gpuNameRaw: Quadro P2200
     value: 40
   - gpuNameRaw: Quadro P620

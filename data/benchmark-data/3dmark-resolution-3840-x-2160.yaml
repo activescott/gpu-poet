@@ -17,7 +17,7 @@ profileVersion: 1.0.x
 publicResultsSince: 2023-05-12
 latestDataAsOf: 2026-11-26
 collectedSamples: 538
-updatedAt: 2026-12-18T10:06:24.095Z
+updatedAt: 2026-12-19T08:27:04.898Z
 results:
   - gpuNameRaw: AMD Radeon 8060S
     value: 118
