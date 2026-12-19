@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>activescott/.github"]
+  "extends": ["github>activescott/.github"],
+  "packageRules": [
+    {
+      "description": "eslint-plugin-unicorn v57 and later peer eslint >=9.20 (v66 and later >=10.4); packages/web-app pins eslint ^8, so those versions fail npm install with ERESOLVE. Remove this rule once packages/web-app upgrades ESLint to 9.20 or later.",
+      "matchPackageNames": ["eslint-plugin-unicorn"],
+      "allowedVersions": "<57"
+    }
+  ]
 }
