@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 645164
-updatedAt: 2026-12-19T09:35:46.629Z
+collectedSamples: 647770
+updatedAt: 2026-12-20T10:17:38.768Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -28,6 +28,8 @@ results:
     value: 11
   - gpuNameRaw: AMD 15D8:C9
     value: 10
+  - gpuNameRaw: AMD 15D8:D8
+    value: 12
   - gpuNameRaw: AMD BC-160
     value: 117
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.61 6.12.69-2-cachyos-lts-lto)
@@ -169,7 +171,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.8-2-cachyos)
     value: 114
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.8-ogc5.1.fc44.x86_64)
-    value: 124
+    value: 122
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.9-1-cachyos)
     value: 99
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.2.9-2-cachyos)
@@ -585,6 +587,8 @@ results:
     value: 22
   - gpuNameRaw: AMD Radeon Pro WX3200 Graphics
     value: 10
+  - gpuNameRaw: AMD Radeon R5 200 Series
+    value: 2
   - gpuNameRaw: AMD Radeon R5 230
     value: 1
   - gpuNameRaw: AMD Radeon R5 430
@@ -872,6 +876,8 @@ results:
     value: 108
   - gpuNameRaw: AMD Radeon RX 6650 XT (radeonsi navi23 ACO DRM 3.64 7.2.9-2-cachyos)
     value: 159
+  - gpuNameRaw: AMD Radeon RX 6650 XT (radeonsi navi23 ACO DRM 3.64 7.3.7-2-cachyos)
+    value: 155
   - gpuNameRaw: AMD Radeon RX 6650 XT (radeonsi navi23 ACO DRM 3.65
       7.2.7-valve2-2-neptune-72-g31504582a073)
     value: 140
@@ -1011,7 +1017,7 @@ results:
       6.17.7-ba25.fc43.x86_64)
     value: 211
   - gpuNameRaw: AMD Radeon RX 7800M
-    value: 125
+    value: 126
   - gpuNameRaw: AMD Radeon RX 7900 GRE
     value: 269
   - gpuNameRaw: AMD Radeon RX 7900 GRE (radeonsi navi31 ACO DRM 3.64
@@ -1123,6 +1129,8 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64
       6.19.14-ogc5.1.fc44.x86_64)
     value: 366
+  - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-48-generic)
+    value: 306
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.11-1-cachyos)
     value: 331
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.12-1-cachyos)
@@ -1596,7 +1604,7 @@ results:
   - gpuNameRaw: GeForce GTX 850M/PCIe/SSE2
     value: 13
   - gpuNameRaw: GeForce GTX 860M/PCIe/SSE2
-    value: 18
+    value: 17
   - gpuNameRaw: GeForce GTX 870M/PCIe/SSE2
     value: 24
   - gpuNameRaw: GeForce GTX 880M/PCIe/SSE2
@@ -1656,7 +1664,7 @@ results:
   - gpuNameRaw: GeForce RTX 2070 SUPER/PCIe/SSE2
     value: 146
   - gpuNameRaw: GeForce RTX 2070 with Max-Q Design/PCIe/SSE2
-    value: 71
+    value: 70
   - gpuNameRaw: GeForce RTX 2070/PCIe/SSE2
     value: 110
   - gpuNameRaw: GeForce RTX 2080 Super with Max-Q Design/PCIe/SSE2
@@ -1754,7 +1762,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) Pro B50 Graphics
     value: 75
   - gpuNameRaw: Intel(R) Arc(TM) Pro B60 Graphics
-    value: 123
+    value: 122
   - gpuNameRaw: Intel(R) Arc(TM) Pro B70 Graphics
     value: 196
   - gpuNameRaw: Intel(R) Arc(TM) Pro Graphics
@@ -1806,7 +1814,7 @@ results:
   - gpuNameRaw: Intel(R) Iris(R) Xe MAX Graphics
     value: 20
   - gpuNameRaw: Intel(R) RaptorLake-S Mobile Graphics Controller
-    value: 6
+    value: 7
   - gpuNameRaw: Intel(R) UHD Graphics
     value: 10
   - gpuNameRaw: Intel(R) UHD Graphics 600
@@ -2094,7 +2102,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 980M/PCIe/SSE2
     value: 41
   - gpuNameRaw: NVIDIA GeForce GTX TITAN Black/PCIe/SSE2
-    value: 57
+    value: 56
   - gpuNameRaw: NVIDIA GeForce GTX TITAN X/PCIe/SSE2
     value: 74
   - gpuNameRaw: NVIDIA GeForce GTX TITAN/PCIe/SSE2
@@ -2262,7 +2270,7 @@ results:
   - gpuNameRaw: NVIDIA P104-100/PCIe/SSE2
     value: 82
   - gpuNameRaw: NVIDIA P106-090/PCIe/SSE2
-    value: 26
+    value: 25
   - gpuNameRaw: NVIDIA P106-100/PCIe/SSE2
     value: 57
   - gpuNameRaw: NVIDIA Quadro K6000/PCIe/SSE2
@@ -2280,7 +2288,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 3500 Ada Generation Laptop GPU/PCIe/SSE2
     value: 167
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 186
+    value: 187
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation/PCIe/SSE2
     value: 179
   - gpuNameRaw: NVIDIA RTX 4000 SFF Ada Generation/PCIe/SSE2
@@ -2366,7 +2374,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Server Edition/PCIe/SSE2
     value: 308
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Workstation Edition/PCIe/SSE2
-    value: 607
+    value: 608
   - gpuNameRaw: NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)/PCIe
     value: 111
   - gpuNameRaw: NVIDIA T1000 8GB/PCIe/SSE2
@@ -2407,6 +2415,8 @@ results:
     value: 49
   - gpuNameRaw: PITCAIRN (radeonsi  ACO DRM 2.51 6.17.0-14-generic)
     value: 35
+  - gpuNameRaw: Quadro 2000/PCIe/SSE2
+    value: 8
   - gpuNameRaw: Quadro FX Graphics Device/PCIe/SSE2
     value: 25
   - gpuNameRaw: Quadro GP100/PCIe/SSE2
@@ -2512,7 +2522,7 @@ results:
   - gpuNameRaw: Quadro P620/PCIe/SSE2
     value: 19
   - gpuNameRaw: Quadro RTX 3000 with Max-Q Design/PCIe/SSE2
-    value: 29
+    value: 31
   - gpuNameRaw: Quadro RTX 3000/PCIe/SSE2
     value: 59
   - gpuNameRaw: Quadro RTX 4000 with Max-Q Design/PCIe/SSE2

@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 33450
-updatedAt: 2026-12-19T10:11:11.677Z
+collectedSamples: 33605
+updatedAt: 2026-12-20T10:49:39.784Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -74,7 +74,7 @@ results:
   - gpuNameRaw: AMD Radeon HD 7800 Series
     value: 30
   - gpuNameRaw: AMD Radeon HD 7900 Series
-    value: 28
+    value: 31
   - gpuNameRaw: AMD Radeon Pro 5500M
     value: 39
   - gpuNameRaw: AMD Radeon Pro v540
@@ -92,7 +92,7 @@ results:
   - gpuNameRaw: AMD Radeon R5 M445 Series (RADV ICELAND)
     value: 6
   - gpuNameRaw: AMD Radeon R7 200 Series
-    value: 15
+    value: 19
   - gpuNameRaw: AMD Radeon R7 350 Series
     value: 11
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series
@@ -100,7 +100,7 @@ results:
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series (RADV TAHITI)
     value: 48
   - gpuNameRaw: AMD Radeon R9 200 Series
-    value: 53
+    value: 51
   - gpuNameRaw: AMD Radeon R9 200 Series (RADV HAWAII)
     value: 56
   - gpuNameRaw: AMD Radeon RX 460 Graphics (RADV POLARIS11)
@@ -526,7 +526,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 950M
     value: 12
   - gpuNameRaw: NVIDIA GeForce GTX 960
-    value: 33
+    value: 34
   - gpuNameRaw: NVIDIA GeForce GTX 960M
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 970
@@ -536,7 +536,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti
     value: 75
   - gpuNameRaw: NVIDIA GeForce GTX TITAN X
-    value: 66
+    value: 70
   - gpuNameRaw: NVIDIA GeForce MX130
     value: 9
   - gpuNameRaw: NVIDIA GeForce MX250
@@ -634,7 +634,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 228
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
-    value: 360
+    value: 361
   - gpuNameRaw: NVIDIA GeForce RTX 4090
     value: 448
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
@@ -790,13 +790,13 @@ results:
   - gpuNameRaw: Radeon RX 590 Series
     value: 62
   - gpuNameRaw: Radeon RX Vega
-    value: 95
+    value: 94
   - gpuNameRaw: Radeon RX550/550 Series
     value: 17
   - gpuNameRaw: Radeon(TM) RX 460 Graphics
     value: 25
   - gpuNameRaw: Tesla P100-PCIE-16GB
-    value: 132
+    value: 134
   - gpuNameRaw: Tesla V100-SXM2-16GB
     value: 179
   - gpuNameRaw: Unknown AMD GPU
