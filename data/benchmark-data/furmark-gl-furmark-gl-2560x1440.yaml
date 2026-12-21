@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 292444
-updatedAt: 2026-12-20T10:17:38.841Z
+collectedSamples: 293440
+updatedAt: 2026-12-21T11:11:44.686Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -501,7 +501,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-42-generic)
     value: 234
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-44-generic)
-    value: 236
+    value: 237
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.0-48-generic)
     value: 252
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.64 7.0.10-2-cachyos)
@@ -747,7 +747,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (8GB)
     value: 27
   - gpuNameRaw: Intel(R) Arc(TM) 140V GPU (16GB)
-    value: 23
+    value: 22
   - gpuNameRaw: Intel(R) Arc(TM) 140V GPU (8GB)
     value: 23
   - gpuNameRaw: Intel(R) Arc(TM) A310 Graphics
@@ -1043,7 +1043,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5070/PCIe/SSE2
     value: 207
   - gpuNameRaw: NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
-    value: 171
+    value: 172
   - gpuNameRaw: NVIDIA GeForce RTX 5080/PCIe/SSE2
     value: 283
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2/PCIe/SSE2
@@ -1137,7 +1137,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell SFF Edition/PCIe/SSE2
     value: 95
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell/PCIe/SSE2
-    value: 153
+    value: 154
   - gpuNameRaw: NVIDIA RTX PRO 4500 Blackwell/PCIe/SSE2
     value: 225
   - gpuNameRaw: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU/PCIe/SSE2
@@ -1145,7 +1145,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 166
   - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell/PCIe/SSE2
-    value: 305
+    value: 301
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition/PCIe/SSE2
     value: 320
   - gpuNameRaw: NVIDIA RTX PRO 6000 Blackwell Workstation Edition/PCIe/SSE2
