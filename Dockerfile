@@ -36,6 +36,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
+COPY --from=deps /app/packages/web-app/node_modules ./packages/web-app/node_modules
 COPY . .
 
 # Use dummy/placeholder database URL for build - the real one will be provided at runtime
