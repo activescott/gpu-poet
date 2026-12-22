@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 293440
-updatedAt: 2026-12-21T11:11:44.686Z
+collectedSamples: 294440
+updatedAt: 2026-12-22T12:31:31.942Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -188,7 +188,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5600 OEM
     value: 61
   - gpuNameRaw: AMD Radeon RX 5600 XT
-    value: 72
+    value: 73
   - gpuNameRaw: AMD Radeon RX 570 Series (radeonsi polaris10 ACO DRM 3.61
       6.14.0-37-generic)
     value: 35
@@ -236,7 +236,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600 (radeonsi navi23 ACO DRM 3.64 7.0.10-201.fc44.x86_64)
     value: 63
   - gpuNameRaw: AMD Radeon RX 6600 LE
-    value: 63
+    value: 64
   - gpuNameRaw: AMD Radeon RX 6600 XT
     value: 92
   - gpuNameRaw: AMD Radeon RX 6600 XT (radeonsi navi23 LLVM 21.1.8 DRM 3.64
@@ -454,7 +454,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT LP
     value: 112
   - gpuNameRaw: AMD Radeon RX 9070
-    value: 197
+    value: 198
   - gpuNameRaw: AMD Radeon RX 9070 (radeonsi gfx1201 ACO DRM 3.64
       6.16.12-valve24.5-1-neptune-616-gb2f7cfe85e45)
     value: 209
@@ -821,7 +821,7 @@ results:
   - gpuNameRaw: Mesa Intel(R) Arc(tm) Pro B50 Graphics (BMG G21)
     value: 47
   - gpuNameRaw: Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2)
-    value: 14
+    value: 13
   - gpuNameRaw: Mesa Intel(R) UHD Graphics (CML GT2)
     value: 3
   - gpuNameRaw: Moore Threads MTT S80
@@ -953,7 +953,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Ti/PCIe/SSE2
     value: 121
   - gpuNameRaw: NVIDIA GeForce RTX 2080 with Max-Q Design/PCIe/SSE2
-    value: 50
+    value: 51
   - gpuNameRaw: NVIDIA GeForce RTX 2080/PCIe/SSE2
     value: 100
   - gpuNameRaw: NVIDIA GeForce RTX 3050 4GB Laptop GPU/PCIe/SSE2
@@ -1065,7 +1065,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 1000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 50
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 69
+    value: 70
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation/PCIe/SSE2
     value: 69
   - gpuNameRaw: NVIDIA RTX 3000 Ada Generation Laptop GPU/PCIe/SSE2
@@ -1123,7 +1123,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A5500 Laptop GPU/PCIe/SSE2
     value: 33
   - gpuNameRaw: NVIDIA RTX A6000/PCIe/SSE2
-    value: 129
+    value: 131
   - gpuNameRaw: NVIDIA RTX PRO 1000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 95
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU/PCIe/SSE2

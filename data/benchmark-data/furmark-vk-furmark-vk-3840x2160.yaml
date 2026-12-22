@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 4570
-updatedAt: 2026-12-21T11:36:11.397Z
+collectedSamples: 4583
+updatedAt: 2026-12-22T13:01:41.821Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 86
@@ -54,7 +54,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 XT
     value: 60
   - gpuNameRaw: AMD Radeon RX 6800
-    value: 68
+    value: 69
   - gpuNameRaw: AMD Radeon RX 6800 (RADV NAVI21)
     value: 70
   - gpuNameRaw: AMD Radeon RX 6800 XT
@@ -120,7 +120,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1080
     value: 33
   - gpuNameRaw: NVIDIA GeForce GTX 1080 Ti
-    value: 41
+    value: 44
   - gpuNameRaw: NVIDIA GeForce GTX 1650
     value: 14
   - gpuNameRaw: NVIDIA GeForce GTX 1660 SUPER
@@ -190,13 +190,13 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 53
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
-    value: 128
+    value: 127
   - gpuNameRaw: NVIDIA GeForce RTX 4090
     value: 195
   - gpuNameRaw: NVIDIA GeForce RTX 4090 Laptop GPU
     value: 92
   - gpuNameRaw: NVIDIA GeForce RTX 5050
-    value: 33
+    value: 32
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU
     value: 36
   - gpuNameRaw: NVIDIA GeForce RTX 5060
@@ -220,7 +220,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D
     value: 233
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
-    value: 236
+    value: 234
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
     value: 113
   - gpuNameRaw: NVIDIA RTX 5000 Ada Generation Laptop GPU
