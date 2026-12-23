@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 4583
-updatedAt: 2026-12-22T13:01:41.821Z
+collectedSamples: 4605
+updatedAt: 2026-12-23T12:20:17.240Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
     value: 86
@@ -30,7 +30,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 5600 XT
     value: 34
   - gpuNameRaw: AMD Radeon RX 5700
-    value: 35
+    value: 36
   - gpuNameRaw: AMD Radeon RX 5700 XT
     value: 40
   - gpuNameRaw: AMD Radeon RX 5700 XT (RADV NAVI10)
@@ -120,7 +120,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1080
     value: 33
   - gpuNameRaw: NVIDIA GeForce GTX 1080 Ti
-    value: 44
+    value: 46
   - gpuNameRaw: NVIDIA GeForce GTX 1650
     value: 14
   - gpuNameRaw: NVIDIA GeForce GTX 1660 SUPER

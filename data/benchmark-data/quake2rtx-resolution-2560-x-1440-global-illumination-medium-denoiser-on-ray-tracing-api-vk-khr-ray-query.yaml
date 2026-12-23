@@ -19,7 +19,7 @@ profileVersion: 1.6.x
 publicResultsSince: 2022-01-21
 latestDataAsOf: 2024-12-07
 collectedSamples: 147
-updatedAt: 2026-12-22T11:38:55.521Z
+updatedAt: 2026-12-23T11:15:14.330Z
 results:
   - gpuNameRaw: AMD Radeon RX 6800
     value: 20
