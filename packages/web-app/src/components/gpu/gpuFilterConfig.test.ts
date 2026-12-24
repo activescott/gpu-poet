@@ -25,7 +25,7 @@ describe("PCIe generation filter", () => {
         { value: "unknown", label: "Unknown" },
       ],
     })
-    expect(listingConfig).toMatchObject(gpuConfig)
+    expect(listingConfig).toMatchObject(gpuConfig!)
   })
 
   it("groups missing PCIe values under Unknown", () => {
