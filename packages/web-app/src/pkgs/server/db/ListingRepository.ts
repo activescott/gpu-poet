@@ -730,6 +730,7 @@ export async function topNListingsByCostPerformance(
         supportedCUDAComputeCapability:
           row.supportedCUDAComputeCapability ?? undefined,
         maxTDPWatts: row.maxTDPWatts ?? undefined,
+        pcieGeneration: row.pcieGeneration ?? undefined,
         releaseDate: row.releaseDate ?? undefined,
         // All GPU metrics
         fp32TFLOPS: row.fp32TFLOPS,
@@ -840,6 +841,7 @@ export async function listingsByCostPerformanceBySlug(
         supportedCUDAComputeCapability:
           row.supportedCUDAComputeCapability ?? undefined,
         maxTDPWatts: row.maxTDPWatts ?? undefined,
+        pcieGeneration: row.pcieGeneration ?? undefined,
         releaseDate: row.releaseDate ?? undefined,
         // GPU spec metrics from the GPU table
         fp32TFLOPS: row.fp32TFLOPS,
