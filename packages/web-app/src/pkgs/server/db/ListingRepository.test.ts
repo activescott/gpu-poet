@@ -184,6 +184,12 @@ describe("getAvailabilityTrends", () => {
   })
 })
 
+function prismaReturning(rows: unknown[]) {
+  return {
+    $queryRaw: jest.fn().mockResolvedValue(rows),
+  } as unknown as PrismaClientWithinTransaction
+}
+
 describe("gpu mapping from raw rows", () => {
   const row = {
     itemId: "item-1",
@@ -208,12 +214,6 @@ describe("gpu mapping from raw rows", () => {
     memoryBandwidthGBs: 1008,
     metricValue: 82.6,
     notes: [],
-  }
-
-  function prismaReturning(rows: unknown[]) {
-    return {
-      $queryRaw: jest.fn().mockResolvedValue(rows),
-    } as unknown as PrismaClientWithinTransaction
   }
 
   it("keeps pcieGeneration in topNListingsByCostPerformance", async () => {
