@@ -30,6 +30,7 @@ model gpu {
   // maximum thermal design power was added later and not all GPUs have it listed in our DB. See the seed.
   maxTDPWatts                 Float?
   gpuArchitecture             String
+  pcieGeneration              Int?
   // This is a list of the supported precisions for hardware-accelerated generalized matrix multiplication operations (GEMM).
   supportedHardwareOperations String[]
 

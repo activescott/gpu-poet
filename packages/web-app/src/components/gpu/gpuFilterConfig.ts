@@ -54,6 +54,25 @@ const TDP_STEP = 25
 
 const PRECISION_FILTER_MAX_HEIGHT = 220
 
+/* eslint-disable no-magic-numbers -- PCIe generation values are the public filter values */
+const PCIE_GENERATIONS = [3, 4, 5, 6] as const
+/* eslint-enable no-magic-numbers */
+
+function buildPcieFilterConfig(): CategoricalFilterConfig {
+  return {
+    type: "categorical",
+    name: "pcieGeneration",
+    displayName: "PCIe Version",
+    options: [
+      ...PCIE_GENERATIONS.map((generation) => ({
+        value: String(generation),
+        label: `PCIe ${generation}.0`,
+      })),
+      { value: "unknown", label: "Unknown" },
+    ],
+  }
+}
+
 /**
  * Shared "Precision Support" filter config used by both GPU and listing filter builders.
  * Uses "hasAll" selection mode: checking FP8 + FP4 means "cards that support both."
@@ -201,7 +220,7 @@ export function buildGpuFilterConfigs(
 
   // Precision Support filter (categorical, hasAll) - ungrouped so it lands in the
   // primary "Filters" section; FilterItems' accordion only opens the first section.
-  configs.push(buildPrecisionFilterConfig())
+  configs.push(buildPrecisionFilterConfig(), buildPcieFilterConfig())
 
   // Add gaming benchmark filters (for cross-category filtering)
   // This allows users to filter by gaming FPS while viewing AI rankings, or vice versa
@@ -292,6 +311,9 @@ export function getGpuFieldValue(
     }
     case "precision": {
       return pricedGpu.gpu.supportedHardwareOperations
+    }
+    case "pcieGeneration": {
+      return pricedGpu.gpu.pcieGeneration ?? "unknown"
     }
 
     // Percentile if available
@@ -430,6 +452,8 @@ export function buildListingFilterConfigs(
     } satisfies CategoricalFilterConfig)
   }
 
+  configs.push(buildPcieFilterConfig())
+
   // Add spec filters only when includeSpecFilters is true (default)
   // These are irrelevant for shop pages since all listings are for the same GPU
   if (includeSpecFilters) {
@@ -527,6 +551,9 @@ export function getListingFieldValue(
     case "precision": {
       return listing.item.gpu.supportedHardwareOperations
     }
+    case "pcieGeneration": {
+      return listing.item.gpu.pcieGeneration ?? "unknown"
+    }
     default: {
       // Try to access the field from listing.item or listing.item.gpu
       const itemRecord = listing.item as Record<string, unknown>
@@ -569,6 +596,9 @@ export function getShopListingFieldValue(
     }
     case "source": {
       return listing.item.source ?? "ebay"
+    }
+    case "pcieGeneration": {
+      return listing.specs.pcieGeneration ?? "unknown"
     }
     default: {
       // Fallback to specs if needed in future

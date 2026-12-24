@@ -31,6 +31,7 @@ export const GpuSchema = z
     // GPU market segment: "gaming" (consumer), "workstation" (professional), "datacenter" (enterprise/AI)
     category: GpuCategorySchema.optional().nullable(),
     gpuArchitecture: z.string(),
+    pcieGeneration: z.number().int().optional().nullable(),
     supportedHardwareOperations: z.array(z.enum(HardwarePrecisions))
       .describe(stripIndents`
       A list of the supported precisions for hardware-accelerated generalized
