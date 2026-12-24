@@ -4,6 +4,7 @@ import {
   getAvailabilityTrends,
   getLatestListingDate,
   getPriceStats,
+  listingsByCostPerformanceBySlug,
   topNListingsByCostPerformance,
 } from "./ListingRepository"
 import { PrismaClientWithinTransaction } from "./db"
@@ -180,5 +181,65 @@ describe("getAvailabilityTrends", () => {
     const sql = (queryRaw.mock.calls[0][0] as readonly string[]).join("?")
     expect(sql).toContain("days_listed")
     expect(sql).not.toMatch(/extract\s*\(\s*epoch/i)
+  })
+})
+
+describe("gpu mapping from raw rows", () => {
+  const row = {
+    itemId: "item-1",
+    title: "RTX 4090",
+    priceValue: "1500.00",
+    priceCurrency: "USD",
+    buyingOptions: ["FIXED_PRICE"],
+    source: "ebay",
+    cachedAt: new Date("2026-12-01T00:00:00Z"),
+    name: "nvidia-rtx-4090",
+    label: "RTX 4090",
+    gpuArchitecture: "Ada",
+    supportedHardwareOperations: ["FP32"],
+    summary: "s",
+    references: [],
+    lastModified: new Date("2026-12-01T00:00:00Z"),
+    fp32TFLOPS: 82.6,
+    tensorCoreCount: 512,
+    fp16TFLOPS: 82.6,
+    int8TOPS: 660,
+    memoryCapacityGB: 24,
+    memoryBandwidthGBs: 1008,
+    metricValue: 82.6,
+    notes: [],
+  }
+
+  function prismaReturning(rows: unknown[]) {
+    return {
+      $queryRaw: jest.fn().mockResolvedValue(rows),
+    } as unknown as PrismaClientWithinTransaction
+  }
+
+  it("keeps pcieGeneration in topNListingsByCostPerformance", async () => {
+    const [listing] = await topNListingsByCostPerformance(
+      "fp32TFLOPS",
+      1,
+      prismaReturning([{ ...row, pcieGeneration: 4 }]),
+    )
+    expect(listing.gpu.pcieGeneration).toBe(4)
+  })
+
+  it("keeps pcieGeneration in listingsByCostPerformanceBySlug", async () => {
+    const [listing] = await listingsByCostPerformanceBySlug(
+      "fp32-flops",
+      undefined,
+      prismaReturning([{ ...row, pcieGeneration: 4 }]),
+    )
+    expect(listing.gpu.pcieGeneration).toBe(4)
+  })
+
+  it("leaves pcieGeneration unset when the row has null", async () => {
+    const [listing] = await listingsByCostPerformanceBySlug(
+      "fp32-flops",
+      undefined,
+      prismaReturning([{ ...row, pcieGeneration: null }]),
+    )
+    expect(listing.gpu.pcieGeneration ?? null).toBeNull()
   })
 })
