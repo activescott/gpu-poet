@@ -241,6 +241,7 @@ async function seedGpus(prisma: PrismaClient): Promise<void> {
       memoryBandwidthGBs: gpu.memoryBandwidthGBs,
       maxTDPWatts: gpu.maxTDPWatts,
       gpuArchitecture: gpu.gpuArchitecture,
+      pcieGeneration: gpu.pcieGeneration,
       // prisma doesn't like it when these nullable list args are undefined, so we have to catch that here:
       references: isNil(gpu.references)
         ? { equals: null }
