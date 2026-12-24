@@ -141,3 +141,31 @@ test.describe("Precision Filter - New AI Routes", () => {
     });
   }
 });
+
+test.describe("PCIe Version Filter", () => {
+  test("filters ranking results and writes the URL", async ({ page }) => {
+    await page.goto("/gpu/price-compare/ai/fp32-flops");
+
+    await expect(
+      page.getByRole("button", { name: "PCIe Version" }),
+    ).toBeVisible();
+    const pcie4 = page.getByRole("checkbox", { name: "PCIe 4.0" }).first();
+    await pcie4.scrollIntoViewIfNeeded();
+    await pcie4.click();
+
+    await expect(page).toHaveURL(/filter\.pcieGeneration%5Bin%5D=4/);
+  });
+
+  test("shows the filter on the shop page", async ({ page }) => {
+    await page.goto("/gpu/shop/nvidia-geforce-rtx-3070", {
+      waitUntil: "networkidle",
+    });
+
+    await expect(
+      page.getByRole("button", { name: "PCIe Version" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("checkbox", { name: "Unknown" }).first(),
+    ).toBeVisible();
+  });
+});
