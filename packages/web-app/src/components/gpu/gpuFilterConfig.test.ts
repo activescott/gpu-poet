@@ -30,10 +30,16 @@ describe("PCIe generation filter", () => {
 
   it("groups missing PCIe values under Unknown", () => {
     expect(
-      getGpuFieldValue({ gpu: { pcieGeneration: 4 } } as never, "pcieGeneration"),
+      getGpuFieldValue(
+        { gpu: { pcieGeneration: 4 } } as never,
+        "pcieGeneration",
+      ),
     ).toBe(4)
     expect(
-      getGpuFieldValue({ gpu: { pcieGeneration: null } } as never, "pcieGeneration"),
+      getGpuFieldValue(
+        { gpu: { pcieGeneration: null } } as never,
+        "pcieGeneration",
+      ),
     ).toBe("unknown")
     expect(
       getListingFieldValue(
