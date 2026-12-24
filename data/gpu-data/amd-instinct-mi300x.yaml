@@ -11,6 +11,7 @@ fp8TFLOPS: 2614.9
 memoryCapacityGB: 192
 memoryBandwidthGBs: 5300
 maxTDPWatts: 750
+pcieGeneration: null
 gpuArchitecture: CDNA 3
 supportedHardwareOperations:
   - FP16
@@ -90,3 +91,4 @@ notes:
   - 'Manufacturer identifiers: OPN 100-300000045H is for a single OAM module (confirmed via wiredzone.com reseller listing). OPN 100-300000069H represents the 8-GPU Universal Base Board (UBB) platform configuration (confirmed via lojadojangao.com.br product listing).'
   - 'Third-party products: Lenovo part number C1HK (ThinkSystem AMD MI300X 192GB 750W 8-GPU Board) sourced from Lenovo Press LP1943. Supermicro system model AS-8125GS-TNMR2 (8U 8-GPU Universal GPU Server) sourced from Supermicro MI300 product brief PDF. Note: Dell PowerEdge XE9680 and HPE Cray XD675 are complete server systems that support MI300X OAMs, but Dell/HPE do not sell the MI300X OAM module as a standalone product with their own part numbers — the accelerator module itself carries AMD OPN identifiers.'
   - 'Phase 5 audit (2026-09-02): supportedHardwareOperations verified against canonical CDNA 3 baseline (FP64, FP32, TF32, FP16, BF16, FP8, INT8) per the gpu-researcher.md agent doc — already correct, no changes made to this array.'
+  - 'PCIe generation: null because this is an OAM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

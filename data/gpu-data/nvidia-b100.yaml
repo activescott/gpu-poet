@@ -12,6 +12,7 @@ fp4TFLOPS: 7000
 memoryCapacityGB: 192
 memoryBandwidthGBs: 8000
 maxTDPWatts: 700
+pcieGeneration: null
 gpuArchitecture: blackwell
 supportedHardwareOperations:
   - FP4
@@ -94,3 +95,4 @@ notes:
   - 'fp8TFLOPS of 3500 represents non-sparse (dense) FP8 performance per Viperatech product page (labeled dense FP8/INT8 = 3.5 P(FL)OPS), matching the already-sourced int8TOPS dense value under the Blackwell convention that INT8 dense = FP8 dense (same 5th-generation Tensor Core path, same 8-bit width). With 2:4 structured sparsity, FP8 performance is 7000 TFLOPS. Dense value used for consistent cross-vendor comparison.'
   - 'fp4TFLOPS of 7000 represents non-sparse (dense) FP4 performance, derived from Symmatrix HGX B100 8-GPU system totals (112 PFLOPS sparse FP4 / 8 GPUs = 14 PFLOPS per GPU sparse; dense = 14,000 / 2 = 7,000 TFLOPS). Confirmed by Viperatech listing FP4 dense = 7 PFLOPS. Dense value used for consistent cross-vendor comparison.'
   - 'supportedHardwareOperations: FP32 removed per the locked GEMM-only definition (2026-09) — B100''s 60 TFLOPS FP32 vector figure is plain CUDA-core (non-tensor) throughput, not a Tensor Core-accelerated format; only TF32 is the tensor-accelerated near-FP32 path. FP64 retained because datacenter Blackwell B100/B200 have a documented FP64 Tensor Core path (30 TFLOPS dense per Viperatech, Symmatrix, and CUDO Compute) distinct from the non-tensor FP64 rate, per gpu-researcher.md''s canonical Blackwell table. Array now matches the canonical datacenter Blackwell baseline of FP4, FP8, FP16, BF16, TF32, INT8, FP64.'
+  - 'PCIe generation: null because this is an SXM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

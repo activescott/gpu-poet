@@ -12,6 +12,7 @@ fp4TFLOPS: 10100
 memoryCapacityGB: 288
 memoryBandwidthGBs: 8000
 maxTDPWatts: 1400
+pcieGeneration: null
 gpuArchitecture: CDNA 4
 supportedHardwareOperations:
   - FP16
@@ -91,3 +92,4 @@ notes:
   - 'Third-party products: Supermicro AS-4126GS-NMR-LCC (4U dual-processor liquid-cooled system with 8x AMD Instinct MI355X GPUs) confirmed from Supermicro official product page (supermicro.com/en/products/system/gpu/4u/as-4126gs-nmr-lcc) and Supermicro press release (June 12, 2025). Additional OEM server partners are expected (Oracle OCI is adopting MI355X at hyperscale per AMD press release), but standalone GPU OAM module part numbers from other vendors were not found at time of research.'
   - 'Manufacturer OPN identifiers were not found in publicly available documentation at time of research. AMD MI350X OPN is not publicly listed; MI355X likely follows the same 100-3XXXXXXH pattern (per MI300X = 100-300000045H, MI325X = 100-300000108H) but the specific number was not confirmed from authoritative sources.'
   - 'Phase 5 audit (2026-09-02): supportedHardwareOperations re-verified against canonical CDNA 4 baseline (FP64, FP32, FP16, BF16, FP8, INT8, FP4) per the gpu-researcher.md agent doc — already correct, no changes made to this array. Re-fetched amd.com/en/products/accelerators/instinct/mi350/mi355x.html directly and cross-checked against the AMD CDNA 4 architecture whitepaper''s Table 2 (product specifications table); both confirm the MI355X supports MXFP4 at a 10.1 (whitepaper: ~10) PFLOPS peak rate.'
+  - 'PCIe generation: null because this is an OAM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

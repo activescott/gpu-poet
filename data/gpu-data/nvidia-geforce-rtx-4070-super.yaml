@@ -11,6 +11,7 @@ fp8TFLOPS: 283.86
 memoryCapacityGB: 12
 memoryBandwidthGBs: 504
 maxTDPWatts: 220
+pcieGeneration: 4
 gpuArchitecture: ada
 supportedHardwareOperations:
   - FP8
@@ -185,3 +186,4 @@ notes:
   - EVGA does not manufacture RTX 4070 SUPER cards as they exited the GPU market in September 2022 before the RTX 40 series launch.
   - Gainward RTX 4070 SUPER models (Panther OC, Ghost) exist but specific part numbers were not available from search results.
   - 'fp32TFLOPS of 35.48 is TF32 Tensor Core throughput without sparsity. It equals FP32 vector (CUDA core) throughput, computed as 7,168 CUDA cores × 2 × 2.475 GHz boost = 35.48 TFLOPS. On GeForce Ada, dense TF32 runs at the FP32 vector rate, as Tables 3 to 6 of NVIDIA''s RTX Blackwell whitepaper show (https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf).'
+  - 'PCIe generation: 4, stated as "PCI Express Gen 4" on NVIDIA''s RTX 4070 SUPER page (https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/).'

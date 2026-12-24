@@ -10,6 +10,7 @@ fp4TFLOPS: null
 memoryCapacityGB: 16
 memoryBandwidthGBs: 732
 maxTDPWatts: 300
+pcieGeneration: 3
 gpuArchitecture: pascal
 supportedHardwareOperations: []
 supportedCUDAComputeCapability: 6

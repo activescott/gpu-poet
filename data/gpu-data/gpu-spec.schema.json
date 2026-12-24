@@ -38,6 +38,11 @@
       "description": "GPU market segment: gaming (consumer graphics cards), workstation (professional visualization), or datacenter (enterprise/AI compute)",
       "enum": ["gaming", "workstation", "datacenter"]
     },
+    "pcieGeneration": {
+      "type": ["integer", "null"],
+      "enum": [3, 4, 5, 6, null],
+      "description": "PCI Express generation of the card's host interface (3, 4, 5 or 6), as stated on the vendor's own spec page. This is the generation the card supports, not the link width and not the generation a particular board runs at. Omit the field while it has not been looked up. Use null, with a note starting 'PCIe generation:' giving the reason, for SXM and OAM modules (no PCIe card interface) and for cards where no vendor source states the generation."
+    },
     "msrpUSD": {
       "type": ["number", "null"],
       "description": "Manufacturer's Suggested Retail Price in USD at launch. SOURCING REQUIREMENTS: Must be sourced from (1) the manufacturer's official website domain (nvidia.com, amd.com, intel.com), OR (2) verified by 3 independent credible sources, OR (3) for enterprise GPUs without official MSRP, an 'estimated MSRP' based on market pricing within 90 days of launch from 3+ sources (Wikipedia, tech news, reseller pricing at launch). All MSRP sources MUST be included in the references array. A note explaining the MSRP source MUST be added to the notes array. For estimated MSRPs, prefix note with 'Estimated MSRP of $XXX USD...' and explain the basis. For enterprise GPUs, note that pricing may vary by form factor (PCIe vs SXM) and memory size. Use null ONLY when no pricing data is available even from launch-time sources. For NVIDIA consumer cards, use Founder's Edition pricing.",

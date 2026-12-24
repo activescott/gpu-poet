@@ -11,6 +11,7 @@ fp8TFLOPS: 2614.9
 memoryCapacityGB: 256
 memoryBandwidthGBs: 6000
 maxTDPWatts: 1000
+pcieGeneration: null
 gpuArchitecture: CDNA 3
 supportedHardwareOperations:
   - FP16
@@ -96,3 +97,4 @@ notes:
   - 'Third-party products: Supermicro AS-4126GS-NMR-LCC (4U dual-CPU system with 8x MI325X GPUs and liquid cooling) confirmed from anewtech.net and serversimply.com reseller listings (serversimply.com describes it as supporting "MI325X / MI355X 8-GPU"). Note: Supermicro''s own product page for AS-4126GS-NMR-LCC was updated to feature MI355X by mid-2025, but the chassis supports both generations. Gigabyte G893-ZX1-AAX2 (8U GPU server with 8x MI325X OAM modules) confirmed from gigabyte.com official product page. HPE ProLiant Compute XD685 and Lenovo ThinkSystem servers also support MI325X but no standalone GPU module part numbers were found — these OEMs sell complete server systems rather than individual MI325X OAM modules with their own part numbers.'
   - 'AMD OPN (Ordering Part Number) 100-300000108H confirmed for the AMD Instinct MI325X 256GB HBM3e from wiredzone.com reseller listing (both Direct Liquid Cooling / UBB8 and Air Cooling variants). AMD official product page does not list an OPN directly, but the 100-300000108H OPN follows AMD''s standard format (same as MI300X OPN 100-300000045H). Source: wiredzone.com product listings for AMD-100-300000108H.'
   - 'Phase 5 audit (2026-09-02): supportedHardwareOperations verified against canonical CDNA 3 baseline (FP64, FP32, TF32, FP16, BF16, FP8, INT8) per the gpu-researcher.md agent doc — already correct, no changes made to this array.'
+  - 'PCIe generation: null because this is an OAM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

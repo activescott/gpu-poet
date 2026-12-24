@@ -11,6 +11,7 @@ fp8TFLOPS: 728.5
 memoryCapacityGB: 48
 memoryBandwidthGBs: 960
 maxTDPWatts: 300
+pcieGeneration: 4
 gpuArchitecture: ada
 supportedHardwareOperations:
   - FP8

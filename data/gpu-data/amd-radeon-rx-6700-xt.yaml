@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 12
 memoryBandwidthGBs: 384
 maxTDPWatts: 230
+pcieGeneration: 4
 gpuArchitecture: RDNA 2
 supportedHardwareOperations: []
 releaseDate: "2021-03-18"
@@ -123,3 +124,4 @@ notes:
   - Gigabyte model numbers GV-R67XTAORUS E-12GD (AORUS ELITE), GV-R67XTGAMING OC-12GD (GAMING OC), and GV-R67XTEAGLE-12GD (EAGLE) sourced from Gigabyte official product pages
   - MSI model numbers sourced from MSI official specification pages for MECH 2X 12G OC and GAMING X 12G variants
   - ASRock model numbers RX6700XT CLD 12G (Challenger D) and RX6700XT CLP 12GO (Challenger Pro OC) sourced from ASRock official product pages and Newegg listings
+  - 'PCIe generation: 4, from Wikipedia''s Radeon RX 6000 series article (https://en.wikipedia.org/wiki/Radeon_RX_6000_series), which lists "PCIe gen 4 interface" as a feature of the series. A third-party source is used because AMD''s product page for this card (https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6700-xt.html) states no PCIe generation and no other first-party source was found.'

@@ -10,6 +10,7 @@ int8TOPS: 299.3
 memoryCapacityGB: 48
 memoryBandwidthGBs: 696
 maxTDPWatts: 300
+pcieGeneration: 4
 gpuArchitecture: Ampere
 supportedHardwareOperations:
   - FP16

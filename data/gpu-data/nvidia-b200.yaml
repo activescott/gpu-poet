@@ -12,6 +12,7 @@ fp4TFLOPS: 9000
 memoryCapacityGB: 180
 memoryBandwidthGBs: 7700
 maxTDPWatts: 1000
+pcieGeneration: null
 gpuArchitecture: blackwell
 supportedHardwareOperations:
   - FP4
@@ -114,3 +115,4 @@ notes:
   - 'fp8TFLOPS of 4500 represents non-sparse (dense) FP8 performance per the Lenovo HGX B200 product guide (lp2226.pdf), which lists FP8 Tensor Core as "4.5 / 9 PFLOPS" (dense / sparse). With 2:4 structured sparsity, FP8 performance is 9000 TFLOPS. Dense value used for consistent cross-vendor comparison.'
   - 'fp4TFLOPS of 9000 represents non-sparse (dense) FP4 performance per the Lenovo HGX B200 product guide (lp2226.pdf), which lists FP4 Tensor Core as "9 / 18 PFLOPS" (dense / sparse). Dense value used for consistent cross-vendor comparison.'
   - 'supportedHardwareOperations: FP32 removed per the locked GEMM-only definition (2026-09) — the fp32TFLOPS figure stored on this file is Peak TF32 Tensor TFLOPS (a reduced-precision tensor format), not a literal FP32 Tensor Core row; TF32 alone represents the tensor-accelerated near-FP32 path. FP64 retained because datacenter Blackwell B100/B200 have a documented 37 TFLOPS FP64 Tensor Core path per the Lenovo HGX B200 product guide, per gpu-researcher.md''s canonical Blackwell table. Array now matches the canonical datacenter Blackwell baseline of FP4, FP8, FP16, BF16, TF32, INT8, FP64.'
+  - 'PCIe generation: null because this is an SXM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

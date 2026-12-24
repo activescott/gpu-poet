@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 8
 memoryBandwidthGBs: 280
 maxTDPWatts: 176
+pcieGeneration: 4
 gpuArchitecture: RDNA 2
 supportedHardwareOperations: []
 releaseDate: "2022-05-10"

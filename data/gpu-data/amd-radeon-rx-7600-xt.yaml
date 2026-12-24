@@ -10,6 +10,7 @@ int8TOPS: 45.14
 memoryCapacityGB: 16
 memoryBandwidthGBs: 288
 maxTDPWatts: 190
+pcieGeneration: 4
 gpuArchitecture: RDNA 3
 supportedHardwareOperations:
   - FP16
@@ -121,3 +122,4 @@ notes:
   - ASRock Steel Legend part number 90-GA4ZZZ-00UANF sourced from PCPartPicker and verified from search results
   - 'Phase 5 audit (2026-09-02): supportedHardwareOperations reviewed against the canonical RDNA 3 baseline in .claude/agents/gpu-researcher.md (FP16, BF16, INT8, INT4) — file already matched; no change made.'
   - 'fp8TFLOPS and fp4TFLOPS are left null as a confirmed hardware negative, not a missing-data gap: RDNA 3''s WMMA AI Accelerators support only FP16, BF16, and 8-bit/4-bit integer input formats per AMD GPUOpen (https://gpuopen.com/learn/wmma_on_rdna3/). FP8 support was added one generation later in RDNA 4, and no AMD consumer/prosumer GPU family has shipped FP4 matrix hardware to date. Per the not-found-marking rules in .claude/agents/gpu-researcher.md, this confirmed negative is NOT added to unverifiedSpecs.'
+  - 'PCIe generation: 4, from Wikipedia''s Radeon RX 7000 series article (https://en.wikipedia.org/wiki/Radeon_RX_7000_series), which lists "PCI Express 4.0 x8 or x16 interface" as a feature of the series. A third-party source is used because AMD''s product page for this card (https://www.amd.com/en/products/graphics/amd-radeon-rx-7600-xt) states no PCIe generation and no other first-party source was found.'

@@ -8,6 +8,7 @@ fp16TFLOPS: 6.2
 memoryCapacityGB: 8
 memoryBandwidthGBs: 256
 maxTDPWatts: 185
+pcieGeneration: 3
 gpuArchitecture: Graphics Core Next 4
 supportedHardwareOperations: []
 releaseDate: "2018-04-11"

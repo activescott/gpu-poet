@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 16
 memoryBandwidthGBs: 576
 maxTDPWatts: 335
+pcieGeneration: 4
 gpuArchitecture: RDNA 2
 supportedHardwareOperations: []
 releaseDate: "2022-05-10"
@@ -139,3 +140,4 @@ notes:
   - MSI Gaming X Trio model RX 6950 XT GAMING X TRIO 16G sourced from MSI official product page and verified at Newegg and Tom's Hardware
   - ASRock Phantom Gaming model RX6950XT PG 16GO sourced from ASRock Phantom Gaming official product page and verified at Newegg and PCPartPicker
   - ASRock OC Formula identifier RX6950XT OCF 16GO inferred from ASRock naming convention (OC Formula product page does not display full model number but follows standard ASRock format)
+  - 'PCIe generation: 4, from Wikipedia''s Radeon RX 6000 series article (https://en.wikipedia.org/wiki/Radeon_RX_6000_series), which lists "PCIe gen 4 interface" as a feature of the series. A third-party source is used because AMD''s product page for this card (https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6950-xt.html) states no PCIe generation and no other first-party source was found.'

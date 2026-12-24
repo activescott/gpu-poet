@@ -12,11 +12,11 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 16475
-updatedAt: 2026-12-23T12:20:17.240Z
+collectedSamples: 16532
+updatedAt: 2026-12-24T11:13:59.442Z
 results:
   - gpuNameRaw: AMD  Radeon RX 7800 XT
-    value: 164
+    value: 163
   - gpuNameRaw: AMD BC-250 (RADV GFX1013)
     value: 82
   - gpuNameRaw: AMD Radeon (TM) R9 380 Series
@@ -86,13 +86,13 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 XT (RADV NAVI22)
     value: 113
   - gpuNameRaw: AMD Radeon RX 6800
-    value: 126
+    value: 125
   - gpuNameRaw: AMD Radeon RX 6800 (RADV NAVI21)
     value: 143
   - gpuNameRaw: AMD Radeon RX 6800 XT
     value: 165
   - gpuNameRaw: AMD Radeon RX 6800 XT (RADV NAVI21)
-    value: 158
+    value: 159
   - gpuNameRaw: AMD Radeon RX 6800M
     value: 81
   - gpuNameRaw: AMD Radeon RX 6800M (RADV NAVI22)
@@ -118,7 +118,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7650 GRE
     value: 98
   - gpuNameRaw: AMD Radeon RX 7700 XT
-    value: 142
+    value: 141
   - gpuNameRaw: AMD Radeon RX 7700 XT (RADV NAVI32)
     value: 147
   - gpuNameRaw: AMD Radeon RX 7700S
@@ -167,6 +167,8 @@ results:
     value: 118
   - gpuNameRaw: AMD Radeon(TM) Graphics
     value: 6
+  - gpuNameRaw: AMD Ryzen Z1 Extreme (RADV PHOENIX)
+    value: 22
   - gpuNameRaw: Intel(R) Arc(TM) 130T GPU (16GB)
     value: 31
   - gpuNameRaw: Intel(R) Arc(TM) 140T GPU (16GB)
@@ -182,7 +184,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) B570 Graphics
     value: 87
   - gpuNameRaw: Intel(R) Arc(tm) B570 Graphics (BMG G21)
-    value: 84
+    value: 85
   - gpuNameRaw: Intel(R) Arc(TM) B580 Graphics
     value: 108
   - gpuNameRaw: Intel(R) Arc(tm) B580 Graphics (BMG G21)
@@ -222,7 +224,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1080 Ti
     value: 91
   - gpuNameRaw: NVIDIA GeForce GTX 1650
-    value: 28
+    value: 27
   - gpuNameRaw: NVIDIA GeForce GTX 1650 SUPER
     value: 34
   - gpuNameRaw: NVIDIA GeForce GTX 1650 with Max-Q Design
@@ -308,7 +310,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4080
     value: 247
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
-    value: 165
+    value: 166
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
     value: 251
   - gpuNameRaw: NVIDIA GeForce RTX 4090
@@ -340,7 +342,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5090
     value: 434
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
-    value: 426
+    value: 419
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
     value: 205
   - gpuNameRaw: NVIDIA RTX A2000

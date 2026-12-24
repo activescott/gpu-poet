@@ -12,6 +12,7 @@ fp4TFLOPS: 4600
 memoryCapacityGB: 144
 memoryBandwidthGBs: 4000
 maxTDPWatts: 600
+pcieGeneration: 5
 gpuArchitecture: CDNA 4
 supportedHardwareOperations:
   - FP16

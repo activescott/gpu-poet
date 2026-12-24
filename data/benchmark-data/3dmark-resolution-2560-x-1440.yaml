@@ -17,7 +17,7 @@ profileVersion: 1.0.x
 publicResultsSince: 2023-05-12
 latestDataAsOf: 2026-05-27
 collectedSamples: 308
-updatedAt: 2026-12-23T11:01:39.419Z
+updatedAt: 2026-12-24T09:57:52.652Z
 results:
   - gpuNameRaw: AMD Radeon Pro W7700
     value: 311

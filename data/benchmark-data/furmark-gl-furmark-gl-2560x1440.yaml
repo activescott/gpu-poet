@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 295330
-updatedAt: 2026-12-23T11:53:11.225Z
+collectedSamples: 296192
+updatedAt: 2026-12-24T10:51:17.438Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 11
@@ -109,6 +109,8 @@ results:
     value: 9
   - gpuNameRaw: AMD Radeon (TM) R7 360 Series
     value: 16
+  - gpuNameRaw: AMD Radeon (TM) R7 370 Series
+    value: 18
   - gpuNameRaw: AMD Radeon (TM) R9 200 Series
     value: 17
   - gpuNameRaw: AMD Radeon (TM) R9 370 Series
@@ -290,6 +292,8 @@ results:
     value: 135
   - gpuNameRaw: AMD Radeon RX 6800 (radeonsi navi21 ACO DRM 3.64 7.3.4-1-cachyos)
     value: 150
+  - gpuNameRaw: AMD Radeon RX 6800 (radeonsi navi21 ACO DRM 3.65 7.4.0-2-cachyos)
+    value: 149
   - gpuNameRaw: AMD Radeon RX 6800 XT
     value: 179
   - gpuNameRaw: AMD Radeon RX 6800 XT (radeonsi navi21 ACO DRM 3.64
@@ -335,7 +339,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7700
     value: 56
   - gpuNameRaw: AMD Radeon RX 7700 XT
-    value: 148
+    value: 149
   - gpuNameRaw: AMD Radeon RX 7700 XT (radeonsi navi32 ACO DRM 3.64 7.1.5-200.fc44.x86_64)
     value: 161
   - gpuNameRaw: AMD Radeon RX 7800 XT
@@ -371,7 +375,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XT (radeonsi navi31 ACO DRM 3.64 7.2.7-200.fc44.x86_64)
     value: 151
   - gpuNameRaw: AMD Radeon RX 7900 XTX
-    value: 263
+    value: 264
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 ACO DRM 3.64 6.17.0-35-generic)
     value: 263
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 ACO DRM 3.64 7.0.0-34-generic)
@@ -597,7 +601,7 @@ results:
   - gpuNameRaw: AMD Radeon RX6500 XT
     value: 52
   - gpuNameRaw: AMD Radeon VII
-    value: 102
+    value: 103
   - gpuNameRaw: AMD Radeon(TM) 780M
     value: 18
   - gpuNameRaw: AMD Radeon(TM) 8060S Graphics
@@ -922,7 +926,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti/PCIe/SSE2
     value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 980/PCIe/SSE2
-    value: 43
+    value: 42
   - gpuNameRaw: NVIDIA GeForce GTX TITAN X/PCIe/SSE2
     value: 51
   - gpuNameRaw: NVIDIA GeForce MX350/PCIe/SSE2
@@ -964,7 +968,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3050 6GB Laptop GPU/PCIe/SSE2
     value: 36
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Laptop GPU/PCIe/SSE2
-    value: 41
+    value: 42
   - gpuNameRaw: NVIDIA GeForce RTX 3050 OEM/PCIe/SSE2
     value: 51
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Ti Laptop GPU/PCIe/SSE2
@@ -988,7 +992,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2
     value: 81
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Ti Laptop GPU/PCIe/SSE2
-    value: 83
+    value: 84
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Ti/PCIe/SSE2
     value: 128
   - gpuNameRaw: NVIDIA GeForce RTX 3080/PCIe/SSE2
@@ -1068,7 +1072,7 @@ results:
   - gpuNameRaw: NVIDIA RTX 1000 Ada Generation Laptop GPU/PCIe/SSE2
     value: 50
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation Laptop GPU/PCIe/SSE2
-    value: 70
+    value: 69
   - gpuNameRaw: NVIDIA RTX 2000 Ada Generation/PCIe/SSE2
     value: 69
   - gpuNameRaw: NVIDIA RTX 3000 Ada Generation Laptop GPU/PCIe/SSE2
@@ -1136,7 +1140,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 3000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 128
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 152
+    value: 150
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell SFF Edition/PCIe/SSE2
     value: 95
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell/PCIe/SSE2

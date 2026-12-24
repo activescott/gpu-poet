@@ -12,6 +12,7 @@ fp4TFLOPS: null
 memoryCapacityGB: 16
 memoryBandwidthGBs: 320
 maxTDPWatts: 70
+pcieGeneration: 3
 gpuArchitecture: turing
 supportedHardwareOperations:
   - FP16

@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 48
 memoryBandwidthGBs: 864
 maxTDPWatts: 295
+pcieGeneration: 4
 gpuArchitecture: RDNA 3
 supportedHardwareOperations:
   - FP16
@@ -64,3 +65,4 @@ notes:
   - Competes with NVIDIA RTX 6000 Ada Generation in the professional workstation segment
   - 'Phase 5 audit (2026-09-02): supportedHardwareOperations corrected from [FP16, FP32, BF16, INT8, INT4] to the canonical RDNA 3 set [FP16, BF16, INT8, INT4] per AMD GPUOpen, "How to accelerate AI applications on RDNA 3 using WMMA" (https://gpuopen.com/learn/wmma_on_rdna3/), which documents WMMA input formats on RDNA 3 Compute Units as FP16, BF16, and 8-bit/4-bit integer (IU8/IU4) only. FP32 was removed: it is a plain shader-ALU precision, not accelerated through the AI Accelerator/WMMA matrix path, matching the canonical RDNA 3 row in .claude/agents/gpu-researcher.md.'
   - 'fp8TFLOPS and fp4TFLOPS are left null as a confirmed hardware negative, not a missing-data gap: RDNA 3''s WMMA AI Accelerators support only FP16, BF16, and 8-bit/4-bit integer input formats per AMD GPUOpen (https://gpuopen.com/learn/wmma_on_rdna3/). FP8 support was added one generation later in RDNA 4, and no AMD consumer/prosumer GPU family has shipped FP4 matrix hardware to date. Per the not-found-marking rules in .claude/agents/gpu-researcher.md, this confirmed negative is NOT added to unverifiedSpecs.'
+  - 'PCIe generation: 4, stated on AMD''s Radeon PRO W7900 page (https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7900.html): "PCIe 4.0 x16 (3.0 Backward Compatible)".'

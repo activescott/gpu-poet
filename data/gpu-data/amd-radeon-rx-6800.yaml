@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 16
 memoryBandwidthGBs: 512
 maxTDPWatts: 250
+pcieGeneration: 4
 gpuArchitecture: RDNA 2
 supportedHardwareOperations: []
 releaseDate: "2020-11-18"
@@ -106,3 +107,4 @@ notes:
   - MSRP of $579 USD verified from multiple sources including Wikipedia, Tom's Guide, and TechArena24 at launch on November 18, 2020
   - Manufacturer identifiers sourced from TechPowerUp GPU Database showing AMD reference design specifications
   - Third-party AIB partner products include cards from Sapphire, XFX, PowerColor, ASUS, MSI, and Gigabyte with verified model numbers from official manufacturer websites and retail listings
+  - 'PCIe generation: 4, from Wikipedia''s Radeon RX 6000 series article (https://en.wikipedia.org/wiki/Radeon_RX_6000_series), which lists "PCIe gen 4 interface" as a feature of the series. A third-party source is used because AMD''s product page for this card (https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6800.html) states no PCIe generation and no other first-party source was found.'

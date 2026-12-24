@@ -10,6 +10,7 @@ int8TOPS: 203
 memoryCapacityGB: 10
 memoryBandwidthGBs: 380
 maxTDPWatts: 150
+pcieGeneration: 4
 gpuArchitecture: Xe2-HPG (Battlemage)
 supportedHardwareOperations:
   - FP16

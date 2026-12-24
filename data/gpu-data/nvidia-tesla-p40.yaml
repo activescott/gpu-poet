@@ -11,6 +11,7 @@ fp4TFLOPS: null
 memoryCapacityGB: 24
 memoryBandwidthGBs: 346
 maxTDPWatts: 250
+pcieGeneration: 3
 gpuArchitecture: pascal
 supportedHardwareOperations: []
 supportedCUDAComputeCapability: 6.1
@@ -48,3 +49,4 @@ notes:
   - "Estimated MSRP of $7,358 USD. This is an OEM configurator price, not an NVIDIA MSRP, and it dates from about 9 months after the 2016-09-13 launch. The Next Platform (\"Tesla GPU Accelerator Bang For The Buck, Kepler To Volta\", 2018-03-05) says NVIDIA published no list or suggested street prices for Tesla cards, and that Dell's PowerEdge R730 configurator in June 2017 priced the Tesla P40 at $7,358 (P4 $2,402, P100 PCIe 16 GB $7,278, 12 GB $5,780). An earlier figure of $5,699 from aggregators had no traceable source and was dropped."
   - "supportedCUDAComputeCapability 6.1 is the GP102 compute capability (the P100's GP100 is 6.0)."
   - "Third-party part number Q0V80A is from the eBay product page (the listing names HP as the maker). It is the only source for that part number."
+  - 'PCIe generation: 3, stated as "System Interface PCI Express 3.0 x16" in NVIDIA''s Tesla P40 datasheet (https://images.nvidia.com/content/pdf/tesla/184427-Tesla-P40-Datasheet-NV-Final-Letter-Web.pdf).'

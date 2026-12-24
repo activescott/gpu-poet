@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 8
 memoryBandwidthGBs: 172
 maxTDPWatts: 70
+pcieGeneration: 4
 gpuArchitecture: RDNA 3
 supportedHardwareOperations:
   - FP16

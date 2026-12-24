@@ -10,6 +10,7 @@ int8TOPS: 242.5
 fp8TFLOPS: 242.5
 memoryCapacityGB: 24
 memoryBandwidthGBs: 300
+pcieGeneration: 4
 gpuArchitecture: ada
 supportedHardwareOperations:
   - FP8

@@ -11,6 +11,7 @@ fp4TFLOPS: 808.5
 memoryCapacityGB: 32
 memoryBandwidthGBs: 896
 maxTDPWatts: 200
+pcieGeneration: 5
 gpuArchitecture: blackwell
 supportedHardwareOperations:
   - FP4

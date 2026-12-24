@@ -8,6 +8,7 @@ fp16TFLOPS: 7.1
 memoryCapacityGB: 8
 memoryBandwidthGBs: 256
 maxTDPWatts: 175
+pcieGeneration: null
 gpuArchitecture: Graphics Core Next 4
 supportedHardwareOperations: []
 releaseDate: "2018-11-15"
@@ -94,3 +95,4 @@ notes:
   - "MSI RX 590 ARMOR model sourced from MSI official product pages. ARMOR 8G OC variant features 1565MHz boost clock, 20MHz higher than reference."
   - "Gigabyte RX 590 GAMING model (GV-RX590GAMING-8GD) sourced from Gigabyte official website and PCPartPicker. Available in Rev. 1.0 and Rev. 2.0 with same model number."
   - "ASRock Phantom Gaming X RX 590 model sourced from ASRock official website and Tom's Hardware review. Features 1560MHz boost clock."
+  - 'PCIe generation: not set, because AMD''s graphics specifications page (https://www.amd.com/en/products/specifications/graphics) has no PCIe or bus column and no AMD product page for this card was found stating one. Wikipedia''s Radeon 500 series article (https://en.wikipedia.org/wiki/Radeon_500_series) was also checked and its table gives no value for this card, so the generation is left unset rather than guessed.'

@@ -12,6 +12,7 @@ fp4TFLOPS: null
 memoryCapacityGB: 141
 memoryBandwidthGBs: 4800
 maxTDPWatts: 700
+pcieGeneration: null
 gpuArchitecture: hopper
 supportedHardwareOperations:
   - FP16
@@ -99,3 +100,4 @@ notes:
   - 'thirdPartyProducts: Lenovo HGX baseboard part numbers 935-24287-2740-000, 935-24287-2741-000, and 935-23087-2741-000 are confirmed from Lenovo Press product guide lp1944 (lenovopress.lenovo.com/lp1944). These are multi-GPU HGX baseboard part numbers listed as NVIDIA part numbers in the Lenovo press guide; they identify specific Lenovo ThinkSystem HGX H200 products. Individual per-GPU module part numbers are not available because the H200 SXM is only sold in HGX multi-GPU baseboard configurations. Cisco C885A M8 server (UCSC-C885A-M8) identified from Cisco documentation at cisco.com. Dell PowerEdge XE9680 is the primary Dell server platform for H200 SXM deployments; individual H200 SXM GPU module part numbers for Dell were not found in available documentation.'
   - 'manufacturerIdentifiers: No board_id or product_sku for the H200 SXM were confirmed from an official NVIDIA datasheet or authoritative source during research. The H100 SXM used PG506; PG520 has been cited in some community sources as the H200 SXM board design, but this could not be verified. The manufacturerIdentifiers section is omitted until an authoritative source confirms the correct identifiers.'
   - 'supportedHardwareOperations corrected 2026-09-02: removed FP32 (plain CUDA-core throughput is not a Tensor Core/GEMM-accelerated format on Hopper — only TF32 is the tensor-accelerated near-FP32 path) to match the canonical Hopper baseline (FP64, TF32, BF16, FP16, FP8, INT8) documented in .claude/agents/gpu-researcher.md. Verified H200-specific (not just inherited from H100) against the official nvidia.com/en-us/data-center/h200/ specification table, which lists the identical Tensor Core precision rows (FP64, FP64 Tensor Core, FP32, TF32 Tensor Core, BFLOAT16 Tensor Core, FP16 Tensor Core, FP8 Tensor Core, INT8 Tensor Core) for both H200 SXM and H200 NVL — confirming the canonical set applies uniformly and is not merely inherited from H100 without verification. No FP4 or INT4 Tensor Core row exists in that table.'
+  - 'PCIe generation: null because this is an SXM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

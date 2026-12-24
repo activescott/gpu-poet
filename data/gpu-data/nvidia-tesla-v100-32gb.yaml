@@ -12,6 +12,7 @@ fp4TFLOPS: null
 memoryCapacityGB: 32
 memoryBandwidthGBs: 900
 maxTDPWatts: 250
+pcieGeneration: 3
 gpuArchitecture: volta
 supportedHardwareOperations:
   - FP16

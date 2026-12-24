@@ -10,6 +10,7 @@ int8TOPS: null
 memoryCapacityGB: 12
 memoryBandwidthGBs: 432
 maxTDPWatts: 230
+pcieGeneration: 4
 gpuArchitecture: RDNA 2
 supportedHardwareOperations: []
 releaseDate: "2023-10-17"
@@ -79,3 +80,4 @@ notes:
   - PowerColor Red Devil and Fighter models verified from VideoCardz.net
   - XFX and ASRock do not appear to have released RX 6750 GRE models; these manufacturers focused on the RX 6750 XT variant instead
   - MSI did not release RX 6750 GRE models to the market
+  - 'PCIe generation: 4, from Wikipedia''s Radeon RX 6000 series article (https://en.wikipedia.org/wiki/Radeon_RX_6000_series), which lists "PCIe gen 4 interface" as a feature of the series. A third-party source is used because AMD''s product page for this card (https://www.amd.com/en/products/graphics/amd-radeon-rx-6750-gre-12gb) states no PCIe generation and no other first-party source was found.'

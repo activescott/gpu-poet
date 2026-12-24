@@ -12,6 +12,7 @@ fp4TFLOPS: null
 memoryCapacityGB: 80
 memoryBandwidthGBs: 2039
 maxTDPWatts: 350
+pcieGeneration: 5
 gpuArchitecture: hopper
 supportedHardwareOperations:
   - FP16

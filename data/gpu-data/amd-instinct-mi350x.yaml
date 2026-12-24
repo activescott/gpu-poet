@@ -12,6 +12,7 @@ fp4TFLOPS: 9200
 memoryCapacityGB: 288
 memoryBandwidthGBs: 8000
 maxTDPWatts: 1000
+pcieGeneration: null
 gpuArchitecture: CDNA 4
 supportedHardwareOperations:
   - FP16
@@ -93,3 +94,4 @@ notes:
   - 'Third-party products: Supermicro AS-8126GS-TNMR (8U dual-processor system with 8x AMD Instinct MI325X/MI350X GPUs) confirmed from Supermicro official product page (supermicro.com) and StorageReview H14 review (storagereview.com). The AMD Instinct MI350X is also supported by Dell (PowerEdge XE-class servers), HPE (ProLiant AI servers), Lenovo (ThinkSystem), and Cisco compute platforms per AMD official MI350 Series page, but no standalone GPU OAM module part numbers were found for those vendors - they sell complete server systems.'
   - 'Manufacturer OPN identifiers were not found in publicly available reseller listings or documentation at time of research. The AMD MI300X OPN was 100-300000045H and MI325X was 100-300000108H; MI350X likely follows the same 100-3XXXXXXH format but the specific number was not confirmed from authoritative sources.'
   - 'Phase 5 audit (2026-09-02): supportedHardwareOperations re-verified against canonical CDNA 4 baseline (FP64, FP32, FP16, BF16, FP8, INT8, FP4) per the gpu-researcher.md agent doc — already correct, no changes made to this array. See the CORRECTION note above regarding the FP4 MI350X/MI355X split.'
+  - 'PCIe generation: null because this is an OAM module, which has no PCIe card interface. Host links on the baseboard are not a card-level PCIe generation, so it is left out of PCIe-generation filters.'

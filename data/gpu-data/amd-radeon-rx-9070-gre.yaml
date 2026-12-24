@@ -11,6 +11,7 @@ fp8TFLOPS: 274
 memoryCapacityGB: 12
 memoryBandwidthGBs: 432
 maxTDPWatts: 220
+pcieGeneration: 5
 gpuArchitecture: RDNA 4
 supportedHardwareOperations:
   - FP16
