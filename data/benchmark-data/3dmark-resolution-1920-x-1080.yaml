@@ -17,7 +17,7 @@ profileVersion: 1.0.x
 publicResultsSince: 2023-05-12
 latestDataAsOf: 2026-12-02
 collectedSamples: 644
-updatedAt: 2026-12-24T09:50:49.993Z
+updatedAt: 2026-12-25T10:22:18.927Z
 results:
   - gpuNameRaw: AMD Phoenix1
     value: 88
