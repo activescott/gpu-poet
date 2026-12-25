@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=./news-article.schema.json
+id: gpu1225dec2026fbk
+slug: feedback-release-notes
+title: "Release Notes: PCIe Filter, Three-Way Compare, and Feedback Fixes"
+content: |
+  Several of these changes started as requests on the [feedback form](/contact). Here is what has shipped.
+
+  ## PCIe Version Filter
+
+  Ranking, price-compare, and shop pages now have a PCIe filter with 3.0, 4.0, 5.0, and 6.0 options. Cards with no recorded generation are listed under Unknown rather than hidden. The selection is in the URL, so a filtered view can be shared. Try it on the [FP32 TFLOPS price-compare page](/gpu/price-compare/ai/fp32-flops).
+
+  ## Accessory and Box Listings No Longer Ranked
+
+  Listings for box-only, fan-only, and cooler-block-only items were getting ranked as GPUs and could top a $/performance list. They are now dropped, and so are listings priced far below a card's typical market price.
+
+  ## Three-Way Compare
+
+  The [compare page](/gpu/compare) takes three GPUs now, shown side by side with their specs and current prices in adjacent columns.
+
+  ## Card Data
+
+  - **Tesla P40 added.** The 24GB Pascal card is in the database. Its $7,358 MSRP is an estimate from a 2017 OEM configurator, since NVIDIA published no list price for Tesla cards. See the [card page](/gpu/learn/card/nvidia-tesla-p40).
+  - **H100 PCIe launch year and MSRP corrected.** The launch year is now 2022. The MSRP is now an estimated $32,955, the pre-tax price of the first pre-order reported in Japan in April 2022, replacing a $99,696 Cisco list price that was not a launch price. The $24,000 figure from feedback had no launch-time source, so it is not used. Resellers have since listed it between $24,000 and $45,000. See the [card page](/gpu/learn/card/nvidia-h100-pcie).
+  - **AMD Instinct MI350P added.** This is the PCIe CDNA 4 datacenter card with 144GB of HBM3E and a 600W TBP. AMD publishes no MSRP for it, so none is recorded. See the [card page](/gpu/learn/card/amd-instinct-mi350p).
+
+  Send more requests or corrections on the [contact page](/contact).
+status: PUBLISHED
+tags:
+  - update
+  - feature
+  - filtering
+  - compare
+  - database
+authorFullName: "Scott Willeke"
+createdAt: "2026-12-25T12:00:00Z"
+updatedAt: "2026-12-25T12:00:00Z"
+publishedAt: "2026-12-25T12:00:00Z"
