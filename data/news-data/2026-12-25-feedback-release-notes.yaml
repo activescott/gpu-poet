@@ -15,7 +15,7 @@ content: |
 
   ## Three-Way Compare
 
-  The [compare page](/gpu/compare) takes three GPUs now, shown side by side with their specs and current prices in adjacent columns.
+  Pick two GPUs on the [compare page](/gpu/compare), then add a third from the result. The comparison shows the GPUs side by side with their specs and current prices in adjacent columns.
 
   ## Card Data
 
@@ -33,5 +33,5 @@ tags:
   - database
 authorFullName: "Scott Willeke"
 createdAt: "2026-12-25T12:00:00Z"
-updatedAt: "2026-12-25T12:00:00Z"
+updatedAt: "2026-12-25T01:58:52Z"
 publishedAt: "2026-12-25T12:00:00Z"
