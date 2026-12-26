@@ -11,6 +11,11 @@
       "description": "sass v2 breaks Bootstrap 5.3.9: its red() calls fail in the docker build, so a sass 2 bump cannot pass without a Bootstrap 6 migration (gpu-poet#205). Remove this rule once Bootstrap supports sass 2.",
       "matchPackageNames": ["sass"],
       "allowedVersions": "<2"
+    },
+    {
+      "description": "Prisma is held at 7. Prisma 8 is a new ORM with no `prisma generate` and no `prisma migrate deploy`, so moving to it is a data-layer rewrite, not a bump. Remove this rule once there is a plan for that rewrite. See activescott/gpu-poet#214.",
+      "matchPackageNames": ["prisma", "@prisma/**"],
+      "allowedVersions": "<8"
     }
   ]
 }
