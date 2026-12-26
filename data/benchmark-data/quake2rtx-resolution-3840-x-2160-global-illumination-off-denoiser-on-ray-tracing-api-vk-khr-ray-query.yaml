@@ -19,7 +19,7 @@ profileVersion: 1.6.x
 publicResultsSince: 2022-01-21
 latestDataAsOf: 2025-03-25
 collectedSamples: 333
-updatedAt: 2026-12-25T10:37:27.963Z
+updatedAt: 2026-12-26T09:19:25.596Z
 results:
   - gpuNameRaw: AMD Radeon RX 6700 XT
     value: 23
