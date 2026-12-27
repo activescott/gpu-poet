@@ -19,7 +19,7 @@ profileVersion: 1.6.x
 publicResultsSince: 2022-01-21
 latestDataAsOf: 2025-03-26
 collectedSamples: 158
-updatedAt: 2026-12-26T09:23:38.372Z
+updatedAt: 2026-12-27T08:45:18.707Z
 results:
   - gpuNameRaw: AMD Radeon RX 6500 XT
     value: 19

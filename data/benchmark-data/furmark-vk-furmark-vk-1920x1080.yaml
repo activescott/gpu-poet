@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 34667
-updatedAt: 2026-12-26T10:33:53.302Z
+collectedSamples: 34823
+updatedAt: 2026-12-27T09:58:58.932Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -50,7 +50,7 @@ results:
   - gpuNameRaw: AMD Radeon 760M Graphics
     value: 20
   - gpuNameRaw: AMD Radeon 780M Graphics
-    value: 28
+    value: 27
   - gpuNameRaw: AMD Radeon 780M Graphics (RADV PHOENIX)
     value: 27
   - gpuNameRaw: AMD Radeon AI PRO R9700
@@ -170,7 +170,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600M
     value: 91
   - gpuNameRaw: AMD Radeon RX 6600M (RADV NAVI23)
-    value: 96
+    value: 90
   - gpuNameRaw: AMD Radeon RX 6650 XT
     value: 131
   - gpuNameRaw: AMD Radeon RX 6650 XT (RADV NAVI23)
@@ -194,7 +194,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6750 GRE 12GB
     value: 150
   - gpuNameRaw: AMD Radeon RX 6750 XT
-    value: 160
+    value: 161
   - gpuNameRaw: AMD Radeon RX 6750 XT (RADV NAVI22)
     value: 171
   - gpuNameRaw: AMD Radeon RX 6800
@@ -272,7 +272,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
     value: 286
   - gpuNameRaw: AMD Radeon RX 9070 GRE
-    value: 246
+    value: 247
   - gpuNameRaw: AMD Radeon RX 9070 GRE (RADV GFX1201)
     value: 260
   - gpuNameRaw: AMD Radeon RX 9070 XT
@@ -470,7 +470,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce 940MX
     value: 11
   - gpuNameRaw: NVIDIA GeForce GT 1030
-    value: 15
+    value: 14
   - gpuNameRaw: NVIDIA GeForce GT 730
     value: 5
   - gpuNameRaw: NVIDIA GeForce GTX 1050
@@ -532,7 +532,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 750 Ti
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 760
-    value: 27
+    value: 26
   - gpuNameRaw: NVIDIA GeForce GTX 770
     value: 37
   - gpuNameRaw: NVIDIA GeForce GTX 860M
@@ -546,7 +546,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 960M
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 970
-    value: 52
+    value: 51
   - gpuNameRaw: NVIDIA GeForce GTX 980
     value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti
@@ -556,7 +556,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce MX130
     value: 9
   - gpuNameRaw: NVIDIA GeForce MX250
-    value: 12
+    value: 13
   - gpuNameRaw: NVIDIA GeForce MX330
     value: 14
   - gpuNameRaw: NVIDIA GeForce MX450
@@ -632,7 +632,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060
     value: 115
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Laptop GPU
-    value: 138
+    value: 137
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Ti
     value: 177
   - gpuNameRaw: NVIDIA GeForce RTX 4070
