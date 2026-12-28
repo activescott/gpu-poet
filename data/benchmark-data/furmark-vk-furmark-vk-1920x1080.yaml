@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 34823
-updatedAt: 2026-12-27T09:58:58.932Z
+collectedSamples: 35003
+updatedAt: 2026-12-28T12:45:42.498Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -158,7 +158,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6550M
     value: 67
   - gpuNameRaw: AMD Radeon RX 6600
-    value: 99
+    value: 98
   - gpuNameRaw: AMD Radeon RX 6600 (RADV NAVI23)
     value: 98
   - gpuNameRaw: AMD Radeon RX 6600 LE
@@ -168,13 +168,13 @@ results:
   - gpuNameRaw: AMD Radeon RX 6600 XT (RADV NAVI23)
     value: 135
   - gpuNameRaw: AMD Radeon RX 6600M
-    value: 91
+    value: 93
   - gpuNameRaw: AMD Radeon RX 6600M (RADV NAVI23)
     value: 90
   - gpuNameRaw: AMD Radeon RX 6650 XT
     value: 131
   - gpuNameRaw: AMD Radeon RX 6650 XT (RADV NAVI23)
-    value: 134
+    value: 135
   - gpuNameRaw: AMD Radeon RX 6650M (RADV NAVI23)
     value: 24
   - gpuNameRaw: AMD Radeon RX 6700
@@ -236,7 +236,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7650 GRE
     value: 141
   - gpuNameRaw: AMD Radeon RX 7700 XT
-    value: 191
+    value: 190
   - gpuNameRaw: AMD Radeon RX 7700 XT (RADV NAVI32)
     value: 197
   - gpuNameRaw: AMD Radeon RX 7700S
@@ -244,13 +244,13 @@ results:
   - gpuNameRaw: AMD Radeon RX 7800 XT
     value: 208
   - gpuNameRaw: AMD Radeon RX 7800 XT (RADV NAVI32)
-    value: 229
+    value: 226
   - gpuNameRaw: AMD Radeon RX 7900 GRE
     value: 261
   - gpuNameRaw: AMD Radeon RX 7900 GRE (RADV NAVI31)
     value: 295
   - gpuNameRaw: AMD Radeon RX 7900 XT
-    value: 285
+    value: 284
   - gpuNameRaw: AMD Radeon RX 7900 XT (RADV NAVI31)
     value: 328
   - gpuNameRaw: AMD Radeon RX 7900 XTX
@@ -272,7 +272,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
     value: 286
   - gpuNameRaw: AMD Radeon RX 9070 GRE
-    value: 247
+    value: 246
   - gpuNameRaw: AMD Radeon RX 9070 GRE (RADV GFX1201)
     value: 260
   - gpuNameRaw: AMD Radeon RX 9070 XT
@@ -380,7 +380,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
     value: 158
   - gpuNameRaw: Intel(R) Arc(tm) A750 Graphics (DG2)
-    value: 133
+    value: 134
   - gpuNameRaw: Intel(R) Arc(TM) A770 Graphics
     value: 186
   - gpuNameRaw: Intel(R) Arc(tm) A770 Graphics (DG2)
@@ -408,7 +408,7 @@ results:
   - gpuNameRaw: Intel(R) Graphics
     value: 22
   - gpuNameRaw: Intel(R) Graphics (ADL GT2)
-    value: 13
+    value: 11
   - gpuNameRaw: Intel(R) Graphics (ADL-N)
     value: 3
   - gpuNameRaw: Intel(R) HD Graphics 520
@@ -546,7 +546,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 960M
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 970
-    value: 51
+    value: 52
   - gpuNameRaw: NVIDIA GeForce GTX 980
     value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti
@@ -558,7 +558,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce MX250
     value: 13
   - gpuNameRaw: NVIDIA GeForce MX330
-    value: 14
+    value: 15
   - gpuNameRaw: NVIDIA GeForce MX450
     value: 26
   - gpuNameRaw: NVIDIA GeForce MX550
@@ -574,7 +574,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2070
     value: 110
   - gpuNameRaw: NVIDIA GeForce RTX 2070 Super
-    value: 63
+    value: 91
   - gpuNameRaw: NVIDIA GeForce RTX 2070 SUPER
     value: 144
   - gpuNameRaw: NVIDIA GeForce RTX 2070 with Max-Q Design
@@ -732,7 +732,7 @@ results:
   - gpuNameRaw: NVIDIA T1000 8GB
     value: 36
   - gpuNameRaw: NVIDIA T1200 Laptop GPU
-    value: 38
+    value: 39
   - gpuNameRaw: NVIDIA T600 Laptop GPU
     value: 28
   - gpuNameRaw: NVIDIA TITAN RTX
