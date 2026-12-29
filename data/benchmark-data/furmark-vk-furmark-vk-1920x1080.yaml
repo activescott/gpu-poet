@@ -12,13 +12,13 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 35003
-updatedAt: 2026-12-28T12:45:42.498Z
+collectedSamples: 35175
+updatedAt: 2026-12-29T12:06:38.404Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
   - gpuNameRaw: AMD  Radeon RX 7800 XT
-    value: 220
+    value: 219
   - gpuNameRaw: AMD BC-160
     value: 81
   - gpuNameRaw: AMD BC-250 (RADV GFX1013)
@@ -50,9 +50,9 @@ results:
   - gpuNameRaw: AMD Radeon 760M Graphics
     value: 20
   - gpuNameRaw: AMD Radeon 780M Graphics
-    value: 27
+    value: 28
   - gpuNameRaw: AMD Radeon 780M Graphics (RADV PHOENIX)
-    value: 27
+    value: 26
   - gpuNameRaw: AMD Radeon AI PRO R9700
     value: 320
   - gpuNameRaw: AMD Radeon Graphics
@@ -108,7 +108,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 470 Graphics (RADV POLARIS10)
     value: 44
   - gpuNameRaw: AMD Radeon RX 480 Graphics (RADV POLARIS10)
-    value: 57
+    value: 53
   - gpuNameRaw: AMD Radeon RX 550 / 550 Series (RADV POLARIS12)
     value: 15
   - gpuNameRaw: AMD Radeon RX 5500 XT (RADV NAVI14)
@@ -508,7 +508,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1650 SUPER
     value: 50
   - gpuNameRaw: NVIDIA GeForce GTX 1650 Ti
-    value: 42
+    value: 41
   - gpuNameRaw: NVIDIA GeForce GTX 1650 with Max-Q Design
     value: 31
   - gpuNameRaw: NVIDIA GeForce GTX 1660
@@ -542,7 +542,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 950M
     value: 12
   - gpuNameRaw: NVIDIA GeForce GTX 960
-    value: 34
+    value: 33
   - gpuNameRaw: NVIDIA GeForce GTX 960M
     value: 19
   - gpuNameRaw: NVIDIA GeForce GTX 970
@@ -564,7 +564,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce MX550
     value: 24
   - gpuNameRaw: NVIDIA GeForce RTX 2050
-    value: 42
+    value: 43
   - gpuNameRaw: NVIDIA GeForce RTX 2060
     value: 101
   - gpuNameRaw: NVIDIA GeForce RTX 2060 SUPER
@@ -586,7 +586,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Super with Max-Q Design
     value: 87
   - gpuNameRaw: NVIDIA GeForce RTX 2080 Ti
-    value: 168
+    value: 169
   - gpuNameRaw: NVIDIA GeForce RTX 2080 with Max-Q Design
     value: 68
   - gpuNameRaw: NVIDIA GeForce RTX 3050
@@ -632,7 +632,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060
     value: 115
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Laptop GPU
-    value: 137
+    value: 138
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Ti
     value: 177
   - gpuNameRaw: NVIDIA GeForce RTX 4070
@@ -640,7 +640,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU
     value: 156
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER
-    value: 237
+    value: 236
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti
     value: 289
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
@@ -658,7 +658,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5050
     value: 130
   - gpuNameRaw: NVIDIA GeForce RTX 5050 Laptop GPU
-    value: 127
+    value: 126
   - gpuNameRaw: NVIDIA GeForce RTX 5060
     value: 155
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU

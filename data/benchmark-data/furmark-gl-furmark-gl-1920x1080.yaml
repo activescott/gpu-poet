@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 666432
-updatedAt: 2026-12-28T12:20:31.799Z
+collectedSamples: 668760
+updatedAt: 2026-12-29T11:38:07.952Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -209,7 +209,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.9-1-cachyos)
     value: 79
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.9-ogc1.1.fc45.x86_64)
-    value: 124
+    value: 128
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.46-valve1-1-neptune-618-g2e13b4367b17)
     value: 130
@@ -924,7 +924,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6700M
     value: 113
   - gpuNameRaw: AMD Radeon RX 6700S
-    value: 105
+    value: 104
   - gpuNameRaw: AMD Radeon RX 6750 GRE 10GB
     value: 144
   - gpuNameRaw: AMD Radeon RX 6750 GRE 12GB
@@ -1053,7 +1053,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 ACO DRM 3.64 6.19.10-arch1-1)
     value: 391
   - gpuNameRaw: AMD Radeon RX 9050
-    value: 110
+    value: 109
   - gpuNameRaw: AMD Radeon RX 9060
     value: 168
   - gpuNameRaw: AMD Radeon RX 9060 XT
@@ -1080,6 +1080,8 @@ results:
     value: 186
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.0.0-44-generic)
     value: 179
+  - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.0.0-56-generic)
+    value: 173
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.0.1-1-cachyos)
     value: 182
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64
@@ -1349,7 +1351,7 @@ results:
   - gpuNameRaw: AMD RadeonT RX 640
     value: 9
   - gpuNameRaw: AMD RadeonT RX 6850M XT
-    value: 148
+    value: 146
   - gpuNameRaw: AMD RV730 (DRM 2.51.0 / 6.17.0-29-generic)
     value: 2
   - gpuNameRaw: AMD Ryzen Z1 Extreme (radeonsi phoenix ACO DRM 3.64
@@ -1461,7 +1463,7 @@ results:
   - gpuNameRaw: GeForce GT 635/PCIe/SSE2
     value: 5
   - gpuNameRaw: GeForce GT 635M/PCIe/SSE2
-    value: 4
+    value: 5
   - gpuNameRaw: GeForce GT 640/PCIe/SSE2
     value: 8
   - gpuNameRaw: GeForce GT 640M/PCIe/SSE2
@@ -1507,7 +1509,7 @@ results:
   - gpuNameRaw: GeForce GTX 1060 6GB/PCIe/SSE2
     value: 60
   - gpuNameRaw: GeForce GTX 1060 with Max-Q Design/PCIe/SSE2
-    value: 44
+    value: 43
   - gpuNameRaw: GeForce GTX 1060/PCIe/SSE2
     value: 48
   - gpuNameRaw: GeForce GTX 1070 Ti/PCIe/SSE2
@@ -1691,7 +1693,7 @@ results:
   - gpuNameRaw: GeForce RTX 2080 SUPER/PCIe/SSE2
     value: 161
   - gpuNameRaw: GeForce RTX 2080 Ti/PCIe/SSE2
-    value: 166
+    value: 168
   - gpuNameRaw: GeForce RTX 2080 with Max-Q Design/PCIe/SSE2
     value: 79
   - gpuNameRaw: GeForce RTX 2080/PCIe/SSE2
@@ -1849,7 +1851,7 @@ results:
   - gpuNameRaw: Intel(R) UHD Graphics 630
     value: 5
   - gpuNameRaw: Intel(R) UHD Graphics 710
-    value: 5
+    value: 6
   - gpuNameRaw: Intel(R) UHD Graphics 730
     value: 9
   - gpuNameRaw: Intel(R) UHD Graphics 750
@@ -2015,7 +2017,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 1050 Ti/PCIe/SSE2
     value: 34
   - gpuNameRaw: NVIDIA GeForce GTX 1050 with Max-Q Design/PCIe/SSE2
-    value: 20
+    value: 21
   - gpuNameRaw: NVIDIA GeForce GTX 1050/PCIe/SSE2
     value: 29
   - gpuNameRaw: NVIDIA GeForce GTX 1060 3GB/PCIe/SSE2
@@ -2211,7 +2213,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2
     value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Ti Laptop GPU/PCIe/SSE2
-    value: 113
+    value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 3080 Ti/PCIe/SSE2
     value: 160
   - gpuNameRaw: NVIDIA GeForce RTX 3080/PCIe/SSE2
@@ -2499,7 +2501,7 @@ results:
   - gpuNameRaw: Quadro M5000M/PCIe/SSE2
     value: 36
   - gpuNameRaw: Quadro M520/PCIe/SSE2
-    value: 10
+    value: 11
   - gpuNameRaw: Quadro M6000 24GB/PCIe/SSE2
     value: 77
   - gpuNameRaw: Quadro M6000/PCIe/SSE2
@@ -2599,7 +2601,7 @@ results:
   - gpuNameRaw: Radeon (TM) RX 570 Graphics
     value: 60
   - gpuNameRaw: Radeon 5
-    value: 16
+    value: 17
   - gpuNameRaw: Radeon 500 Series
     value: 11
   - gpuNameRaw: Radeon 520
