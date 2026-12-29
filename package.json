@@ -30,7 +30,7 @@
       "postcss": "^8.5.23"
     },
     "@prisma/config": {
-      "deepmerge-ts": "^8.0.0"
+      "deepmerge-ts": "^9.0.0"
     }
   }
 }
