@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 35175
-updatedAt: 2026-12-29T12:06:38.404Z
+collectedSamples: 35319
+updatedAt: 2026-12-30T11:17:34.895Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -22,7 +22,7 @@ results:
   - gpuNameRaw: AMD BC-160
     value: 81
   - gpuNameRaw: AMD BC-250 (RADV GFX1013)
-    value: 122
+    value: 123
   - gpuNameRaw: AMD BC-250 Graphics
     value: 47
   - gpuNameRaw: AMD Custom GPU 0405 (RADV VANGOGH)
@@ -246,11 +246,11 @@ results:
   - gpuNameRaw: AMD Radeon RX 7800 XT (RADV NAVI32)
     value: 226
   - gpuNameRaw: AMD Radeon RX 7900 GRE
-    value: 261
+    value: 263
   - gpuNameRaw: AMD Radeon RX 7900 GRE (RADV NAVI31)
     value: 295
   - gpuNameRaw: AMD Radeon RX 7900 XT
-    value: 284
+    value: 283
   - gpuNameRaw: AMD Radeon RX 7900 XT (RADV NAVI31)
     value: 328
   - gpuNameRaw: AMD Radeon RX 7900 XTX
@@ -307,6 +307,8 @@ results:
     value: 28
   - gpuNameRaw: AMD Radeon(TM) Graphics
     value: 12
+  - gpuNameRaw: AMD Radeon(TM) R9 370 series
+    value: 22
   - gpuNameRaw: AMD Radeon(TM) RX 560 Series
     value: 24
   - gpuNameRaw: AMD Radeon(TM) RX 6400
@@ -551,6 +553,8 @@ results:
     value: 62
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti
     value: 75
+  - gpuNameRaw: NVIDIA GeForce GTX 980M
+    value: 36
   - gpuNameRaw: NVIDIA GeForce GTX TITAN X
     value: 70
   - gpuNameRaw: NVIDIA GeForce MX130
@@ -559,12 +563,14 @@ results:
     value: 13
   - gpuNameRaw: NVIDIA GeForce MX330
     value: 15
+  - gpuNameRaw: NVIDIA GeForce MX350
+    value: 14
   - gpuNameRaw: NVIDIA GeForce MX450
     value: 26
   - gpuNameRaw: NVIDIA GeForce MX550
     value: 24
   - gpuNameRaw: NVIDIA GeForce RTX 2050
-    value: 43
+    value: 42
   - gpuNameRaw: NVIDIA GeForce RTX 2060
     value: 101
   - gpuNameRaw: NVIDIA GeForce RTX 2060 SUPER
@@ -628,7 +634,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3090 Ti
     value: 262
   - gpuNameRaw: NVIDIA GeForce RTX 4050 Laptop GPU
-    value: 113
+    value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 4060
     value: 115
   - gpuNameRaw: NVIDIA GeForce RTX 4060 Laptop GPU
@@ -646,7 +652,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER
     value: 286
   - gpuNameRaw: NVIDIA GeForce RTX 4080
-    value: 365
+    value: 364
   - gpuNameRaw: NVIDIA GeForce RTX 4080 Laptop GPU
     value: 224
   - gpuNameRaw: NVIDIA GeForce RTX 4080 SUPER
@@ -666,7 +672,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti
     value: 197
   - gpuNameRaw: NVIDIA GeForce RTX 5070
-    value: 292
+    value: 291
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Laptop GPU
     value: 157
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Ti
@@ -682,7 +688,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
     value: 554
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
-    value: 328
+    value: 327
   - gpuNameRaw: NVIDIA P104-100
     value: 88
   - gpuNameRaw: NVIDIA P106-090
@@ -798,7 +804,7 @@ results:
   - gpuNameRaw: Radeon RX 560 XT
     value: 55
   - gpuNameRaw: Radeon RX 560/570 Series
-    value: 57
+    value: 58
   - gpuNameRaw: Radeon RX 560X
     value: 25
   - gpuNameRaw: Radeon RX 560X Series
