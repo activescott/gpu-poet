@@ -15,9 +15,9 @@ descriptionDollarsPer: Dollars per FPS in 3DMark Wild Life Extreme. Lower values
 category: gaming
 profileVersion: 1.0.x
 publicResultsSince: 2023-05-12
-latestDataAsOf: 2026-11-26
-collectedSamples: 538
-updatedAt: 2026-12-31T09:56:03.381Z
+latestDataAsOf: 2026-12-26
+collectedSamples: 566
+updatedAt: 2027-01-01T11:28:25.270Z
 results:
   - gpuNameRaw: AMD Radeon 8060S
     value: 118
@@ -68,13 +68,11 @@ results:
   - gpuNameRaw: ASUS NVIDIA GeForce RTX 4070 Ti SUPER
     value: 277
   - gpuNameRaw: ASUS NVIDIA GeForce RTX 4080
-    value: 321
+    value: 312
   - gpuNameRaw: ASUS NVIDIA GeForce RTX 4080 SUPER
     value: 327
   - gpuNameRaw: ASUS NVIDIA GeForce RTX 4090
     value: 453
-  - gpuNameRaw: ASUS NVIDIA GeForce RTX 5080
-    value: 356
   - gpuNameRaw: ASUS NVIDIA GeForce RTX 5090
     value: 554
   - gpuNameRaw: eVGA NVIDIA GeForce RTX 3060
@@ -84,17 +82,17 @@ results:
   - gpuNameRaw: Gigabyte AMD Radeon RX 6600
     value: 78
   - gpuNameRaw: Gigabyte AMD Radeon RX 9060 XT
-    value: 138
+    value: 141
   - gpuNameRaw: Gigabyte AMD Radeon RX 9070
-    value: 250
+    value: 252
   - gpuNameRaw: Intel Arc B570 BMG G21
-    value: 111
+    value: 118
   - gpuNameRaw: Intel Arc B580 BMG G21
-    value: 134
+    value: 142
   - gpuNameRaw: Intel BMG G21
     value: 121
   - gpuNameRaw: Intel BMG G31
-    value: 174
+    value: 186
   - gpuNameRaw: MSI NVIDIA GeForce RTX 4060
     value: 112
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Ti
@@ -120,7 +118,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5070
     value: 234
   - gpuNameRaw: NVIDIA GeForce RTX 5090
-    value: 527
+    value: 535
   - gpuNameRaw: NVIDIA RTX 4000 Ada Generation
     value: 144
   - gpuNameRaw: NVIDIA RTX 6000 Ada Generation

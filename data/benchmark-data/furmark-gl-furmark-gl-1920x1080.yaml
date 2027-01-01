@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 673576
-updatedAt: 2026-12-31T11:01:22.019Z
+collectedSamples: 675774
+updatedAt: 2027-01-01T12:39:40.399Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -209,7 +209,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.9-1-cachyos)
     value: 79
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.9-ogc1.1.fc45.x86_64)
-    value: 128
+    value: 119
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.46-valve1-1-neptune-618-g2e13b4367b17)
     value: 130
@@ -345,7 +345,7 @@ results:
   - gpuNameRaw: AMD Radeon (TM) R9 360
     value: 15
   - gpuNameRaw: AMD Radeon (TM) R9 370 Series
-    value: 30
+    value: 29
   - gpuNameRaw: AMD Radeon (TM) R9 380 Series
     value: 47
   - gpuNameRaw: AMD Radeon (TM) R9 390 Series
@@ -954,7 +954,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6800M
     value: 122
   - gpuNameRaw: AMD Radeon RX 6800S
-    value: 110
+    value: 111
   - gpuNameRaw: AMD Radeon RX 6850M XT
     value: 136
   - gpuNameRaw: AMD Radeon RX 6900 XT
@@ -963,7 +963,7 @@ results:
       7.2.4-ogc3.1.fc44.x86_64)
     value: 294
   - gpuNameRaw: AMD Radeon RX 6950 XT
-    value: 292
+    value: 293
   - gpuNameRaw: AMD Radeon RX 6950 XT (radeonsi navi21 ACO DRM 3.64
       7.0.9-ogc3.2.fc44.x86_64)
     value: 293
@@ -1055,7 +1055,7 @@ results:
       7.2.9-ogc3.1.fc44.x86_64)
     value: 365
   - gpuNameRaw: AMD Radeon RX 7900 XTX
-    value: 360
+    value: 361
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 ACO DRM 3.64 6.19.10-arch1-1)
     value: 391
   - gpuNameRaw: AMD Radeon RX 9050
@@ -1535,7 +1535,7 @@ results:
   - gpuNameRaw: GeForce GTX 1650 SUPER/PCIe/SSE2
     value: 53
   - gpuNameRaw: GeForce GTX 1650 Ti with Max-Q Design/PCIe/SSE2
-    value: 34
+    value: 35
   - gpuNameRaw: GeForce GTX 1650 Ti/PCIe/SSE2
     value: 42
   - gpuNameRaw: GeForce GTX 1650 with Max-Q Design/PCIe/SSE2
@@ -1580,6 +1580,8 @@ results:
     value: 27
   - gpuNameRaw: GeForce GTX 580M/PCIe/SSE2
     value: 13
+  - gpuNameRaw: GeForce GTX 645/PCIe/SSE2
+    value: 12
   - gpuNameRaw: GeForce GTX 650 Ti BOOST/PCIe/SSE2
     value: 20
   - gpuNameRaw: GeForce GTX 650 Ti/PCIe/SSE2
@@ -1983,7 +1985,7 @@ results:
   - gpuNameRaw: NVIDIA CMP 50HX/PCIe/SSE2
     value: 27
   - gpuNameRaw: NVIDIA CMP 70HX/PCIe/SSE2
-    value: 85
+    value: 92
   - gpuNameRaw: NVIDIA CMP 90HX/PCIe/SSE2
     value: 62
   - gpuNameRaw: NVIDIA GeForce 840M/PCIe/SSE2
@@ -2205,7 +2207,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Laptop GPU/PCIe/SSE2
     value: 85
   - gpuNameRaw: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2
-    value: 127
+    value: 128
   - gpuNameRaw: NVIDIA GeForce RTX 3060/PCI/SSE2
     value: 133
   - gpuNameRaw: NVIDIA GeForce RTX 3060/PCIe/SSE2
@@ -2213,7 +2215,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Laptop GPU/PCIe/SSE2
     value: 105
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti Laptop GPU/PCIe/SSE2
-    value: 110
+    value: 111
   - gpuNameRaw: NVIDIA GeForce RTX 3070 Ti/PCIe/SSE2
     value: 168
   - gpuNameRaw: NVIDIA GeForce RTX 3070/PCIe/SSE2
@@ -2347,7 +2349,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A2000/PCIe/SSE2
     value: 58
   - gpuNameRaw: NVIDIA RTX A3000 12GB Laptop GPU/PCIe/SSE2
-    value: 91
+    value: 90
   - gpuNameRaw: NVIDIA RTX A3000 Laptop GPU/PCIe/SSE2
     value: 74
   - gpuNameRaw: NVIDIA RTX A400/PCIe/SSE2
@@ -2649,7 +2651,7 @@ results:
   - gpuNameRaw: Radeon Pro 580
     value: 56
   - gpuNameRaw: Radeon Pro 580X
-    value: 52
+    value: 53
   - gpuNameRaw: Radeon Pro Vega 20
     value: 35
   - gpuNameRaw: Radeon Pro Vega 56
@@ -2723,7 +2725,7 @@ results:
   - gpuNameRaw: Radeon(TM) RX 460 Graphics
     value: 26
   - gpuNameRaw: Radeon(TM) RX 470 Graphics
-    value: 45
+    value: 44
   - gpuNameRaw: Radeon(TM) RX 480
     value: 49
   - gpuNameRaw: Radeon(TM) RX 550

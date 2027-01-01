@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 302756
-updatedAt: 2026-12-31T11:01:22.107Z
+collectedSamples: 303729
+updatedAt: 2027-01-01T12:39:40.434Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 29
@@ -583,6 +583,8 @@ results:
     value: 257
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.65 7.4.0-1-cachyos)
     value: 176
+  - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.65 7.4.0-6-cachyos)
+    value: 180
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 LLVM 20.1.2 DRM 3.64
       7.0.0-28-generic)
     value: 257
@@ -611,7 +613,7 @@ results:
   - gpuNameRaw: AMD Radeon VII
     value: 103
   - gpuNameRaw: AMD Radeon(TM) 780M
-    value: 18
+    value: 17
   - gpuNameRaw: AMD Radeon(TM) 8060S Graphics
     value: 110
   - gpuNameRaw: AMD Radeon(TM) 860M Graphics
@@ -702,7 +704,7 @@ results:
   - gpuNameRaw: GeForce GTX 670/PCIe/SSE2
     value: 22
   - gpuNameRaw: GeForce GTX 750 Ti/PCIe/SSE2
-    value: 13
+    value: 11
   - gpuNameRaw: GeForce GTX 760/PCIe/SSE2
     value: 21
   - gpuNameRaw: GeForce GTX 770/PCIe/SSE2
@@ -778,7 +780,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) A730M Graphics
     value: 55
   - gpuNameRaw: Intel(R) Arc(TM) A750 Graphics
-    value: 98
+    value: 97
   - gpuNameRaw: Intel(R) Arc(TM) A770 Graphics
     value: 108
   - gpuNameRaw: Intel(R) Arc(TM) A770M Graphics
@@ -980,7 +982,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 3050 6GB Laptop GPU/PCIe/SSE2
     value: 36
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Laptop GPU/PCIe/SSE2
-    value: 41
+    value: 42
   - gpuNameRaw: NVIDIA GeForce RTX 3050 OEM/PCIe/SSE2
     value: 51
   - gpuNameRaw: NVIDIA GeForce RTX 3050 Ti Laptop GPU/PCIe/SSE2
@@ -1158,7 +1160,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell/PCIe/SSE2
     value: 154
   - gpuNameRaw: NVIDIA RTX PRO 4500 Blackwell/PCIe/SSE2
-    value: 225
+    value: 224
   - gpuNameRaw: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 47
   - gpuNameRaw: NVIDIA RTX PRO 5000 Blackwell Generation Laptop GPU/PCIe/SSE2
@@ -1172,7 +1174,7 @@ results:
   - gpuNameRaw: NVIDIA RTX Spark N1X (5120-core Blackwell RTX GPU)/PCIe
     value: 65
   - gpuNameRaw: NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)/PCIe
-    value: 80
+    value: 75
   - gpuNameRaw: NVIDIA T1000 8GB/PCIe/SSE2
     value: 26
   - gpuNameRaw: NVIDIA T1000/PCIe/SSE2
@@ -1232,7 +1234,7 @@ results:
   - gpuNameRaw: Quadro RTX 4000/PCIe/SSE2
     value: 66
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2
-    value: 98
+    value: 97
   - gpuNameRaw: Quadro RTX 6000/PCIe/SSE2
     value: 128
   - gpuNameRaw: Quadro RTX 8000/PCIe/SSE2
@@ -1258,7 +1260,7 @@ results:
   - gpuNameRaw: Radeon Pro 555
     value: 12
   - gpuNameRaw: Radeon Pro 560
-    value: 13
+    value: 14
   - gpuNameRaw: Radeon Pro 560X
     value: 15
   - gpuNameRaw: Radeon RX 470 Series
