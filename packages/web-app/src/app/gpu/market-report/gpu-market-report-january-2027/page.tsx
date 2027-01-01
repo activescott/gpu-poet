@@ -236,6 +236,13 @@ export default async function January2027Report(): Promise<ReactNode> {
             modified BIOS, filed as A100s. I left them out, which puts the A100
             at $9,932, about flat.
           </li>
+          <li className="mb-2">
+            <strong>Some former flagships are still far below MSRP.</strong> The{" "}
+            <Link href="/gpu/shop/nvidia-geforce-rtx-3080-ti">RTX 3080 Ti</Link>{" "}
+            is 53% below its $1,199 MSRP at $561, and the{" "}
+            <Link href="/gpu/shop/amd-radeon-rx-6900-xt">RX 6900 XT</Link> is
+            50% below its $999 MSRP at $500.
+          </li>
         </ul>
       </ChartSection>
     </ReportLayout>
