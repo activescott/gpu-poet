@@ -216,7 +216,7 @@ export default async function January2027Report(): Promise<ReactNode> {
             same Zotac card three times. Without them it is $1,428, down 4%.
           </li>
           <li className="mb-2">
-            <strong>Last-generation flagships rose past MSRP.</strong> The{" "}
+            <strong>Last-generation high-end cards rose past MSRP.</strong> The{" "}
             <Link href="/gpu/shop/nvidia-geforce-rtx-4080-super">
               RTX 4080 Super
             </Link>{" "}
