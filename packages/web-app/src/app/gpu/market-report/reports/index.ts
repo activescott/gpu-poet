@@ -12,6 +12,7 @@
 import type { DateRange } from "@/pkgs/server/components/charts"
 
 // Import metadata from each report's metadata file (not page.tsx, which Next.js restricts exports on)
+import { reportMetadata as january2027 } from "../gpu-market-report-january-2027/metadata"
 import { reportMetadata as december2026 } from "../gpu-market-report-december-2026/metadata"
 import { reportMetadata as november2026 } from "../gpu-market-report-november-2026/metadata"
 import { reportMetadata as october2026 } from "../gpu-market-report-october-2026/metadata"
@@ -43,6 +44,7 @@ export interface MarketReportMetadata {
  * All market reports, newest first.
  */
 const reports: MarketReportMetadata[] = [
+  january2027,
   december2026,
   november2026,
   october2026,
