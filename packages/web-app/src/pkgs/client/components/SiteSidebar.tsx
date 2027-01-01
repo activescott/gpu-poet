@@ -105,7 +105,7 @@ const navSections: NavSection[] = [
     items: [
       {
         label: "Market Reports",
-        href: "/gpu/market-report/gpu-market-report-december-2026",
+        href: "/gpu/market-report/gpu-market-report-january-2027",
         icon: "graph-up",
       },
     ],
