@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 675774
-updatedAt: 2027-01-01T12:39:40.399Z
+collectedSamples: 677990
+updatedAt: 2027-01-02T12:04:56.929Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 76
@@ -209,7 +209,7 @@ results:
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.9-1-cachyos)
     value: 79
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.64 7.3.9-ogc1.1.fc45.x86_64)
-    value: 119
+    value: 124
   - gpuNameRaw: AMD BC-250 (radeonsi gfx1013 ACO DRM 3.65
       6.18.46-valve1-1-neptune-618-g2e13b4367b17)
     value: 130
@@ -291,7 +291,7 @@ results:
   - gpuNameRaw: AMD FirePro W5130M
     value: 9
   - gpuNameRaw: AMD FirePro W5170M
-    value: 14
+    value: 15
   - gpuNameRaw: AMD FirePro W600
     value: 6
   - gpuNameRaw: AMD FirePro W7000
@@ -345,7 +345,7 @@ results:
   - gpuNameRaw: AMD Radeon (TM) R9 360
     value: 15
   - gpuNameRaw: AMD Radeon (TM) R9 370 Series
-    value: 29
+    value: 30
   - gpuNameRaw: AMD Radeon (TM) R9 380 Series
     value: 47
   - gpuNameRaw: AMD Radeon (TM) R9 390 Series
@@ -611,6 +611,9 @@ results:
     value: 7
   - gpuNameRaw: AMD Radeon R7 200 Series (radeonsi oland ACO DRM 3.64 7.0.0-44-generic)
     value: 6
+  - gpuNameRaw: AMD Radeon R7 200 Series (radeonsi oland ACO DRM 3.67
+      7.3.9-valve1-1-neptune-73-gfffd8382c37b)
+    value: 7
   - gpuNameRaw: AMD Radeon R7 240
     value: 6
   - gpuNameRaw: AMD Radeon R7 240 Series
@@ -724,7 +727,7 @@ results:
       7.2.9-ogc3.1.fc44.x86_64)
     value: 60
   - gpuNameRaw: AMD Radeon RX 5700
-    value: 120
+    value: 119
   - gpuNameRaw: AMD Radeon RX 5700 (radeonsi navi10 ACO DRM 3.64 7.0.0-44-generic)
     value: 103
   - gpuNameRaw: AMD Radeon RX 5700 (radeonsi navi10 LLVM 21.1.8 DRM 3.64
@@ -1059,7 +1062,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7900 XTX (radeonsi navi31 ACO DRM 3.64 6.19.10-arch1-1)
     value: 391
   - gpuNameRaw: AMD Radeon RX 9050
-    value: 109
+    value: 110
   - gpuNameRaw: AMD Radeon RX 9060
     value: 168
   - gpuNameRaw: AMD Radeon RX 9060 XT
@@ -1087,7 +1090,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.0.0-44-generic)
     value: 179
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.0.0-56-generic)
-    value: 173
+    value: 171
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64 7.0.1-1-cachyos)
     value: 182
   - gpuNameRaw: AMD Radeon RX 9060 XT (radeonsi gfx1200 ACO DRM 3.64
@@ -1629,7 +1632,7 @@ results:
   - gpuNameRaw: GeForce GTX 780 Ti/PCIe/SSE2
     value: 64
   - gpuNameRaw: GeForce GTX 780/PCIe/SSE2
-    value: 53
+    value: 54
   - gpuNameRaw: GeForce GTX 780M/PCIe/SSE2
     value: 27
   - gpuNameRaw: GeForce GTX 850M/PCIe/SSE2
@@ -1701,7 +1704,7 @@ results:
   - gpuNameRaw: GeForce RTX 2080 Super with Max-Q Design/PCIe/SSE2
     value: 77
   - gpuNameRaw: GeForce RTX 2080 SUPER/PCIe/SSE2
-    value: 161
+    value: 160
   - gpuNameRaw: GeForce RTX 2080 Ti/PCIe/SSE2
     value: 168
   - gpuNameRaw: GeForce RTX 2080 with Max-Q Design/PCIe/SSE2
@@ -1753,7 +1756,7 @@ results:
   - gpuNameRaw: Intel(R) Arc(TM) 140V GPU (16GB)
     value: 37
   - gpuNameRaw: Intel(R) Arc(TM) 140V GPU (8GB)
-    value: 37
+    value: 38
   - gpuNameRaw: Intel(R) Arc(TM) A310 Graphics
     value: 34
   - gpuNameRaw: Intel(R) Arc(TM) A310 LP Graphics
@@ -2169,7 +2172,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 2060/PCIe/SSE2
     value: 104
   - gpuNameRaw: NVIDIA GeForce RTX 2070 Super with Max-Q Design/PCIe/SSE2
-    value: 76
+    value: 77
   - gpuNameRaw: NVIDIA GeForce RTX 2070 Super/PCIe/SSE2
     value: 98
   - gpuNameRaw: NVIDIA GeForce RTX 2070 SUPER/PCIe/SSE2
@@ -2243,7 +2246,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4060/PCIe/SSE2
     value: 121
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Laptop GPU/PCIe/SSE2
-    value: 148
+    value: 149
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
     value: 245
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER/PCIe/SSE2
@@ -2271,7 +2274,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2
     value: 139
   - gpuNameRaw: NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
-    value: 190
+    value: 191
   - gpuNameRaw: NVIDIA GeForce RTX 5060/PCIe/SSE2
     value: 151
   - gpuNameRaw: NVIDIA GeForce RTX 5070 Laptop GPU/PCIe/SSE2
@@ -2349,7 +2352,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A2000/PCIe/SSE2
     value: 58
   - gpuNameRaw: NVIDIA RTX A3000 12GB Laptop GPU/PCIe/SSE2
-    value: 90
+    value: 89
   - gpuNameRaw: NVIDIA RTX A3000 Laptop GPU/PCIe/SSE2
     value: 74
   - gpuNameRaw: NVIDIA RTX A400/PCIe/SSE2
@@ -2565,7 +2568,7 @@ results:
   - gpuNameRaw: Quadro RTX 5000 with Max-Q Design/PCIe/SSE2
     value: 63
   - gpuNameRaw: Quadro RTX 5000/PCIe/SSE2
-    value: 82
+    value: 81
   - gpuNameRaw: Quadro RTX 6000/PCIe/SSE2
     value: 176
   - gpuNameRaw: Quadro RTX 8000/PCIe/SSE2
@@ -2603,7 +2606,7 @@ results:
   - gpuNameRaw: Radeon (TM) RX 470 Graphics
     value: 53
   - gpuNameRaw: Radeon (TM) RX 470 Series
-    value: 48
+    value: 49
   - gpuNameRaw: Radeon (TM) RX 480 Graphics
     value: 60
   - gpuNameRaw: Radeon (TM) RX 550

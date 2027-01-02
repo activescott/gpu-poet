@@ -13,8 +13,8 @@ description: Median FPS in FurMark 2 (OpenGL), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (OpenGL). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 303729
-updatedAt: 2027-01-01T12:39:40.434Z
+collectedSamples: 304625
+updatedAt: 2027-01-02T12:04:56.963Z
 results:
   - gpuNameRaw: /PCIe/SSE2
     value: 29
@@ -178,7 +178,7 @@ results:
   - gpuNameRaw: AMD Radeon R9 200 / HD 7900 Series
     value: 34
   - gpuNameRaw: AMD Radeon R9 200 Series
-    value: 35
+    value: 36
   - gpuNameRaw: AMD Radeon R9 270 1024SP
     value: 16
   - gpuNameRaw: AMD RADEON R9 M395
@@ -230,7 +230,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 6500
     value: 25
   - gpuNameRaw: AMD Radeon RX 6500 XT
-    value: 52
+    value: 53
   - gpuNameRaw: AMD Radeon RX 6500M
     value: 26
   - gpuNameRaw: AMD Radeon RX 6500XT
@@ -337,7 +337,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 7600M
     value: 60
   - gpuNameRaw: AMD Radeon RX 7600M XT
-    value: 72
+    value: 73
   - gpuNameRaw: AMD Radeon RX 7600S
     value: 72
   - gpuNameRaw: AMD Radeon RX 7650 GRE
@@ -355,6 +355,8 @@ results:
     value: 154
   - gpuNameRaw: AMD Radeon RX 7800 XT (radeonsi navi32 ACO DRM 3.64 7.3.3-1-cachyos)
     value: 156
+  - gpuNameRaw: AMD Radeon RX 7800 XT (radeonsi navi32 ACO DRM 3.65 7.4.0-6-cachyos)
+    value: 131
   - gpuNameRaw: AMD Radeon RX 7800 XT (radeonsi navi32 LLVM 20.1.8 DRM 3.64
       6.17.0-14-generic)
     value: 145
@@ -584,7 +586,7 @@ results:
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.65 7.4.0-1-cachyos)
     value: 176
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 ACO DRM 3.65 7.4.0-6-cachyos)
-    value: 180
+    value: 246
   - gpuNameRaw: AMD Radeon RX 9070 XT (radeonsi gfx1201 LLVM 20.1.2 DRM 3.64
       7.0.0-28-generic)
     value: 257
@@ -704,7 +706,7 @@ results:
   - gpuNameRaw: GeForce GTX 670/PCIe/SSE2
     value: 22
   - gpuNameRaw: GeForce GTX 750 Ti/PCIe/SSE2
-    value: 11
+    value: 12
   - gpuNameRaw: GeForce GTX 760/PCIe/SSE2
     value: 21
   - gpuNameRaw: GeForce GTX 770/PCIe/SSE2
@@ -814,7 +816,7 @@ results:
   - gpuNameRaw: Intel(R) Iris(R) Plus Graphics
     value: 6
   - gpuNameRaw: Intel(R) Iris(R) Xe Graphics
-    value: 11
+    value: 12
   - gpuNameRaw: Intel(R) RaptorLake-S Mobile Graphics Controller
     value: 8
   - gpuNameRaw: Intel(R) UHD Graphics
@@ -934,7 +936,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce GTX 960/PCIe/SSE2
     value: 23
   - gpuNameRaw: NVIDIA GeForce GTX 970/PCIe/SSE2
-    value: 36
+    value: 37
   - gpuNameRaw: NVIDIA GeForce GTX 980 Ti/PCIe/SSE2
     value: 56
   - gpuNameRaw: NVIDIA GeForce GTX 980/PCIe/SSE2
@@ -1028,7 +1030,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
     value: 171
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti SUPER/PCIe/SSE2
-    value: 212
+    value: 211
   - gpuNameRaw: NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2
     value: 213
   - gpuNameRaw: NVIDIA GeForce RTX 4070/PCIe/SSE2
@@ -1146,7 +1148,7 @@ results:
   - gpuNameRaw: NVIDIA RTX A6000/PCIe/SSE2
     value: 131
   - gpuNameRaw: NVIDIA RTX PRO 1000 Blackwell Generation Laptop GPU/PCIe/SSE2
-    value: 69
+    value: 65
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 77
   - gpuNameRaw: NVIDIA RTX PRO 2000 Blackwell/PCIe/SSE2
@@ -1156,7 +1158,7 @@ results:
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU/PCIe/SSE2
     value: 150
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell SFF Edition/PCIe/SSE2
-    value: 95
+    value: 96
   - gpuNameRaw: NVIDIA RTX PRO 4000 Blackwell/PCIe/SSE2
     value: 154
   - gpuNameRaw: NVIDIA RTX PRO 4500 Blackwell/PCIe/SSE2

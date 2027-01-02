@@ -12,8 +12,8 @@ description: Median FPS in FurMark 2 (Vulkan), a GPU stress test and benchmark
 descriptionDollarsPer: Dollars per FPS in FurMark 2 (Vulkan). Lower values
   indicate better cost efficiency for GPU compute-heavy rendering.
 category: gaming
-collectedSamples: 35688
-updatedAt: 2027-01-01T13:19:24.953Z
+collectedSamples: 35856
+updatedAt: 2027-01-02T12:43:10.408Z
 results:
   - gpuNameRaw: Adreno (TM) 830
     value: 17
@@ -53,6 +53,10 @@ results:
     value: 27
   - gpuNameRaw: AMD Radeon 780M Graphics (RADV PHOENIX)
     value: 26
+  - gpuNameRaw: AMD Radeon 8060S Graphics (RADV STRIX_HALO)
+    value: 155
+  - gpuNameRaw: AMD Radeon 890M Graphics (RADV STRIX1)
+    value: 31
   - gpuNameRaw: AMD Radeon AI PRO R9700
     value: 319
   - gpuNameRaw: AMD Radeon Graphics
@@ -74,7 +78,7 @@ results:
   - gpuNameRaw: AMD Radeon HD 7800 Series
     value: 30
   - gpuNameRaw: AMD Radeon HD 7900 Series
-    value: 31
+    value: 33
   - gpuNameRaw: AMD Radeon Pro 5500M
     value: 39
   - gpuNameRaw: AMD Radeon Pro v540
@@ -152,13 +156,13 @@ results:
   - gpuNameRaw: AMD Radeon RX 6400 (RADV NAVI24)
     value: 46
   - gpuNameRaw: AMD Radeon RX 6500 XT
-    value: 82
+    value: 81
   - gpuNameRaw: AMD Radeon RX 6500 XT (RADV NAVI24)
     value: 73
   - gpuNameRaw: AMD Radeon RX 6550M
     value: 67
   - gpuNameRaw: AMD Radeon RX 6600
-    value: 98
+    value: 99
   - gpuNameRaw: AMD Radeon RX 6600 (RADV NAVI23)
     value: 98
   - gpuNameRaw: AMD Radeon RX 6600 LE
@@ -266,13 +270,13 @@ results:
   - gpuNameRaw: AMD Radeon RX 9060 XT
     value: 188
   - gpuNameRaw: AMD Radeon RX 9060 XT (RADV GFX1200)
-    value: 191
+    value: 192
   - gpuNameRaw: AMD Radeon RX 9070
     value: 284
   - gpuNameRaw: AMD Radeon RX 9070 (RADV GFX1201)
     value: 286
   - gpuNameRaw: AMD Radeon RX 9070 GRE
-    value: 246
+    value: 245
   - gpuNameRaw: AMD Radeon RX 9070 GRE (RADV GFX1201)
     value: 255
   - gpuNameRaw: AMD Radeon RX 9070 XT
@@ -692,7 +696,7 @@ results:
   - gpuNameRaw: NVIDIA GeForce RTX 5090 D v2
     value: 554
   - gpuNameRaw: NVIDIA GeForce RTX 5090 Laptop GPU
-    value: 327
+    value: 326
   - gpuNameRaw: NVIDIA P104-100
     value: 89
   - gpuNameRaw: NVIDIA P106-090
@@ -768,7 +772,7 @@ results:
   - gpuNameRaw: Quadro RTX 4000 with Max-Q Design
     value: 76
   - gpuNameRaw: Quadro RTX 5000
-    value: 115
+    value: 96
   - gpuNameRaw: Quadro T1000
     value: 38
   - gpuNameRaw: Quadro T1000 with Max-Q Design
@@ -808,7 +812,7 @@ results:
   - gpuNameRaw: Radeon RX 560 XT
     value: 55
   - gpuNameRaw: Radeon RX 560/570 Series
-    value: 58
+    value: 57
   - gpuNameRaw: Radeon RX 560X
     value: 25
   - gpuNameRaw: Radeon RX 560X Series
