@@ -64,7 +64,9 @@ export default async function January2027Report(): Promise<ReactNode> {
           64 got more expensive, including 42 of the 47 gaming cards we track.
           The <Link href="/gpu/shop/nvidia-geforce-rtx-5090">RTX 5090</Link>
           &apos;s best resale deal passed $6,200, 211% over MSRP, and the{" "}
-          <Link href="/gpu/shop/nvidia-geforce-rtx-5070-ti">RTX 5070 Ti</Link>{" "}
+          <Link href="/gpu/shop/nvidia-geforce-rtx-5070-ti">
+            RTX 5070 Ti
+          </Link>{" "}
           now carries a bigger resale premium than the 5080. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-3060-ti">RTX 3060 Ti</Link>{" "}
           still leads 1440p value at $1.37/FPS. All prices here are best-deal
