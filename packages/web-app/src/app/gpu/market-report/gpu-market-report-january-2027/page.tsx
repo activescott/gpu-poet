@@ -57,11 +57,13 @@ export default async function January2027Report(): Promise<ReactNode> {
       <div className="lead mb-5">
         <p>
           Prices rose again in December, and more widely than in November. Of
-          the 83 GPUs with at least 3 listings in both November and December and
-          a November best deal over $100, 64 got more expensive, including 42 of
-          the 47 gaming cards we track. The{" "}
-          <Link href="/gpu/shop/nvidia-geforce-rtx-5090">RTX 5090</Link>&apos;s
-          best resale deal passed $6,200, 211% over MSRP, and the{" "}
+          the 83 significant GPUs
+          <sup>
+            <a href="#note-1">1</a>
+          </sup>{" "}
+          64 got more expensive, including 42 of the 47 gaming cards we track.
+          The <Link href="/gpu/shop/nvidia-geforce-rtx-5090">RTX 5090</Link>
+          &apos;s best resale deal passed $6,200, 211% over MSRP, and the{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5070-ti">RTX 5070 Ti</Link>{" "}
           now carries a bigger resale premium than the 5080. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-3060-ti">RTX 3060 Ti</Link>{" "}
@@ -174,8 +176,8 @@ export default async function January2027Report(): Promise<ReactNode> {
           &apos;s best resale deal is 66% over MSRP, against 62% for the{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5080">5080</Link>, and $377
           separates them, down from $665 in November. Its 24% jump overstates
-          the month: two November listings at $900 and $965 showed up only once
-          or twice, and against the rest of November&apos;s cheapest the rise is
+          the month: two cheap November listings, at $900 and $965, were up only
+          briefly, and against the rest of November&apos;s cheapest the rise is
           about 5%. Since July, though, the 5070 Ti is up 54% and the{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5070">5070</Link> 56%. If you
           need a 16GB NVIDIA card, price the 5080 before you settle on a 5070
@@ -245,6 +247,12 @@ export default async function January2027Report(): Promise<ReactNode> {
           </li>
         </ul>
       </ChartSection>
+
+      <hr className="mt-5 mb-3" />
+      <p className="small text-body-secondary" id="note-1">
+        <strong>1.</strong> A GPU is significant when it had at least 3 listings
+        in both November and December and a November best deal over $100.
+      </p>
     </ReportLayout>
   )
 }
