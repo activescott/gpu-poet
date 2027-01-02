@@ -58,7 +58,7 @@ export default async function January2027Report(): Promise<ReactNode> {
         <p>
           Prices rose again in December, and more widely than in November. Of
           the 83 GPUs with at least 3 listings in both November and December and
-          a November best deal over $100, 63 got more expensive, including 41 of
+          a November best deal over $100, 64 got more expensive, including 42 of
           the 47 gaming cards we track. The{" "}
           <Link href="/gpu/shop/nvidia-geforce-rtx-5090">RTX 5090</Link>&apos;s
           best resale deal passed $6,200, 211% over MSRP, and the{" "}
@@ -81,7 +81,7 @@ export default async function January2027Report(): Promise<ReactNode> {
           <Link href="/gpu/shop/amd-radeon-rx-6800">RX 6800</Link>, about $140
           more than the 3060 Ti, and the{" "}
           <Link href="/gpu/shop/amd-radeon-rx-7800-xt">RX 7800 XT</Link> adds
-          about 46% more frames for $158 on top of that. If you want a card that
+          about 46% more frames for $177 on top of that. If you want a card that
           keeps up with new games&apos; textures for a few years, I would
           stretch to the 7800 XT.
         </p>
@@ -103,9 +103,9 @@ export default async function January2027Report(): Promise<ReactNode> {
           touches memory at 4K. I would not run newer games at 4K on an 8GB
           card. Last month&apos;s pick, the{" "}
           <Link href="/gpu/shop/amd-radeon-rx-7900-gre">RX 7900 GRE</Link>, rose
-          16% and fell to seventh. The{" "}
+          21% and fell to ninth. The{" "}
           <Link href="/gpu/shop/amd-radeon-rx-7900-xt">RX 7900 XT</Link> rose
-          only 4% and is fourth, with 20GB. If you are buying for 4K today, the
+          only 5% and is fourth, with 20GB. If you are buying for 4K today, the
           7900 XT is the card I would take.
         </p>
         <DollarsPerFps4kChart dateRange={dateRange} />
